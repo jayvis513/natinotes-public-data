@@ -1,17 +1,32 @@
 {
- "schema": 1,
- "stage": "staging",
- "generated_at": "2026-12-12T11:10:00-05:00",
+ "schema": 2,
+ "stage": "candidate",
+ "generated_at": "2026-12-12T12:05:00-05:00",
+ "snapshot": "data/snapshots/2026-12-12T1146",
  "files": [
   "data/home.json",
   "data/events.json",
+  "data/free.json",
   "data/openings.json",
-  "data/discoveries.json"
+  "data/discoveries.json",
+  "data/images.json"
  ],
+ "sha256_16": {
+  "data/home.json": "d7b78bf05f6827ac",
+  "data/events.json": "c30fec8031689e5d",
+  "data/free.json": "5f3980a9327d4a3d",
+  "data/openings.json": "f8d64c1be80e06a5",
+  "data/discoveries.json": "6982f0a180320dc9",
+  "data/images.json": "fdb6a2dcefa96dd3"
+ },
  "counts": {
-  "events": 26,
-  "free_events": 6,
-  "openings": 10,
-  "discoveries": 28
- }
+  "events": 51,
+  "free_events": 12,
+  "free_places": 20,
+  "openings": 13,
+  "discoveries": 28,
+  "discoveries_two_sources": 8,
+  "images": 36
+ },
+ "rollback": "Copy the files from an earlier folder under data/snapshots/ back into data/ and commit."
 }

@@ -1,7 +1,7 @@
 {
- "schema": 1,
- "stage": "staging",
- "generated_at": "2026-12-12T11:10:00-05:00",
+ "schema": 2,
+ "stage": "candidate",
+ "generated_at": "2026-12-12T12:05:00-05:00",
  "strip": {
   "weather": "Sunny and 56° this afternoon. Rain arrives Sunday and stays into Monday.",
   "weather_source": "https://wlwt.com/article/rain-sunday-storm-system-cincinnati-ohio-weather-forecast/74674350",
@@ -48,7 +48,8 @@
     "Water Works",
     "https://www.cincinnati-oh.gov/water/news/gcww-proposes-rate-increases-for-2027-2031/"
    ]
-  ]
+  ],
+  "img": "city-hall"
  },
  "rail": [
   [
@@ -86,5 +87,6 @@
    "CityBeat",
    "https://www.citybeat.com/food-drink/board-game-bar-college-hill-closes-after-two-years/"
   ]
- ]
+ ],
+ "updated": "2026-12-12T12:05:00-05:00"
 }

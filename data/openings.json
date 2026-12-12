@@ -1,7 +1,7 @@
 {
- "schema": 1,
- "stage": "staging",
- "generated_at": "2026-12-12T11:10:00-05:00",
+ "schema": 2,
+ "stage": "candidate",
+ "generated_at": "2026-12-12T12:05:00-05:00",
  "openings": [
   {
    "name": "CityBird Tenders",
@@ -14,7 +14,7 @@
     "name": "WLWT",
     "url": "https://www.wlwt.com/article/cvg-airport-restaurants-open-city-bird-bad-egg-breakfast-bar/74655729"
    },
-   "last_checked": "2026-12-12"
+   "verified": "2026-12-12"
   },
   {
    "name": "Bad Egg Breakfast Bar",
@@ -27,7 +27,7 @@
     "name": "WLWT",
     "url": "https://www.wlwt.com/article/cvg-airport-restaurants-open-city-bird-bad-egg-breakfast-bar/74655729"
    },
-   "last_checked": "2026-12-12"
+   "verified": "2026-12-12"
   },
   {
    "name": "Conveyor Belt Books",
@@ -40,7 +40,7 @@
     "name": "CityBeat",
     "url": "https://www.citybeat.com/arts/conveyor-belt-books-prepares-for-clifton-grand-opening/"
    },
-   "last_checked": "2026-12-12"
+   "verified": "2026-12-12"
   },
   {
    "name": "Coco Moon",
@@ -53,20 +53,20 @@
     "name": "EverythingCincy",
     "url": "https://www.everythingcincy.com/local-guides/new-businesses-cincinnati-northern-kentucky-november"
    },
-   "last_checked": "2026-12-12"
+   "verified": "2026-12-12"
   },
   {
    "name": "Pepp & Dolores (second location)",
    "category": "restaurant",
-   "place": "Mason",
+   "place": "Deerfield Township, near Mason",
    "area": "Warren County",
-   "status": "announced",
+   "status": "opening_soon",
    "expected_opening": "",
    "source": {
-    "name": "EverythingCincy",
-    "url": "https://www.everythingcincy.com/local-guides/new-businesses-cincinnati-northern-kentucky-november"
+    "name": "FOX19",
+    "url": "https://www.fox19.com/2026/10/05/two-restaurants-bar-open-deerfield-township-this-month-with-1-more-way/"
    },
-   "last_checked": "2026-12-12"
+   "verified": "2026-12-12"
   },
   {
    "name": "Butcher & Barrel (second location)",
@@ -79,7 +79,7 @@
     "name": "EverythingCincy",
     "url": "https://www.everythingcincy.com/local-guides/new-businesses-cincinnati-northern-kentucky-november"
    },
-   "last_checked": "2026-12-12"
+   "verified": "2026-12-12"
   },
   {
    "name": "Jaggers",
@@ -92,7 +92,8 @@
     "name": "CityBeat",
     "url": "https://www.citybeat.com/food-drink/jaggers-opens-florence/"
    },
-   "last_checked": "2026-12-12"
+   "verified": "2026-12-12",
+   "what": "Burgers and chicken."
   },
   {
    "name": "Coffee shop from the creators of The Hive",
@@ -105,7 +106,7 @@
     "name": "CityBeat",
     "url": "https://www.citybeat.com/food-drink/new-coffee-shop-from-the-creators-of-the-hive-opens-in-erlanger/"
    },
-   "last_checked": "2026-12-12"
+   "verified": "2026-12-12"
   },
   {
    "name": "The Gardens",
@@ -113,12 +114,13 @@
    "place": "2800 Woodburn Ave., East Walnut Hills",
    "area": "Cincinnati",
    "status": "opened",
-   "expected_opening": "grand opening 2026-12-11 to 12",
+   "expected_opening": "",
    "source": {
     "name": "Local 12 / Business Courier",
     "url": "https://local12.com/news/local/mystery-tenant-peels-back-plans-shuttered-cincinnati-brewery-space-east-walnut-hills-gardens"
    },
-   "last_checked": "2026-12-12"
+   "verified": "2026-12-12",
+   "opened_on": "2026-12-11"
   },
   {
    "name": "Board game bar",
@@ -131,7 +133,53 @@
     "name": "CityBeat",
     "url": "https://www.citybeat.com/food-drink/board-game-bar-college-hill-closes-after-two-years/"
    },
-   "last_checked": "2026-12-12"
+   "verified": "2026-12-12"
+  },
+  {
+   "name": "Taglio",
+   "category": "restaurant",
+   "place": "Lunken Landing, inside The Pickle Lodge",
+   "area": "Cincinnati",
+   "status": "opened",
+   "opened_on": "2026-11-02",
+   "expected_opening": "",
+   "what": "Pizza.",
+   "source": {
+    "name": "EverythingCincy",
+    "url": "https://www.everythingcincy.com/local-guides/new-businesses-cincinnati-northern-kentucky-november"
+   },
+   "verified": "2026-12-12"
+  },
+  {
+   "name": "The Bend NKY",
+   "category": "entertainment",
+   "place": "Burlington",
+   "area": "Northern Kentucky",
+   "status": "opened",
+   "opened_on": "2026-10-17",
+   "expected_opening": "",
+   "what": "Entertainment venue.",
+   "source": {
+    "name": "EverythingCincy",
+    "url": "https://www.everythingcincy.com/local-guides/new-businesses-cincinnati-northern-kentucky-november"
+   },
+   "verified": "2026-12-12"
+  },
+  {
+   "name": "Central Station",
+   "category": "entertainment",
+   "place": "3635 Harrison Ave., Cheviot",
+   "area": "Hamilton County",
+   "status": "opened",
+   "expected_opening": "",
+   "what": "Opened in October.",
+   "source": {
+    "name": "Local 12",
+    "url": "https://local12.com/news/local/cheviots-central-station-set-to-open-marking-milestone-in-business-district-rebuild"
+   },
+   "verified": "2026-12-12"
   }
- ]
+ ],
+ "count": 13,
+ "note": "Hand-reviewed tracker. 'verified' is the day the linked source was last read. A business marked open stays here for 60 days after its opening date."
 }

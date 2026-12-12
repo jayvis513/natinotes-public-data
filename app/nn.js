@@ -2,7 +2,9 @@
    Usage inside a Beehiiv HTML block:
      <div class="nn-app" data-view="events"></div>
      <script src=".../app/nn.js"></script>
-   Views: home-top, home-more, events, free, soon, rabbit, otd */
+   Views: home-top, home-more, events, free, soon, rabbit, otd
+   Data contract: each file under data/ carries a schema number. This code reads schema 2 files only.
+   A breaking change must go to a new path (data/v3/...), never into these files, so older cached copies of this code keep working. */
 (function () {
   'use strict';
   var RAW = 'https://raw.githubusercontent.com/jayvis513/natinotes-public-data/main/';
@@ -13,7 +15,7 @@
   var now = new Date();
 
   var CSS = '' +
-    '.nn{--paper:#f3f5f2;--ink:#14233b;--mute:#566273;--rule:#c5ccd1;--hot:#d94f00;--mark:#ffe45c;--panel:#fff;--good:#0b7a43;' +
+    '.nn{--paper:#f3f5f2;--ink:#14233b;--mute:#566273;--rule:#c5ccd1;--hot:#d94f00;--hot2:#b33f00;--mark:#ffe45c;--panel:#fff;--good:#0b7a43;' +
     '--display:"Archivo","Arial Narrow",Arial,sans-serif;--body:"Source Serif 4",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;' +
     'box-sizing:border-box;font-family:var(--body);font-size:17px;line-height:1.45;color:var(--ink);background:var(--paper);padding:0 20px;max-width:1140px;margin:0 auto;-webkit-text-size-adjust:100%}' +
     '.nn *{box-sizing:border-box}.nn a{color:inherit;text-decoration:underline;text-decoration-color:var(--hot);text-underline-offset:3px}' +
@@ -38,7 +40,7 @@
     '.nn .math b{display:block;font-family:var(--display);font-stretch:75%;font-weight:800;font-size:30px;line-height:1}.nn .math span{font-size:13.5px;color:var(--mute);line-height:1.25;display:block;margin-top:3px}' +
     '.nn .rail{border-left:1px solid var(--rule);padding-left:24px}.nn .rail ul,.nn .led,.nn .ev{list-style:none;margin:0;padding:0}' +
     '.nn .rail li{padding:10px 0;border-bottom:1px dotted var(--rule);font-size:15.5px}.nn .rail li b{font-family:var(--display);font-stretch:85%;font-weight:700;font-size:17px;display:block;line-height:1.15;margin-bottom:2px}' +
-    '.nn .where{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--hot);display:block}' +
+    '.nn .where{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--hot2);display:block}' +
     '.nn .ctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:6px}' +
     '.nn .ctl button{font-family:var(--mono);font-size:13px;padding:9px 13px;min-height:44px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;cursor:pointer;-webkit-appearance:none;appearance:none}' +
     '.nn .ctl button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}' +
@@ -50,17 +52,25 @@
     '.nn .free{background:var(--mark);padding:1px 6px;color:#14233b;font-weight:600}.nn .empty{padding:18px 0;color:var(--mute);display:block!important}' +
     '.nn .two{display:grid;grid-template-columns:1fr 1fr;gap:36px}' +
     '.nn .led li{padding:10px 0;border-bottom:1px dotted var(--rule);font-size:16px}.nn .led b{font-family:var(--display);font-stretch:85%;font-weight:700}' +
-    '.nn .st{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;border:1px solid currentColor;padding:1px 6px;margin-right:7px;white-space:nowrap;color:var(--hot)}' +
+    '.nn .st{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;border:1px solid currentColor;padding:1px 6px;margin-right:7px;white-space:nowrap;color:var(--hot2)}' +
     '.nn .st.opened{color:var(--good)}.nn .st.closing,.nn .st.closed{color:var(--mute)}' +
     '.nn .sub2{font-family:var(--display);font-stretch:80%;font-weight:700;text-transform:uppercase;font-size:14px;margin:16px 0 0;color:var(--mute)}' +
-    '.nn .hole{background:#14233b;color:#f3f5f2;padding:26px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}' +
+    '.nn .hole{background:#14233b;color:#f3f5f2;padding:26px;display:grid;grid-template-columns:1fr;gap:20px;align-items:center}' +
     '.nn .hole .k{color:#ffe45c}.nn .hole h3{font-family:var(--display);font-stretch:78%;font-weight:800;font-size:clamp(24px,3.4vw,34px);line-height:1.05;margin:8px 0}' +
-    '.nn .hole p{font-size:18px;line-height:1.42;margin:0 0 10px;max-width:60ch}.nn .hole a{color:#f3f5f2}' +
-    '.nn .hole button{font-family:var(--display);font-stretch:80%;font-weight:800;font-size:17px;text-transform:uppercase;background:#d94f00;color:#fff;border:0;border-radius:0;padding:16px 22px;min-height:52px;cursor:pointer;-webkit-appearance:none;appearance:none}' +
+    '.nn .hole p{font-size:18px;line-height:1.42;margin:0 0 10px;max-width:60ch}.nn .hole a{color:#f3f5f2}.nn .hole a:focus-visible,.nn .hole button:focus-visible,.nn .hole select:focus-visible{outline-color:#ffe45c}' +
+    '.nn .hole button{font-family:var(--display);font-stretch:80%;font-weight:800;font-size:17px;text-transform:uppercase;background:#c24400;color:#fff;border:0;border-radius:0;padding:16px 22px;min-height:52px;cursor:pointer;-webkit-appearance:none;appearance:none}' +
     '.nn .otd{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:start;padding-top:6px}' +
     '.nn .otd .date{font-family:var(--display);font-stretch:70%;font-weight:900;font-size:54px;line-height:.9;color:var(--hot)}.nn .otd h3{font-family:var(--display);font-stretch:80%;font-weight:800;font-size:24px;line-height:1.08;margin:0 0 6px}.nn .otd p{margin:0 0 8px;max-width:64ch}' +
     '.nn .fresh{display:flex;gap:6px 16px;flex-wrap:wrap;margin-top:10px}.nn .warn{background:var(--mark);color:#14233b;padding:8px 10px;font-family:var(--mono);font-size:13px;margin:8px 0}' +
-    '@media(max-width:820px){.nn .lead{grid-template-columns:1fr;gap:18px}.nn .rail{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:14px}.nn .two{grid-template-columns:1fr;gap:0}}' +
+    '.nn figure{margin:0 0 12px}.nn figure img{width:100%;height:auto;display:block;background:var(--rule);object-fit:cover}.nn figcaption{font-family:var(--mono);font-size:11px;line-height:1.35;color:var(--mute);margin-top:4px}.nn figcaption a{text-decoration-color:var(--rule)}' +
+    '.nn .lead figure img{aspect-ratio:16/9}.nn .hole figure{margin:0}.nn .hole figure img{aspect-ratio:4/3}.nn .hole figcaption,.nn .hole figcaption a{color:#c5ccd1}' +
+    '.nn .hole.pic{grid-template-columns:minmax(220px,360px) 1fr}.nn .hole .acts{display:flex;gap:10px 14px;flex-wrap:wrap;align-items:center;margin-top:14px}.nn .hole select{font-family:var(--mono);font-size:13px;min-height:44px;padding:8px 10px;background:#14233b;color:#f3f5f2;border:1.5px solid #f3f5f2;border-radius:6px}' +
+    '.nn .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 24px;list-style:none;margin:8px 0 0;padding:0}.nn .cards li{border-top:2px solid var(--ink);padding-top:10px;font-size:15.5px}.nn .cards figure img{aspect-ratio:3/2}' +
+    '.nn .cards b{font-family:var(--display);font-stretch:85%;font-weight:800;font-size:20px;line-height:1.1;display:block;margin:2px 0 4px}.nn .cards p{margin:0 0 6px}.nn .cards .k{display:block;margin-top:4px}' +
+    '.nn .feat{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:start;padding:4px 0 12px;border-bottom:1px dotted var(--rule)}.nn .feat figure{margin:0}.nn .feat figure img{aspect-ratio:1/1}.nn .feat figcaption{display:none}.nn .feat b{font-family:var(--display);font-stretch:85%;font-weight:800;font-size:19px;line-height:1.1;display:block;margin:2px 0 4px}' +
+    '.nn .cal{font-family:var(--mono);font-size:12px;display:inline-block;margin-top:4px;padding:6px 0;background:none;border:0;color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px;cursor:pointer}.nn .off b,.nn .off .when{text-decoration:line-through}.nn .x{font-family:var(--mono);font-size:11px;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:1px 6px;margin-right:6px}' +
+    '@media(max-width:820px){.nn .cards{grid-template-columns:1fr 1fr}.nn .hole.pic{grid-template-columns:1fr}.nn .lead{grid-template-columns:1fr;gap:18px}.nn .rail{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:14px}.nn .two{grid-template-columns:1fr;gap:0}}' +
+    '@media(max-width:560px){.nn .cards{grid-template-columns:1fr}.nn .feat{grid-template-columns:96px 1fr}}' +
     '@media(max-width:680px){.nn .ev li{grid-template-columns:1fr;gap:2px}.nn .ev .cost{text-align:left}.nn .hole{grid-template-columns:1fr;padding:22px 20px}.nn .otd{grid-template-columns:1fr;gap:6px}.nn .nav{flex-wrap:nowrap;overflow-x:auto;gap:18px}.nn .nav a{white-space:nowrap}}' +
     '@media(min-width:900px){.nn .nav{display:none}}' +
     '@media(prefers-reduced-motion:reduce){.nn *{transition:none!important;animation:none!important}}';
@@ -100,17 +110,45 @@
   }
 
   /* ---------- data, with a last-known-good copy kept in the browser ---------- */
-  function getJSON(path) {
+  function getJSON(path, need) {
     var key = 'nn:' + path;
-    function tryUrl(u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }); }
+    function ok(j) { return j && typeof j === 'object' && (j.schema === undefined || j.schema <= 2) && (!need || Array.isArray(j[need]) || (need === 'images' && j.images && typeof j.images === 'object')); }
+    function tryUrl(u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (j) { if (!ok(j)) throw new Error('unexpected data'); return j; }); }
     return tryUrl(RAW + path).catch(function () { return tryUrl(CDN + path); }).then(function (j) {
       try { localStorage.setItem(key, JSON.stringify(j)); } catch (e) { /* storage unavailable */ }
       return j;
     }).catch(function (err) {
       var saved = null; try { saved = JSON.parse(localStorage.getItem(key) || 'null'); } catch (e) { /* ignore */ }
-      if (saved) { saved._fromCache = true; return saved; }
+      if (ok(saved)) { saved._fromCache = true; return saved; }
       throw err;
     });
+  }
+  /* Images come from a registry (data/images.json) that records creator, license and source for each one. */
+  var IMG = null;
+  function images() { return IMG ? Promise.resolve(IMG) : getJSON('data/images.json', 'images').then(function (j) { IMG = j.images; return IMG; }).catch(function () { IMG = {}; return IMG; }); }
+  function figure(key) {
+    var m = key && IMG && IMG[key]; if (!m || !/^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(m.url || '')) return null;
+    var img = el('img', { src: m.url, alt: m.alt || '', loading: 'lazy', decoding: 'async' });
+    if (m.w && m.h) { img.setAttribute('width', m.w); img.setAttribute('height', m.h); }
+    var cap = el('figcaption', {}, ['Photo: ' + (m.credit || 'see source') + ' · ']);
+    if (/^https:\/\//.test(m.license_url || '')) cap.appendChild(link(m.license, m.license_url)); else cap.appendChild(document.createTextNode(m.license || ''));
+    cap.appendChild(document.createTextNode(' · ')); cap.appendChild(link('Wikimedia Commons', m.page));
+    var f = el('figure', {}, [img, cap]);
+    img.addEventListener('error', function () { if (f.parentNode) f.parentNode.removeChild(f); nudge(); });
+    img.addEventListener('load', function () { nudge(); });
+    return f;
+  }
+  function dayIndex() { return Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 864e5); }
+  function topParam(name) { try { var m = new RegExp('[?&]' + name + '=([^&#]+)').exec(window.top.location.search); return m ? decodeURIComponent(m[1]) : ''; } catch (e) { return ''; } }
+  function shortDate(s) { var d = new Date(s + 'T12:00'); return isNaN(d) ? '' : MON[d.getMonth()] + ' ' + d.getDate() + (d.getFullYear() !== now.getFullYear() ? ', ' + d.getFullYear() : ''); }
+  function ics(e) {
+    function esc(x) { return String(x || '').replace(/([,;\\])/g, '\\$1').replace(/\r?\n/g, '\\n'); }
+    var d = e.d.replace(/-/g, ''), z = now.toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
+    var L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//NatiNotes//Events//EN', 'BEGIN:VEVENT', 'UID:' + d + '-' + e.n.replace(/\W+/g, '').slice(0, 30) + '@natinotes.com', 'DTSTAMP:' + z];
+    if (/^\d\d:\d\d$/.test(e.st || '')) { L.push('DTSTART;TZID=America/New_York:' + d + 'T' + e.st.replace(':', '') + '00'); if (/^\d\d:\d\d$/.test(e.en || '')) L.push('DTEND;TZID=America/New_York:' + d + 'T' + e.en.replace(':', '') + '00'); }
+    else L.push('DTSTART;VALUE=DATE:' + d);
+    L.push('SUMMARY:' + esc(e.n), 'LOCATION:' + esc(e.w + (e.ad ? ', ' + e.ad : '')), 'DESCRIPTION:' + esc('Price: ' + e.c + '. Details can change. Check with the organizer: ' + e.u + ' (listed by NatiNotes)'), 'URL:' + e.u, 'END:VEVENT', 'END:VCALENDAR');
+    return 'data:text/calendar;charset=utf-8,' + encodeURIComponent(L.join('\r\n'));
   }
   function status(root, data) {
     var bits = [];
@@ -120,15 +158,17 @@
   }
 
   /* ---------- pieces ---------- */
-  function eventRow(e) {
+  function eventRow(e, cal) {
     var cost = el('span', { cls: 'cost' });
     if (e.p === 0) { cost.appendChild(el('span', { cls: 'free', text: 'FREE' })); cost.appendChild(document.createTextNode(' ' + e.c.replace(/^Free( admission| to enter)?;?\s*/i, ''))); }
     else cost.textContent = e.c;
-    return el('li', {}, [el('span', { cls: 'when', text: e.t }), el('span', { cls: 'what' }, [el('b', {}, [link(e.n, e.u)]), el('span', { text: e.w })]), cost]);
+    var what = el('span', { cls: 'what' }, [e.x ? el('span', { cls: 'x', text: e.x === 'postponed' ? 'Postponed' : 'Cancelled' }) : null, el('b', {}, [link(e.n, e.u)]), el('span', { text: e.w })]);
+    if (cal && !e.x) { var a = el('a', { cls: 'cal', href: ics(e), download: e.n.replace(/[^A-Za-z0-9]+/g, '-').slice(0, 40) + '.ics', text: 'Add to calendar' }); a.setAttribute('aria-label', 'Add to calendar: ' + e.n); what.appendChild(a); }
+    return el('li', e.x ? { cls: 'off' } : {}, [el('span', { cls: 'when', text: e.t }), what, cost]);
   }
-  function eventList(ul, rows, emptyText) {
+  function eventList(ul, rows, emptyText, cal) {
     ul.innerHTML = ''; var last = '';
-    rows.forEach(function (e) { if (e.d !== last) { ul.appendChild(el('li', { cls: 'day', text: dayLabel(e.d) })); last = e.d; } ul.appendChild(eventRow(e)); });
+    rows.forEach(function (e) { if (e.d !== last) { ul.appendChild(el('li', { cls: 'day', text: dayLabel(e.d) })); last = e.d; } ul.appendChild(eventRow(e, cal)); });
     if (!rows.length) ul.appendChild(el('li', { cls: 'empty', text: emptyText }));
   }
   function freshLine(data, extra) {
@@ -137,83 +177,116 @@
   function freeItems(data, max) {
     var ul = el('ul', { cls: 'led' });
     var rows = data.events.filter(function (e) { return e.p === 0 && !over(e); }).slice(0, max);
-    rows.forEach(function (e) { ul.appendChild(el('li', {}, [el('b', { text: e.n + '. ' }), dayLabel(e.d) + ', ' + e.t + '. ' + e.w + '. ', link('Source', e.u, 'k')])); });
+    rows.forEach(function (e) { ul.appendChild(el('li', {}, [el('b', { text: e.n + '. ' }), dayLabel(e.d) + ', ' + e.t.replace(/\.$/, '') + '. ' + e.w + '. ', link('Source', e.u, 'k')])); });
     if (!rows.length) ul.appendChild(el('li', { text: 'No free events on the calendar right now. The places below are free every day.' }));
     return ul;
   }
-  function freeAlways(data) {
-    var ul = el('ul', { cls: 'led' });
-    (data.free_always || []).forEach(function (p) { ul.appendChild(el('li', {}, [el('b', { text: p.n + '. ' }), p.c + ' ' + p.w + '. ', link('Source', p.u, 'k')])); });
-    return ul;
-  }
-  var ST = { announced: 'Announced', opening_soon: 'Opening soon', opened: 'Just opened', closing: 'Closing', closed: 'Closed', proposed: 'Proposed', delayed: 'Delayed', cancelled: 'Cancelled' };
-  function openingList(data, max) {
-    var order = ['opening_soon', 'announced', 'proposed', 'delayed', 'opened', 'closing', 'closed', 'cancelled'];
-    var rows = data.openings.slice().sort(function (a, b) { return order.indexOf(a.status) - order.indexOf(b.status); });
-    if (max) rows = rows.slice(0, max);
-    var ul = el('ul', { cls: 'led' });
-    rows.forEach(function (o) {
-      ul.appendChild(el('li', {}, [el('span', { cls: 'st ' + o.status, text: ST[o.status] || o.status }), el('b', { text: o.name }), ', ' + o.place + '. ' + (o.expected_opening ? 'Expected: ' + o.expected_opening + '. ' : (o.status === 'announced' || o.status === 'opening_soon' ? 'No date yet. ' : '')), link(o.source.name, o.source.url, 'k')]));
+  function placeMeta(p) { return [p.hours, p.park, p.note].filter(Boolean).join(' '); }
+  function freeCards(places, kind) {
+    var ul = el('ul', { cls: 'cards' });
+    places.filter(function (p) { return !kind || p.cat === kind; }).forEach(function (p) {
+      ul.appendChild(el('li', {}, [figure(p.img), el('span', { cls: 'where', text: p.cat + ' · ' + p.area }), el('b', {}, [link(p.n, p.u)]), el('p', { text: p.c }), el('p', { cls: 'k', style: 'text-transform:none;letter-spacing:0;font-size:12.5px', text: placeMeta(p) }), el('span', { cls: 'k', text: 'Checked ' + shortDate(p.v) })]));
     });
-    if (!rows.length) ul.appendChild(el('li', { text: 'Nothing on the tracker right now.' }));
     return ul;
   }
-  function rabbit(root, data) {
-    var R = data.discoveries.filter(function (d) { return d.uses.indexOf('rabbit-hole') > -1; });
+  function freeFeature(places) {
+    var withPic = places.filter(function (p) { return p.img && IMG && IMG[p.img]; }), pool = withPic.length ? withPic : places;
+    if (!pool.length) return null;
+    var p = pool[dayIndex() % pool.length];
+    return el('div', { cls: 'feat' }, [figure(p.img), el('div', {}, [el('span', { cls: 'where', text: 'Free any day · ' + p.area }), el('b', {}, [link(p.n, p.u)]), p.c])]);
+  }
+  var ST = { announced: 'Announced', under_construction: 'Under construction', opening_soon: 'Opening soon', opened: 'Now open', closing: 'Closing', closed: 'Closed', proposed: 'Proposed', delayed: 'Delayed', cancelled: 'Cancelled' };
+  function openingRows(data) {
+    var order = ['opening_soon', 'under_construction', 'announced', 'proposed', 'delayed', 'opened', 'closing', 'closed', 'cancelled'];
+    function age(s) { return s ? (now - new Date(s + 'T12:00')) / 864e5 : 0; }
+    return data.openings.filter(function (o) { return !((o.status === 'opened' && age(o.opened_on) > 60) || ((o.status === 'closed' || o.status === 'cancelled') && age(o.verified) > 45)); })
+      .sort(function (a, b) { return order.indexOf(a.status) - order.indexOf(b.status); });
+  }
+  function openingItem(o) {
+    var when = o.status === 'opened' ? (o.opened_on ? 'Opened ' + shortDate(o.opened_on) + '. ' : '') : o.expected_opening ? 'Expected: ' + o.expected_opening + '. ' : (/announced|opening_soon|under_construction/.test(o.status) ? 'No date yet. ' : '');
+    return el('li', {}, [el('span', { cls: 'st ' + o.status, text: ST[o.status] || o.status }), el('b', { text: o.name }), ', ' + o.place + '. ' + (o.what ? o.what + ' ' : '') + when, link(o.source.name, o.source.url, 'k'), o.verified ? el('span', { cls: 'k', text: ' · checked ' + shortDate(o.verified) }) : null]);
+  }
+  function openingList(data, max, pick) {
+    var rows = openingRows(data); if (pick) rows = rows.filter(pick); if (max) rows = rows.slice(0, max);
+    var ul = el('ul', { cls: 'led' }); rows.forEach(function (o) { ul.appendChild(openingItem(o)); });
+    if (!rows.length) ul.appendChild(el('li', { text: 'Nothing here right now.' }));
+    return ul;
+  }
+  function rabbit(root, data, opts) {
+    opts = opts || {};
+    var ALL = data.discoveries.filter(function (d) { return (d.uses || []).indexOf('rabbit-hole') > -1; }), R = ALL;
     var KEY = 'nn-rh-seen', seen = [];
     try { seen = JSON.parse(sessionStorage.getItem(KEY) || '[]'); } catch (e) { /* ignore */ }
-    var k = el('span', { cls: 'k', text: 'Cincinnati Rabbit Hole' }), t = el('h3', { text: '' }), d = el('p', {}), s = el('span', { cls: 'k' });
-    var btn = el('button', { type: 'button', text: 'Show me another' });
+    var k = el('span', { cls: 'k', text: 'Cincinnati Rabbit Hole' }), t = el('h3', { text: '' }), d = el('p', {}), s = el('span', { cls: 'k' }), fig = el('div', {}), share = el('span', { cls: 'k' });
+    var btn = el('button', { type: 'button', text: 'Show me another' }), box = el('div', { cls: 'hole' });
     function pick() {
       var left = R.filter(function (r) { return seen.indexOf(r.id) < 0; });
-      if (!left.length) { var last = seen[seen.length - 1]; seen = []; left = R.filter(function (r) { return r.id !== last; }); }
-      var r = left[Math.floor(Math.random() * left.length)]; seen.push(r.id);
+      if (!left.length) { var last = seen[seen.length - 1]; seen = []; left = R.filter(function (r) { return r.id !== last; }); if (!left.length) left = R; }
+      return left[Math.floor(Math.random() * left.length)];
+    }
+    function show(r, label) {
+      r = r || pick(); if (seen.indexOf(r.id) < 0) seen.push(r.id);
       try { sessionStorage.setItem(KEY, JSON.stringify(seen)); } catch (e) { /* ignore */ }
-      return r;
+      k.textContent = (label || 'Cincinnati Rabbit Hole') + ' · ' + r.category + ' · ' + (r.when_display || r.when);
+      t.textContent = r.title; d.textContent = r.description; s.innerHTML = ''; s.appendChild(document.createTextNode(r.sources.length > 1 ? 'Sources: ' : 'Source: '));
+      r.sources.forEach(function (x, i) { if (i) s.appendChild(document.createTextNode(' · ')); var a = link(x.name || 'Read the source', x.url); a.setAttribute('aria-label', (x.name || 'Source') + ', source for: ' + r.title); s.appendChild(a); });
+      if (/folklore|alleged/.test(r.claim_type || '')) s.appendChild(document.createTextNode(' · includes a story told, not proven'));
+      fig.innerHTML = ''; var f = figure(r.img); if (f) fig.appendChild(f); fig.style.display = f ? '' : 'none'; box.className = 'hole' + (f ? ' pic' : '');
+      share.innerHTML = ''; share.appendChild(link('Link to this story', SITE + '/rabbit-hole?d=' + encodeURIComponent(r.id)));
+      nudge();
     }
-    function show() {
-      var r = pick(); k.textContent = 'Cincinnati Rabbit Hole · ' + r.category + ' · ' + r.when;
-      t.textContent = r.title; d.textContent = r.description; s.innerHTML = '';
-      var a = link('Read the source', r.sources[0].url); a.setAttribute('aria-label', 'Read the source for: ' + r.title); s.appendChild(a);
-      if (/folklore|alleged/.test(r.claim_type)) s.appendChild(document.createTextNode(' · includes a story told, not proven'));
+    btn.addEventListener('click', function () { show(); });
+    var acts = el('div', { cls: 'acts' }, [btn]);
+    if (opts.filters) {
+      var cats = []; ALL.forEach(function (r) { if (cats.indexOf(r.category) < 0) cats.push(r.category); }); cats.sort();
+      var sel = el('select', { 'aria-label': 'Topic' }, [el('option', { value: '', text: 'Every topic' })].concat(cats.map(function (c) { return el('option', { value: c, text: c.charAt(0).toUpperCase() + c.slice(1) }); })));
+      sel.addEventListener('change', function () { R = sel.value ? ALL.filter(function (r) { return r.category === sel.value; }) : ALL; seen = []; show(); });
+      acts.appendChild(sel);
     }
-    btn.addEventListener('click', show);
-    root.appendChild(el('div', { cls: 'hole' }, [el('div', {}, [k, el('div', { 'aria-live': 'polite' }, [t, d]), s]), btn]));
-    if (R.length) show(); else t.textContent = 'The Rabbit Hole is empty for the moment.';
+    acts.appendChild(share);
+    box.appendChild(fig); box.appendChild(el('div', {}, [k, el('div', { 'aria-live': 'polite' }, [t, d]), s, acts])); root.appendChild(box);
+    if (!ALL.length) { t.textContent = 'The Rabbit Hole is empty for the moment.'; return; }
+    var want = opts.id && ALL.filter(function (r) { return r.id === opts.id; })[0];
+    if (want) show(want); else if (opts.daily) show(ALL[dayIndex() % ALL.length], 'Today’s discovery'); else show();
   }
-  function onThisDay(root, data) {
-    var md = pad(now.getMonth() + 1) + '-' + pad(now.getDate());
-    var dated = data.discoveries.filter(function (r) { return r.month_day; });
-    var hit = dated.filter(function (r) { return r.month_day === md; })[0], o = hit;
-    function doy(s) { return (+s.slice(0, 2) - 1) * 31 + (+s.slice(3)); }
-    if (!o) { var t0 = doy(md); dated.sort(function (a, b) { return ((doy(a.month_day) - t0 + 372) % 372) - ((doy(b.month_day) - t0 + 372) % 372); }); o = dated[0]; }
-    if (!o) { root.appendChild(el('p', { cls: 'empty', text: 'Nothing in the files yet.' })); return; }
-    var label = hit ? 'It happened today' : 'Nothing verified for ' + MON[now.getMonth()] + ' ' + now.getDate() + ' yet. Next date in the files:';
-    root.appendChild(el('div', { cls: 'head' }, [el('h2', { text: 'On this day' }), el('span', { cls: 'k', text: label })]));
-    root.appendChild(el('div', { cls: 'otd' }, [el('div', { cls: 'date', text: MON[+o.month_day.slice(0, 2) - 1] + ' ' + (+o.month_day.slice(3)) }),
-      el('div', {}, [el('h3', { text: o.title }), el('p', { text: o.description }), el('span', { cls: 'k' }, [link('Source', o.sources[0].url), ' · ' + o.when])])]));
+  function onThisDay(root, data, opts) {
+    opts = opts || {};
+    var md = pad(now.getMonth() + 1) + '-' + pad(now.getDate()), nice = MON[now.getMonth()] + ' ' + now.getDate();
+    var hit = data.discoveries.filter(function (r) { return r.month_day === md; })[0];
+    if (!hit && opts.home) return false;
+    if (hit) {
+      root.appendChild(el('div', { cls: 'head' }, [el('h2', { text: 'On this day' }), el('span', { cls: 'k', text: 'It happened on ' + nice })]));
+      root.appendChild(el('div', { cls: 'otd' }, [el('div', { cls: 'date', text: nice }), el('div', {}, [el('h3', { text: hit.title }), el('p', { text: hit.description }), el('span', { cls: 'k' }, [link(hit.sources[0].name || 'Source', hit.sources[0].url), ' · ' + (hit.when_display || hit.when)])])]));
+      return true;
+    }
+    root.appendChild(el('div', { cls: 'head' }, [el('h2', { text: 'On this day' }), el('span', { cls: 'k', text: 'No verified entry for ' + nice + ' yet' })]));
+    root.appendChild(el('p', { text: 'We only print dates we can source, and our calendar is still filling in. Nothing in the files happened on ' + nice + ', so here is a story from another day instead.' }));
+    var o = data.discoveries[dayIndex() % data.discoveries.length];
+    if (o) root.appendChild(el('div', { cls: 'otd' }, [el('div', { cls: 'k', text: 'From the files · not today’s date' }), el('div', {}, [el('h3', { text: o.title }), el('p', { text: o.description }), el('span', { cls: 'k' }, [link(o.sources[0].name || 'Source', o.sources[0].url), ' · ' + (o.when_display || o.when)])])]));
+    return true;
   }
   function section(id, kids) { return el('section', { cls: 'sec', id: id }, kids); }
 
   /* ---------- views ---------- */
   var VIEWS = {
     'home-top': function (root) {
-      return Promise.all([getJSON('data/home.json'), getJSON('data/events.json')]).then(function (r) {
+      return Promise.all([getJSON('data/home.json'), getJSON('data/events.json', 'events'), images()]).then(function (r) {
         var h = r[0], ev = r[1], strip = h.strip || {};
         var left = Math.ceil((new Date((strip.lights_until || '2000-01-01') + 'T23:59') - now) / 864e5);
         root.appendChild(el('div', { cls: 'top k' }, [el('span', { text: now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }) }),
           el('span', { text: (strip.weather || '') + (strip.chili ? ' Chili weather: yes.' : '') }), el('span', { text: left > 0 ? left + ' nights of zoo lights left' : '' })]));
         root.appendChild(el('div', { cls: 'flag' }, [el('p', { cls: 'name' }, ['Nati', el('span', { text: 'Notes' })]),
           el('p', { cls: 'tag' }, ['There’s more to the Nati.', el('small', { text: 'News, things to do and local curiosities from across Greater Cincinnati. Updated through the week, with one good email on Thursdays.' })])]));
-        root.appendChild(el('nav', { cls: 'nav', 'aria-label': 'Sections' }, [link('Events', SITE + '/events'), link('Cincy for $0', SITE + '/cincy-for-0'), link('Coming Soon', SITE + '/coming-soon'), link('Rabbit Hole', SITE + '/rabbit-hole'), link('On This Day', SITE + '/on-this-day'), link('Newsletter', SITE + '/archive')]));
+        root.appendChild(el('nav', { cls: 'nav', 'aria-label': 'Sections' }, [link('Events', SITE + '/events'), link('Cincy for $0', SITE + '/cincy-for-0'), link('Coming Soon', SITE + '/coming-soon'), link('Rabbit Hole', SITE + '/rabbit-hole'), link('Newsletter', SITE + '/archive'), link('About', SITE + '/about')]));
         var L = h.lead, body = el('div', {}, [el('span', { cls: 'k' }, [el('span', { cls: 'hl', text: L.kicker }), ' · ' + L.where + ' · ' + L.date]), el('h3', { text: L.title })]);
-        if (L.image && /^https:\/\//.test(L.image.url)) { body.appendChild(el('img', { src: L.image.url, alt: L.image.alt || '', loading: 'lazy' })); body.appendChild(el('p', { cls: 'k', text: L.image.credit || '' })); }
+        var lf = figure(L.img); if (lf) body.appendChild(lf);
         body.appendChild(el('p', { text: L.body[0] }));
         if (L.numbers) body.appendChild(el('div', { cls: 'math', 'aria-label': 'The numbers' }, L.numbers.map(function (n) { return el('div', {}, [el('b', { text: n[0] }), el('span', { text: n[1] })]); })));
         L.body.slice(1).forEach(function (p) { body.appendChild(el('p', { text: p })); });
         var src = el('p', { cls: 'k' }, ['Sources: ']); L.sources.forEach(function (s, i) { if (i) src.appendChild(document.createTextNode(' · ')); src.appendChild(link(s[0], s[1])); }); body.appendChild(src);
         var rail = el('ul', {}); h.rail.forEach(function (x) { rail.appendChild(el('li', {}, [el('span', { cls: 'where', text: x[0] }), el('b', { text: x[1] }), x[2] ? x[2] + ' ' : '', link(x[3], x[4], 'k')])); });
         root.appendChild(el('section', { cls: 'lead', 'aria-label': 'Around the Nati' }, [body, el('aside', { cls: 'rail', 'aria-label': 'Also this week' }, [el('span', { cls: 'k', text: 'Also this week' }), rail])]));
+        if (h.updated) root.insertBefore(el('p', { cls: 'k', style: 'margin:-18px 0 22px', text: 'Front page updated ' + ago(h.updated) }), null);
         var live = ev.events.filter(function (e) { return !over(e); }), pickRows = live.filter(function (e) { return weekend(e, 0); });
         if (pickRows.length < 3) pickRows = live;
         var ul = el('ul', { cls: 'ev' }); eventList(ul, pickRows.slice(0, 6), 'Nothing on the calendar right now. New listings arrive through the week.');
@@ -222,23 +295,23 @@
       });
     },
     'home-more': function (root) {
-      return Promise.all([getJSON('data/events.json'), getJSON('data/openings.json'), getJSON('data/discoveries.json')]).then(function (r) {
-        var free = section('free', [el('div', { cls: 'head' }, [el('h2', { text: 'Cincy for $0' }), el('span', { cls: 'k', text: 'No ticket, no catch' })]), freeItems(r[0], 3), link('Everything free →', SITE + '/cincy-for-0', 'more')]);
-        var soon = section('soon', [el('div', { cls: 'head' }, [el('h2', { text: 'Coming soon' }), el('span', { cls: 'k', text: 'Checked ' + ago(r[1].generated_at) })]), openingList(r[1], 5), link('The full tracker →', SITE + '/coming-soon', 'more')]);
+      return Promise.all([getJSON('data/events.json', 'events'), getJSON('data/openings.json', 'openings'), getJSON('data/discoveries.json', 'discoveries'), getJSON('data/free.json', 'places').catch(function () { return { places: [] }; }), images()]).then(function (r) {
+        var free = section('free', [el('div', { cls: 'head' }, [el('h2', { text: 'Cincy for $0' }), el('span', { cls: 'k', text: 'No ticket, no catch' })]), freeFeature(r[3].places), freeItems(r[0], 3), link('Everything free →', SITE + '/cincy-for-0', 'more')]);
+        var soon = section('soon', [el('div', { cls: 'head' }, [el('h2', { text: 'Coming soon' }), el('span', { cls: 'k', text: 'Checked ' + ago(r[1].generated_at) })]), openingList(r[1], 6), link('The full tracker →', SITE + '/coming-soon', 'more')]);
         root.appendChild(el('div', { cls: 'two' }, [free, soon]));
-        var rh = el('section', { cls: 'sec', id: 'rabbit', style: 'border-top:0;padding-top:0' }); rabbit(rh, r[2]); root.appendChild(rh);
-        var otd = section('otd', []); onThisDay(otd, r[2]); root.appendChild(otd);
+        var rh = el('section', { cls: 'sec', id: 'rabbit', style: 'border-top:0;padding-top:0' }); rabbit(rh, r[2], { daily: true }); rh.appendChild(link('Into the Rabbit Hole →', SITE + '/rabbit-hole', 'more')); root.appendChild(rh);
+        var otd = section('otd', []); if (onThisDay(otd, r[2], { home: true })) root.appendChild(otd);
       });
     },
     events: function (root) {
-      return getJSON('data/events.json').then(function (data) {
+      return getJSON('data/events.json', 'events').then(function (data) {
         var live = data.events.filter(function (e) { return !over(e); }), f = 'all', area = '';
         var ul = el('ul', { cls: 'ev', 'aria-live': 'polite' }), count = el('span', {});
         var filters = [['all', 'Everything'], ['today', 'Today'], ['wknd', 'This weekend'], ['next', 'Next weekend'], ['free', 'Free'], ['kids', 'Bring the kids']];
         var ctl = el('div', { cls: 'ctl', role: 'group', 'aria-label': 'Filter events' });
         function draw() {
           var rows = live.filter(function (e) { return (!area || e.a === area) && (f === 'all' || (f === 'today' && e.d === today) || (f === 'wknd' && weekend(e, 0)) || (f === 'next' && weekend(e, 7)) || (f === 'free' && e.p === 0) || (f === 'kids' && e.f)); });
-          eventList(ul, rows, 'Nothing matches yet. Try another day or area. Listings outside the city are still thin.');
+          eventList(ul, rows, 'Nothing matches right now. Try another day or area.', true);
           count.textContent = rows.length + ' of ' + live.length + ' events';
         }
         filters.forEach(function (x) {
@@ -246,7 +319,7 @@
           b.addEventListener('click', function () { f = x[0]; Array.prototype.forEach.call(ctl.querySelectorAll('button'), function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); }); draw(); });
           ctl.appendChild(b);
         });
-        var sel = el('select', { id: 'nn-area', 'aria-label': 'Area' }, [['', 'Everywhere'], ['core', 'Downtown and OTR'], ['hoods', 'City neighborhoods'], ['burbs', 'Suburbs'], ['nky', 'Northern Kentucky']].map(function (o) { return el('option', { value: o[0], text: o[1] }); }));
+        var sel = el('select', { id: 'nn-area', 'aria-label': 'Area' }, [['', 'Everywhere'], ['core', 'Downtown and OTR'], ['hoods', 'City neighborhoods'], ['burbs', 'Hamilton County suburbs'], ['outer', 'Butler, Warren and Clermont'], ['nky', 'Northern Kentucky'], ['ind', 'Southeast Indiana']].filter(function (o) { return !o[0] || live.some(function (e) { return e.a === o[0]; }); }).map(function (o) { return el('option', { value: o[0], text: o[1] }); }));
         sel.addEventListener('change', function () { area = sel.value; draw(); }); ctl.appendChild(sel);
         var sec = section('events', [el('div', { cls: 'head' }, [el('h2', { text: 'What’s on' }), el('span', { cls: 'k' }, [count])])]);
         status(sec, data); sec.appendChild(ctl); sec.appendChild(ul); sec.appendChild(freshLine(data)); root.appendChild(sec); draw();
@@ -258,21 +331,34 @@
       });
     },
     free: function (root) {
-      return getJSON('data/events.json').then(function (data) {
-        var sec = section('free', [el('div', { cls: 'head' }, [el('h2', { text: 'Cincy for $0' }), el('span', { cls: 'k', text: 'No ticket, no catch' })])]);
-        status(sec, data); sec.appendChild(el('p', { cls: 'sub2', text: 'On the calendar' })); sec.appendChild(freeItems(data, 50));
-        sec.appendChild(el('p', { cls: 'sub2', text: 'Free any day' })); sec.appendChild(freeAlways(data)); sec.appendChild(freshLine(data, '"Free" here means no purchase, membership or admission required')); root.appendChild(sec);
+      return Promise.all([getJSON('data/events.json', 'events'), getJSON('data/free.json', 'places'), images()]).then(function (r) {
+        var data = r[0], places = r[1].places;
+        var sec = section('free', [el('div', { cls: 'head' }, [el('h2', { text: 'Free on the calendar' }), el('span', { cls: 'k', text: 'No ticket, no catch' })])]);
+        status(sec, data); sec.appendChild(freeItems(data, 50)); sec.appendChild(freshLine(data, '"Free" means no purchase, membership or admission required')); root.appendChild(sec);
+        var kinds = []; places.forEach(function (p) { if (kinds.indexOf(p.cat) < 0) kinds.push(p.cat); }); kinds.sort();
+        var holder = el('div', { 'aria-live': 'polite' }), count = el('span', { cls: 'k' }), ctl = el('div', { cls: 'ctl', role: 'group', 'aria-label': 'Filter free places' });
+        function draw(kind) { holder.innerHTML = ''; holder.appendChild(freeCards(places, kind)); count.textContent = places.filter(function (p) { return !kind || p.cat === kind; }).length + ' places'; nudge(); }
+        [''].concat(kinds).forEach(function (kd) {
+          var b = el('button', { type: 'button', 'aria-pressed': kd === '' ? 'true' : 'false', text: kd || 'Everything' });
+          b.addEventListener('click', function () { Array.prototype.forEach.call(ctl.querySelectorAll('button'), function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); }); draw(kd); });
+          ctl.appendChild(b);
+        });
+        var sec2 = section('free-always', [el('div', { cls: 'head' }, [el('h2', { text: 'Free any day' }), count]), ctl, holder, el('p', { cls: 'k', style: 'margin-top:14px;text-transform:none;letter-spacing:0', text: 'Hours and parking rules change. Each place links to its own page; check it before you go. Checked ' + shortDate(r[1].updated) + '.' })]);
+        root.appendChild(sec2); draw('');
       });
     },
     soon: function (root) {
-      return getJSON('data/openings.json').then(function (data) {
-        var sec = section('soon', [el('div', { cls: 'head' }, [el('h2', { text: 'Coming soon' }), el('span', { cls: 'k', text: 'Checked ' + ago(data.generated_at) })])]);
-        status(sec, data); sec.appendChild(openingList(data, 0));
-        sec.appendChild(el('p', { cls: 'k', style: 'margin-top:10px', text: '"Announced" means the business said so publicly. Permits and rumors are not listed.' })); root.appendChild(sec);
+      return getJSON('data/openings.json', 'openings').then(function (data) {
+        var sec = section('soon', [el('div', { cls: 'head' }, [el('h2', { text: 'On the way' }), el('span', { cls: 'k', text: 'Checked ' + ago(data.generated_at) })])]);
+        status(sec, data); sec.appendChild(openingList(data, 0, function (o) { return /opening_soon|under_construction|announced|proposed|delayed/.test(o.status); }));
+        sec.appendChild(el('p', { cls: 'k', style: 'margin-top:10px', text: '"Announced" means the business or owner said so publicly. Permits and rumors are not listed.' })); root.appendChild(sec);
+        root.appendChild(section('opened', [el('div', { cls: 'head' }, [el('h2', { text: 'Now open' }), el('span', { cls: 'k', text: 'Kept here for 60 days' })]), openingList(data, 0, function (o) { return o.status === 'opened'; })]));
+        var bye = openingRows(data).filter(function (o) { return /closing|closed|cancelled/.test(o.status); });
+        if (bye.length) root.appendChild(section('closing', [el('div', { cls: 'head' }, [el('h2', { text: 'Saying goodbye' }), el('span', { cls: 'k', text: 'Closings and cancellations' })]), openingList(data, 0, function (o) { return /closing|closed|cancelled/.test(o.status); })]));
       });
     },
-    rabbit: function (root) { return getJSON('data/discoveries.json').then(function (data) { var s = el('section', { id: 'rabbit' }); status(s, data); rabbit(s, data); root.appendChild(s); }); },
-    otd: function (root) { return getJSON('data/discoveries.json').then(function (data) { var s = section('otd', []); status(s, data); onThisDay(s, data); root.appendChild(s); }); }
+    rabbit: function (root) { return Promise.all([getJSON('data/discoveries.json', 'discoveries'), images()]).then(function (r) { var data = r[0], s = el('section', { id: 'rabbit' }); status(s, data); rabbit(s, data, { filters: true, id: topParam('d') }); s.appendChild(el('p', { cls: 'k', style: 'margin-top:10px', text: data.discoveries.length + ' stories in the files. Each one is checked against the sources shown.' })); root.appendChild(s); }); },
+    otd: function (root) { return getJSON('data/discoveries.json', 'discoveries').then(function (data) { var s = section('otd', []); status(s, data); onThisDay(s, data); root.appendChild(s); }); }
   };
 
   /* The host page sizes this frame to its content. Web fonts arrive late and change the height, so ask it to measure again. */

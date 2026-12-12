@@ -1,7 +1,7 @@
 {
- "schema": 1,
- "stage": "staging",
- "generated_at": "2026-12-12T11:10:00-05:00",
+ "schema": 2,
+ "stage": "candidate",
+ "generated_at": "2026-12-12T12:05:00-05:00",
  "discoveries": [
   {
    "id": "roebling-opening",
@@ -22,7 +22,9 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/John_A._Roebling_Suspension_Bridge"
     }
-   ]
+   ],
+   "img": "roebling",
+   "source_count": 1
   },
   {
    "id": "subway",
@@ -40,10 +42,17 @@
    "claim_type": "documented",
    "sources": [
     {
+     "name": "City of Cincinnati, Transportation & Engineering",
+     "url": "https://www.cincinnati-oh.gov/dote/about-transportation-engineering/historical-information/the-cincinnati-subway/",
+     "supports": "start of digging on Jan. 28, 1920"
+    },
+    {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Cincinnati_Subway"
     }
-   ]
+   ],
+   "img": "subway",
+   "source_count": 2
   },
   {
    "id": "martha",
@@ -64,7 +73,9 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Martha_(passenger_pigeon)"
     }
-   ]
+   ],
+   "img": "martha",
+   "source_count": 1
   },
   {
    "id": "incas",
@@ -84,7 +95,9 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Cincinnati_Zoo_and_Botanical_Garden"
     }
-   ]
+   ],
+   "img": "carolina-parakeet",
+   "source_count": 1
   },
   {
    "id": "first-night-game",
@@ -105,7 +118,9 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Crosley_Field"
     }
-   ]
+   ],
+   "img": "crosley-1969",
+   "source_count": 1
   },
   {
    "id": "crosley-home-plate",
@@ -126,7 +141,9 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Crosley_Field"
     }
-   ]
+   ],
+   "img": "crosley-1969",
+   "source_count": 1
   },
   {
    "id": "ingalls",
@@ -144,10 +161,16 @@
    "claim_type": "documented, with one alleged anecdote",
    "sources": [
     {
+     "name": "American Society of Civil Engineers",
+     "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/ingalls-building",
+     "supports": "first reinforced concrete skyscraper; 16 stories; 1903"
+    },
+    {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Ingalls_Building"
     }
-   ]
+   ],
+   "source_count": 2
   },
   {
    "id": "carew",
@@ -167,7 +190,9 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Carew_Tower"
     }
-   ]
+   ],
+   "img": "carew",
+   "source_count": 1
   },
   {
    "id": "play-doh",
@@ -185,10 +210,16 @@
    "claim_type": "documented",
    "sources": [
     {
+     "name": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/innovation/accidental-invention-play-doh-180973527/",
+     "supports": "wallpaper cleaner origin and the move to a toy"
+    },
+    {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Play-Doh"
     }
-   ]
+   ],
+   "source_count": 2
   },
   {
    "id": "observatory",
@@ -209,7 +240,9 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Cincinnati_Observatory"
     }
-   ]
+   ],
+   "img": "observatory",
+   "source_count": 1
   },
   {
    "id": "wlw",
@@ -229,7 +262,8 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/WLW"
     }
-   ]
+   ],
+   "source_count": 1
   },
   {
    "id": "chili",
@@ -246,10 +280,17 @@
    "claim_type": "documented",
    "sources": [
     {
+     "name": "CityBeat",
+     "url": "http://citybeat.com/cincinnati/article-33127-so_you%E2%80%99ve_pr.html",
+     "supports": "the Kiradjieff brothers and the Empress name"
+    },
+    {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Cincinnati_chili"
     }
-   ]
+   ],
+   "img": "chili",
+   "source_count": 2
   },
   {
    "id": "music-hall",
@@ -270,7 +311,9 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Cincinnati_Music_Hall"
     }
-   ]
+   ],
+   "img": "music-hall",
+   "source_count": 1
   },
   {
    "id": "time-store",
@@ -292,7 +335,8 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Cincinnati_Time_Store"
     }
-   ]
+   ],
+   "source_count": 1
   },
   {
    "id": "the-beast",
@@ -313,7 +357,9 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/The_Beast_(roller_coaster)"
     }
-   ]
+   ],
+   "img": "beast",
+   "source_count": 1
   },
   {
    "id": "redlegs",
@@ -333,7 +379,8 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Cincinnati_Reds"
     }
-   ]
+   ],
+   "source_count": 1
   },
   {
    "id": "sabin",
@@ -350,10 +397,16 @@
    "claim_type": "documented",
    "sources": [
     {
+     "name": "University of Cincinnati, Albert B. Sabin archives",
+     "url": "http://sabin.uc.edu/",
+     "supports": "Sabin's work in Cincinnati; does not confirm the 78,476 figure"
+    },
+    {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Albert_Sabin"
     }
-   ]
+   ],
+   "source_count": 2
   },
   {
    "id": "heimlich",
@@ -370,10 +423,16 @@
    "claim_type": "documented",
    "sources": [
     {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/world-us-canada-36400365",
+     "supports": "the technique dating to 1974"
+    },
+    {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Henry_Heimlich"
     }
-   ]
+   ],
+   "source_count": 2
   },
   {
    "id": "fountain",
@@ -394,7 +453,9 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Tyler_Davidson_Fountain"
     }
-   ]
+   ],
+   "img": "fountain",
+   "source_count": 1
   },
   {
    "id": "findlay",
@@ -412,10 +473,17 @@
    "claim_type": "documented",
    "sources": [
     {
+     "name": "Findlay Market",
+     "url": "http://www.findlaymarket.org/history",
+     "supports": "founding in 1852 and oldest-market claim"
+    },
+    {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Findlay_Market"
     }
-   ]
+   ],
+   "img": "findlay",
+   "source_count": 2
   },
   {
    "id": "fire-department",
@@ -433,10 +501,16 @@
    "claim_type": "documented",
    "sources": [
     {
+     "name": "City of Cincinnati Fire Department",
+     "url": "http://www.cincinnati-oh.gov/fire/about-fire/",
+     "supports": "organized in 1853; oldest fully paid professional department"
+    },
+    {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Cincinnati_Fire_Department"
     }
-   ]
+   ],
+   "source_count": 2
   },
   {
    "id": "inclines",
@@ -457,7 +531,9 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Mount_Adams_Incline"
     }
-   ]
+   ],
+   "img": "incline-1905",
+   "source_count": 1
   },
   {
    "id": "otr-name",
@@ -478,7 +554,8 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Over-the-Rhine"
     }
-   ]
+   ],
+   "source_count": 1
   },
   {
    "id": "sunlite-pool",
@@ -499,7 +576,8 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Coney_Island_(Cincinnati,_Ohio)"
     }
-   ]
+   ],
+   "source_count": 1
   },
   {
    "id": "covington-basilica",
@@ -520,7 +598,9 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_the_Assumption_(Covington,_Kentucky)"
     }
-   ]
+   ],
+   "img": "basilica",
+   "source_count": 1
   },
   {
    "id": "union-terminal",
@@ -541,7 +621,9 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Cincinnati_Union_Terminal"
     }
-   ]
+   ],
+   "img": "union-terminal",
+   "source_count": 1
   },
   {
    "id": "zoo-opening",
@@ -562,7 +644,9 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Cincinnati_Zoo_and_Botanical_Garden"
     }
-   ]
+   ],
+   "img": "zoo",
+   "source_count": 1
   },
   {
    "id": "springer",
@@ -583,7 +667,10 @@
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Jerry_Springer"
     }
-   ]
+   ],
+   "source_count": 1
   }
- ]
+ ],
+ "two_source_count": 8,
+ "note": "History records. 'sources' lists every source checked; 'supports' says which part of the claim that source backs. Records with one source rest on Wikipedia alone and are being strengthened."
 }
