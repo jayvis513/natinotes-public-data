@@ -19,12 +19,17 @@
    "claim_type": "documented",
    "sources": [
     {
+     "name": "WCPO",
+     "url": "https://www.wcpo.com/news/transportation-development/roebling-suspension-bridge-may-be-closed-until-june",
+     "supports": "world's longest suspension bridge when it opened in 1866; does not confirm the 166,000 figure"
+    },
+    {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/John_A._Roebling_Suspension_Bridge"
     }
    ],
    "img": "roebling",
-   "source_count": 1
+   "source_count": 2
   },
   {
    "id": "subway",
@@ -187,12 +192,17 @@
    "claim_type": "documented",
    "sources": [
     {
+     "name": "WCPO",
+     "url": "https://www.wcpo.com/news/insider/carew-tower-files-condo-conversion-plan-with-hamilton-county",
+     "supports": "Carew Tower as the city's second-tallest building today"
+    },
+    {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Carew_Tower"
     }
    ],
    "img": "carew",
-   "source_count": 1
+   "source_count": 2
   },
   {
    "id": "play-doh",
@@ -308,12 +318,17 @@
    "claim_type": "documented history; hauntings are folklore",
    "sources": [
     {
+     "name": "Cincinnati Arts Association",
+     "url": "https://www.cincinnatiarts.org/music-hall-home",
+     "supports": "built in 1878; does not cover the cemetery history"
+    },
+    {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Cincinnati_Music_Hall"
     }
    ],
    "img": "music-hall",
-   "source_count": 1
+   "source_count": 2
   },
   {
    "id": "time-store",
@@ -397,6 +412,11 @@
    "claim_type": "documented",
    "sources": [
     {
+     "name": "Cincinnati Children's Hospital",
+     "url": "http://www.cincinnatichildrens.org/about/history/sabin.htm",
+     "supports": "first Sabin Sunday in Cincinnati on April 24, 1960; does not confirm the 78,476 figure"
+    },
+    {
      "name": "University of Cincinnati, Albert B. Sabin archives",
      "url": "http://sabin.uc.edu/",
      "supports": "Sabin's work in Cincinnati; does not confirm the 78,476 figure"
@@ -406,7 +426,7 @@
      "url": "https://en.wikipedia.org/wiki/Albert_Sabin"
     }
    ],
-   "source_count": 2
+   "source_count": 3
   },
   {
    "id": "heimlich",
@@ -618,12 +638,17 @@
    "claim_type": "documented",
    "sources": [
     {
+     "name": "WLWT",
+     "url": "https://www.wlwt.com/article/cincinnati-museum-center-reopens-at-union-terminal/25210300",
+     "supports": "the 1933 opening; does not cover the Super Friends link"
+    },
+    {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Cincinnati_Union_Terminal"
     }
    ],
    "img": "union-terminal",
-   "source_count": 1
+   "source_count": 2
   },
   {
    "id": "zoo-opening",
@@ -664,13 +689,18 @@
    "claim_type": "documented",
    "sources": [
     {
+     "name": "FOX19",
+     "url": "https://www.fox19.com/story/36962386/jerry-springer-announces-decision-on-running-for-governor",
+     "supports": "Springer as a former Cincinnati mayor"
+    },
+    {
      "name": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Jerry_Springer"
     }
    ],
-   "source_count": 1
+   "source_count": 2
   }
  ],
- "two_source_count": 8,
+ "two_source_count": 13,
  "note": "History records. 'sources' lists every source checked; 'supports' says which part of the claim that source backs. Records with one source rest on Wikipedia alone and are being strengthened."
 }

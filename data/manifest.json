@@ -2,7 +2,7 @@
  "schema": 2,
  "stage": "candidate",
  "generated_at": "2026-12-12T12:05:00-05:00",
- "snapshot": "data/snapshots/2026-12-12T1146",
+ "snapshot": "data/snapshots/2026-12-12T1153",
  "files": [
   "data/home.json",
   "data/events.json",
@@ -16,7 +16,7 @@
   "data/events.json": "c30fec8031689e5d",
   "data/free.json": "5f3980a9327d4a3d",
   "data/openings.json": "f8d64c1be80e06a5",
-  "data/discoveries.json": "6982f0a180320dc9",
+  "data/discoveries.json": "dcec2cfd37616a05",
   "data/images.json": "fdb6a2dcefa96dd3"
  },
  "counts": {
@@ -25,7 +25,7 @@
   "free_places": 20,
   "openings": 13,
   "discoveries": 28,
-  "discoveries_two_sources": 8,
+  "discoveries_two_sources": 13,
   "images": 36
  },
  "rollback": "Copy the files from an earlier folder under data/snapshots/ back into data/ and commit."

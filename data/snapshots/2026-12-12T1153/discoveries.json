@@ -1,0 +1,706 @@
+{
+ "schema": 2,
+ "stage": "candidate",
+ "generated_at": "2026-12-12T12:05:00-05:00",
+ "discoveries": [
+  {
+   "id": "roebling-opening",
+   "title": "The bridge that drew 166,000 walkers in two days",
+   "description": "The Roebling Suspension Bridge opened to pedestrians on Dec. 1, 1866, and more than 166,000 people crossed in the first two days. Its 1,057-foot main span was the longest of any suspension bridge in the world. Its designer went on to draw up the Brooklyn Bridge.",
+   "when": "Dec. 1, 1866",
+   "month_day": "12-01",
+   "place": "Ohio River between Cincinnati and Covington",
+   "category": "engineering",
+   "uses": [
+    "rabbit-hole",
+    "on-this-day",
+    "trivia"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "WCPO",
+     "url": "https://www.wcpo.com/news/transportation-development/roebling-suspension-bridge-may-be-closed-until-june",
+     "supports": "world's longest suspension bridge when it opened in 1866; does not confirm the 166,000 figure"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/John_A._Roebling_Suspension_Bridge"
+    }
+   ],
+   "img": "roebling",
+   "source_count": 2
+  },
+  {
+   "id": "subway",
+   "title": "The subway that never ran",
+   "description": "Cincinnati started digging a subway on Jan. 28, 1920. The money ran out in 1927 with about seven miles dug or graded and no track laid. A little over two miles of tunnel are still down there, and no passenger has ever ridden through them.",
+   "when": "1920–1928",
+   "month_day": "01-28",
+   "place": "Beneath Central Parkway",
+   "category": "infrastructure",
+   "uses": [
+    "rabbit-hole",
+    "weird",
+    "graveyard"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "City of Cincinnati, Transportation & Engineering",
+     "url": "https://www.cincinnati-oh.gov/dote/about-transportation-engineering/historical-information/the-cincinnati-subway/",
+     "supports": "start of digging on Jan. 28, 1920"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cincinnati_Subway"
+    }
+   ],
+   "img": "subway",
+   "source_count": 2
+  },
+  {
+   "id": "martha",
+   "title": "The last passenger pigeon was frozen in a 300-pound block of ice",
+   "description": "Martha, the last known passenger pigeon, died at the Cincinnati Zoo at 1 p.m. on Sept. 1, 1914. Her body was frozen into a 300-pound block of ice and sent by express train to the Smithsonian.",
+   "when": "Sept. 1, 1914",
+   "month_day": "09-01",
+   "place": "Cincinnati Zoo",
+   "category": "nature",
+   "uses": [
+    "rabbit-hole",
+    "on-this-day",
+    "weird"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Martha_(passenger_pigeon)"
+    }
+   ],
+   "img": "martha",
+   "source_count": 1
+  },
+  {
+   "id": "incas",
+   "title": "A second species ended at the same zoo",
+   "description": "Incas, the last known Carolina parakeet, arrived at the Cincinnati Zoo in 1885 and died there on Feb. 21, 1918, less than four years after the last passenger pigeon. A statue at the zoo remembers both birds.",
+   "when": "Feb. 21, 1918",
+   "month_day": "02-21",
+   "place": "Cincinnati Zoo",
+   "category": "nature",
+   "uses": [
+    "rabbit-hole",
+    "on-this-day"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cincinnati_Zoo_and_Botanical_Garden"
+    }
+   ],
+   "img": "carolina-parakeet",
+   "source_count": 1
+  },
+  {
+   "id": "first-night-game",
+   "title": "A president in Washington turned on the lights in Cincinnati",
+   "description": "Major League Baseball's first night game was played at Crosley Field on May 24, 1935. President Franklin D. Roosevelt pressed a button at the White House to light the park. The Reds beat the Phillies 2-1.",
+   "when": "May 24, 1935",
+   "month_day": "05-24",
+   "place": "Crosley Field",
+   "category": "sports",
+   "uses": [
+    "rabbit-hole",
+    "on-this-day",
+    "trivia"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Crosley_Field"
+    }
+   ],
+   "img": "crosley-1969",
+   "source_count": 1
+  },
+  {
+   "id": "crosley-home-plate",
+   "title": "Home plate is painted in an alley",
+   "description": "Crosley Field came down starting April 19, 1972, when Pete Rose Jr. pulled the lever that swung the first wrecking ball. Seven buildings and a street now cover the site, and the old home plate location is painted in an alley.",
+   "when": "April 19, 1972",
+   "month_day": "04-19",
+   "place": "Former Crosley Field site",
+   "category": "sports",
+   "uses": [
+    "rabbit-hole",
+    "graveyard",
+    "on-this-day"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Crosley_Field"
+    }
+   ],
+   "img": "crosley-1969",
+   "source_count": 1
+  },
+  {
+   "id": "ingalls",
+   "title": "A reporter waited up all night for a skyscraper to fall",
+   "description": "The 16-story Ingalls Building, finished in 1903, is the world's first reinforced concrete skyscraper. Plenty of people expected it to collapse, and one reporter is said to have stayed up all night when the supports came out so he could be first with the story. It is still standing.",
+   "when": "1903",
+   "month_day": "",
+   "place": "Fourth and Vine streets",
+   "category": "architecture",
+   "uses": [
+    "rabbit-hole",
+    "weird",
+    "trivia"
+   ],
+   "claim_type": "documented, with one alleged anecdote",
+   "sources": [
+    {
+     "name": "American Society of Civil Engineers",
+     "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/ingalls-building",
+     "supports": "first reinforced concrete skyscraper; 16 stories; 1903"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ingalls_Building"
+    }
+   ],
+   "source_count": 2
+  },
+  {
+   "id": "carew",
+   "title": "Eighty years as the tallest thing in town",
+   "description": "Carew Tower was finished in 1931 at 574 feet and stayed Cincinnati's tallest building for about 80 years, until Great American Tower passed it in 2011.",
+   "when": "1931",
+   "month_day": "",
+   "place": "Fifth and Vine streets",
+   "category": "architecture",
+   "uses": [
+    "rabbit-hole",
+    "trivia"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "WCPO",
+     "url": "https://www.wcpo.com/news/insider/carew-tower-files-condo-conversion-plan-with-hamilton-county",
+     "supports": "Carew Tower as the city's second-tallest building today"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Carew_Tower"
+    }
+   ],
+   "img": "carew",
+   "source_count": 2
+  },
+  {
+   "id": "play-doh",
+   "title": "Play-Doh began as a way to clean soot off wallpaper",
+   "description": "In the 1930s Noah McVicker of Kutol Products, a Cincinnati soap maker, devised a putty for wiping coal residue off wallpaper, at Kroger's request. In the mid-1950s a nursery school teacher, Kay Zufall, persuaded the McVickers to sell it as a toy, and she and her husband came up with the name.",
+   "when": "1930s–1950s",
+   "month_day": "",
+   "place": "Cincinnati",
+   "category": "invention",
+   "uses": [
+    "rabbit-hole",
+    "trivia",
+    "weird"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/innovation/accidental-invention-play-doh-180973527/",
+     "supports": "wallpaper cleaner origin and the move to a toy"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Play-Doh"
+    }
+   ],
+   "source_count": 2
+  },
+  {
+   "id": "observatory",
+   "title": "A 77-year-old former president came to dedicate a telescope site",
+   "description": "John Quincy Adams presided when the Cincinnati Observatory's cornerstone was laid on Nov. 9, 1843. The hill, then called Mount Ida, was renamed Mount Adams for him. The observatory moved to Mount Lookout in 1873 to get away from the city's smoke.",
+   "when": "Nov. 9, 1843",
+   "month_day": "11-09",
+   "place": "Mount Adams, later Mount Lookout",
+   "category": "science",
+   "uses": [
+    "rabbit-hole",
+    "on-this-day",
+    "neighborhood"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cincinnati_Observatory"
+    }
+   ],
+   "img": "observatory",
+   "source_count": 1
+  },
+  {
+   "id": "wlw",
+   "title": "The radio station that made the lights flicker",
+   "description": "From April 1934 to March 1939, WLW broadcast at 500,000 watts, ten times the usual limit. Neighbors reported their lights flickering in time with the signal, and Toronto complained of interference.",
+   "when": "1934–1939",
+   "month_day": "",
+   "place": "Mason transmitter site",
+   "category": "broadcasting",
+   "uses": [
+    "rabbit-hole",
+    "weird"
+   ],
+   "claim_type": "documented, plus folklore",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/WLW"
+    }
+   ],
+   "source_count": 1
+  },
+  {
+   "id": "chili",
+   "title": "Cincinnati chili is named for a burlesque theater",
+   "description": "Tom and John Kiradjieff arrived in 1921 and the next year began ladling their chili over hot dogs at a stand beside a burlesque house called the Empress. They borrowed the name. They also invented the 'way' system to speed up orders.",
+   "when": "1922",
+   "month_day": "",
+   "place": "Vine Street",
+   "category": "food",
+   "uses": [
+    "rabbit-hole",
+    "trivia"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "CityBeat",
+     "url": "http://citybeat.com/cincinnati/article-33127-so_you%E2%80%99ve_pr.html",
+     "supports": "the Kiradjieff brothers and the Empress name"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cincinnati_chili"
+    }
+   ],
+   "img": "chili",
+   "source_count": 2
+  },
+  {
+   "id": "music-hall",
+   "title": "Music Hall stands on a paupers' cemetery",
+   "description": "Before Music Hall opened on May 14, 1878, its land held Ohio's first insane asylum and then, after the 1832 cholera outbreak, a paupers' cemetery that was used until 1857. That history feeds its reputation as one of the country's most haunted buildings.",
+   "when": "May 14, 1878",
+   "month_day": "05-14",
+   "place": "1241 Elm St.",
+   "category": "history",
+   "uses": [
+    "rabbit-hole",
+    "weird",
+    "on-this-day"
+   ],
+   "claim_type": "documented history; hauntings are folklore",
+   "sources": [
+    {
+     "name": "Cincinnati Arts Association",
+     "url": "https://www.cincinnatiarts.org/music-hall-home",
+     "supports": "built in 1878; does not cover the cemetery history"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cincinnati_Music_Hall"
+    }
+   ],
+   "img": "music-hall",
+   "source_count": 2
+  },
+  {
+   "id": "time-store",
+   "title": "A store where you paid in promises of labor",
+   "description": "On May 18, 1827, Josiah Warren opened the Cincinnati Time Store. Customers paid with notes promising hours of work, and the price went up the longer you kept the shopkeeper talking, timed on a dial. Twelve pounds of corn equaled one hour. It ran for three years.",
+   "when": "May 18, 1827",
+   "month_day": "05-18",
+   "place": "Cincinnati",
+   "category": "commerce",
+   "uses": [
+    "rabbit-hole",
+    "weird",
+    "on-this-day",
+    "graveyard"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cincinnati_Time_Store"
+    }
+   ],
+   "source_count": 1
+  },
+  {
+   "id": "the-beast",
+   "title": "A record coaster designed by hand",
+   "description": "The Beast opened at Kings Island on April 14, 1979, designed in-house over about two years with every calculation done by hand. At 7,361 feet it still holds the length record for wooden roller coasters.",
+   "when": "April 14, 1979",
+   "month_day": "04-14",
+   "place": "Kings Island, Mason",
+   "category": "attractions",
+   "uses": [
+    "rabbit-hole",
+    "on-this-day",
+    "trivia"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Beast_(roller_coaster)"
+    }
+   ],
+   "img": "beast",
+   "source_count": 1
+  },
+  {
+   "id": "redlegs",
+   "title": "The Reds spent six seasons avoiding the word 'Reds'",
+   "description": "From 1953 through 1958 the team went by the Redlegs. Management wanted no connection between the club and the political meaning of 'red' during the McCarthy era. The old name came back in 1959.",
+   "when": "1953–1958",
+   "month_day": "",
+   "place": "Cincinnati",
+   "category": "sports",
+   "uses": [
+    "rabbit-hole",
+    "trivia"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cincinnati_Reds"
+    }
+   ],
+   "source_count": 1
+  },
+  {
+   "id": "sabin",
+   "title": "78,476 schoolchildren and a spoonful of vaccine",
+   "description": "Albert Sabin spent thirty years at Children's Hospital in Cincinnati. In April and May 1960 his oral polio vaccine was given to 78,476 Cincinnati schoolchildren, which effectively ended polio outbreaks in the city.",
+   "when": "1960",
+   "month_day": "",
+   "place": "Cincinnati Children's Hospital",
+   "category": "medicine",
+   "uses": [
+    "rabbit-hole",
+    "trivia"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Cincinnati Children's Hospital",
+     "url": "http://www.cincinnatichildrens.org/about/history/sabin.htm",
+     "supports": "first Sabin Sunday in Cincinnati on April 24, 1960; does not confirm the 78,476 figure"
+    },
+    {
+     "name": "University of Cincinnati, Albert B. Sabin archives",
+     "url": "http://sabin.uc.edu/",
+     "supports": "Sabin's work in Cincinnati; does not confirm the 78,476 figure"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Albert_Sabin"
+    }
+   ],
+   "source_count": 3
+  },
+  {
+   "id": "heimlich",
+   "title": "The maneuver debuted under the headline 'Pop Goes the Cafe Coronary'",
+   "description": "Cincinnati surgeon Henry Heimlich first described his anti-choking technique in a 1974 article with that title in the journal Emergency Medicine. Formal papers followed in 1975.",
+   "when": "1974",
+   "month_day": "",
+   "place": "Cincinnati",
+   "category": "medicine",
+   "uses": [
+    "rabbit-hole",
+    "trivia"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/world-us-canada-36400365",
+     "supports": "the technique dating to 1974"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Henry_Heimlich"
+    }
+   ],
+   "source_count": 2
+  },
+  {
+   "id": "fountain",
+   "title": "The lady on Fountain Square has a name",
+   "description": "The Tyler Davidson Fountain was cast in sections at the Royal Bronze Foundry of Bavaria and dedicated on Oct. 6, 1871. Henry Probasco gave it in memory of his brother-in-law and business partner. The nine-foot, two-ton figure on top is called the Genius of Water.",
+   "when": "Oct. 6, 1871",
+   "month_day": "10-06",
+   "place": "Fountain Square",
+   "category": "landmarks",
+   "uses": [
+    "rabbit-hole",
+    "on-this-day",
+    "trivia"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tyler_Davidson_Fountain"
+    }
+   ],
+   "img": "fountain",
+   "source_count": 1
+  },
+  {
+   "id": "findlay",
+   "title": "The last of nine markets",
+   "description": "Findlay Market, founded in 1852, is the state's oldest continuously operated public market and the only survivor of the nine that once fed Cincinnati.",
+   "when": "1852",
+   "month_day": "",
+   "place": "Elder Street",
+   "category": "food",
+   "uses": [
+    "rabbit-hole",
+    "trivia",
+    "neighborhood"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Findlay Market",
+     "url": "http://www.findlaymarket.org/history",
+     "supports": "founding in 1852 and oldest-market claim"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Findlay_Market"
+    }
+   ],
+   "img": "findlay",
+   "source_count": 2
+  },
+  {
+   "id": "fire-department",
+   "title": "Firefighting became a paid job here first",
+   "description": "The Cincinnati Fire Department was founded on April 1, 1853, as the first fully paid, professional fire department in the United States. Its first chief, Miles Greenwood, had co-invented a steam fire engine.",
+   "when": "April 1, 1853",
+   "month_day": "04-01",
+   "place": "Cincinnati",
+   "category": "civic",
+   "uses": [
+    "rabbit-hole",
+    "on-this-day",
+    "trivia"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "City of Cincinnati Fire Department",
+     "url": "http://www.cincinnati-oh.gov/fire/about-fire/",
+     "supports": "organized in 1853; oldest fully paid professional department"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cincinnati_Fire_Department"
+    }
+   ],
+   "source_count": 2
+  },
+  {
+   "id": "inclines",
+   "title": "Streetcars once rode an elevator up Mount Adams",
+   "description": "Cincinnati had five inclines that hauled people up its hills. The Mount Adams Incline ran 945 feet, opened in 1876 and carried streetcars and automobiles. It was the last to close, in 1948, and was torn down starting in 1952.",
+   "when": "1876–1948",
+   "month_day": "",
+   "place": "Mount Adams",
+   "category": "transportation",
+   "uses": [
+    "rabbit-hole",
+    "graveyard",
+    "neighborhood"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mount_Adams_Incline"
+    }
+   ],
+   "img": "incline-1905",
+   "source_count": 1
+  },
+  {
+   "id": "otr-name",
+   "title": "'Over-the-Rhine' started as a joke about a canal",
+   "description": "German immigrants walked to work across bridges over the Miami and Erie Canal, which locals jokingly called the Rhine. The neighborhood on the far side became Over-the-Rhine. A traveler recorded the joke in print in 1853.",
+   "when": "1850s",
+   "month_day": "",
+   "place": "Over-the-Rhine",
+   "category": "neighborhoods",
+   "uses": [
+    "rabbit-hole",
+    "neighborhood",
+    "trivia"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Over-the-Rhine"
+    }
+   ],
+   "source_count": 1
+  },
+  {
+   "id": "sunlite-pool",
+   "title": "North America's largest recirculating pool, gone in 2024",
+   "description": "Coney Island's Sunlite Pool opened in 1925 and was billed as the largest recirculating pool in North America. The park, which began as a picnic grove in 1870, closed for good on Dec. 31, 2023, and was demolished in early 2024.",
+   "when": "1925–2023",
+   "month_day": "12-31",
+   "place": "Coney Island, Kellogg Avenue",
+   "category": "attractions",
+   "uses": [
+    "rabbit-hole",
+    "graveyard",
+    "on-this-day"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Coney_Island_(Cincinnati,_Ohio)"
+    }
+   ],
+   "source_count": 1
+  },
+  {
+   "id": "covington-basilica",
+   "title": "Covington borrowed Notre-Dame's face",
+   "description": "The exterior of the Cathedral Basilica of the Assumption in Covington was modeled on Notre-Dame in Paris, with the Madison Avenue facade added between 1908 and 1910. Its north transept holds a stained glass window 67 feet tall and 24 feet wide.",
+   "when": "1894–1910",
+   "month_day": "",
+   "place": "Madison Avenue, Covington",
+   "category": "architecture",
+   "uses": [
+    "rabbit-hole",
+    "neighborhood",
+    "trivia"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_the_Assumption_(Covington,_Kentucky)"
+    }
+   ],
+   "img": "basilica",
+   "source_count": 1
+  },
+  {
+   "id": "union-terminal",
+   "title": "The Super Friends' headquarters is a Cincinnati train station",
+   "description": "Union Terminal opened in March 1933 with the largest semi-dome in the Western Hemisphere, 180 feet wide and 106 feet high. In the 1970s it inspired the Hall of Justice in the cartoon Super Friends, according to the animator who drew it.",
+   "when": "March 31, 1933",
+   "month_day": "03-31",
+   "place": "Union Terminal",
+   "category": "architecture",
+   "uses": [
+    "rabbit-hole",
+    "on-this-day",
+    "trivia"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "WLWT",
+     "url": "https://www.wlwt.com/article/cincinnati-museum-center-reopens-at-union-terminal/25210300",
+     "supports": "the 1933 opening; does not cover the Super Friends link"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cincinnati_Union_Terminal"
+    }
+   ],
+   "img": "union-terminal",
+   "source_count": 2
+  },
+  {
+   "id": "zoo-opening",
+   "title": "The second-oldest zoo in the country",
+   "description": "The Cincinnati Zoo was founded in 1873 and opened its gates on Sept. 18, 1875, making it the second-oldest zoo in the United States.",
+   "when": "Sept. 18, 1875",
+   "month_day": "09-18",
+   "place": "Cincinnati Zoo",
+   "category": "attractions",
+   "uses": [
+    "rabbit-hole",
+    "on-this-day",
+    "trivia"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cincinnati_Zoo_and_Botanical_Garden"
+    }
+   ],
+   "img": "zoo",
+   "source_count": 1
+  },
+  {
+   "id": "springer",
+   "title": "Jerry Springer was mayor first",
+   "description": "Before the talk show, Jerry Springer served on Cincinnati City Council and was the city's 56th mayor for one year, from Jan. 1, 1977. He later anchored the news at WLWT and won ten regional Emmys.",
+   "when": "Jan. 1, 1977",
+   "month_day": "01-01",
+   "place": "City Hall",
+   "category": "people",
+   "uses": [
+    "rabbit-hole",
+    "on-this-day",
+    "trivia"
+   ],
+   "claim_type": "documented",
+   "sources": [
+    {
+     "name": "FOX19",
+     "url": "https://www.fox19.com/story/36962386/jerry-springer-announces-decision-on-running-for-governor",
+     "supports": "Springer as a former Cincinnati mayor"
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jerry_Springer"
+    }
+   ],
+   "source_count": 2
+  }
+ ],
+ "two_source_count": 13,
+ "note": "History records. 'sources' lists every source checked; 'supports' says which part of the claim that source backs. Records with one source rest on Wikipedia alone and are being strengthened."
+}
