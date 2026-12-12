@@ -1,0 +1,17 @@
+{
+ "schema": 1,
+ "stage": "staging",
+ "generated_at": "2026-12-12T11:10:00-05:00",
+ "files": [
+  "data/home.json",
+  "data/events.json",
+  "data/openings.json",
+  "data/discoveries.json"
+ ],
+ "counts": {
+  "events": 26,
+  "free_events": 6,
+  "openings": 10,
+  "discoveries": 28
+ }
+}
