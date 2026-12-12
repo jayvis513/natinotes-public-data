@@ -247,7 +247,7 @@
     box.appendChild(fig); box.appendChild(el('div', {}, [k, el('div', { 'aria-live': 'polite' }, [t, d]), s, acts])); root.appendChild(box);
     if (!ALL.length) { t.textContent = 'The Rabbit Hole is empty for the moment.'; return; }
     var want = opts.id && ALL.filter(function (r) { return r.id === opts.id; })[0];
-    if (want) show(want); else if (opts.daily) show(ALL[dayIndex() % ALL.length], 'Today’s discovery'); else show();
+    if (want) show(want); else if (opts.daily) { var pics = ALL.filter(function (r) { return r.img && IMG && IMG[r.img]; }), pool = pics.length ? pics : ALL; show(pool[dayIndex() % pool.length], 'Today’s discovery'); } else show();
   }
   function onThisDay(root, data, opts) {
     opts = opts || {};
