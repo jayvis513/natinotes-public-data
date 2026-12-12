@@ -162,9 +162,24 @@
     var cost = el('span', { cls: 'cost' });
     if (e.p === 0) { cost.appendChild(el('span', { cls: 'free', text: 'FREE' })); cost.appendChild(document.createTextNode(' ' + e.c.replace(/^Free( admission| to enter)?;?\s*/i, ''))); }
     else cost.textContent = e.c;
-    var what = el('span', { cls: 'what' }, [e.x ? el('span', { cls: 'x', text: e.x === 'postponed' ? 'Postponed' : 'Cancelled' }) : null, el('b', {}, [link(e.n, e.u)]), el('span', { text: e.w })]);
+    var what = el('span', { cls: 'what' }, [e.x ? el('span', { cls: 'x', text: e.x === 'postponed' ? 'Postponed' : 'Cancelled' }) : null, el('b', {}, [link(e.n, e.u)]), el('span', { text: e.w + (e.more ? ' · ' + e.more : '') })]);
     if (cal && !e.x) { var a = el('a', { cls: 'cal', href: ics(e), download: e.n.replace(/[^A-Za-z0-9]+/g, '-').slice(0, 40) + '.ics', text: 'Add to calendar' }); a.setAttribute('aria-label', 'Add to calendar: ' + e.n); what.appendChild(a); }
     return el('li', e.x ? { cls: 'off' } : {}, [el('span', { cls: 'when', text: e.t }), what, cost]);
+  }
+  function okey(e) { return (e.org || ((e.u || '').match(/\/\/(?:www\.)?([^\/]+)/) || [])[1] || '').toLowerCase(); }
+  function feature(rows, n) {
+    var pool = rows.filter(function (e) { return !e.x; }).sort(function (a, b) { return ((b.k || 50) - (a.k || 50)) || (a.d < b.d ? -1 : a.d > b.d ? 1 : 0); }), chosen = [];
+    for (var relax = 0; relax < 4 && chosen.length < n; relax++) {
+      var O = {}, G = {}, A = {};
+      chosen.forEach(function (e) { O[okey(e)] = (O[okey(e)] || 0) + 1; G[e.g] = (G[e.g] || 0) + 1; A[e.a] = (A[e.a] || 0) + 1; });
+      pool.forEach(function (e) {
+        if (chosen.length >= n || chosen.indexOf(e) > -1) return;
+        var o = okey(e);
+        if ((O[o] || 0) >= 1 + relax || (e.g && (G[e.g] || 0) >= 2 + relax) || (A[e.a] || 0) >= 3 + relax) return;
+        chosen.push(e); O[o] = (O[o] || 0) + 1; G[e.g] = (G[e.g] || 0) + 1; A[e.a] = (A[e.a] || 0) + 1;
+      });
+    }
+    return chosen.sort(function (a, b) { var x = a.d + (a.st || '99:99'), y = b.d + (b.st || '99:99'); return x < y ? -1 : x > y ? 1 : 0; });
   }
   function eventList(ul, rows, emptyText, cal) {
     ul.innerHTML = ''; var last = '';
@@ -288,8 +303,8 @@
         root.appendChild(el('section', { cls: 'lead', 'aria-label': 'Around the Nati' }, [body, el('aside', { cls: 'rail', 'aria-label': 'Also this week' }, [el('span', { cls: 'k', text: 'Also this week' }), rail])]));
         if (h.updated) root.insertBefore(el('p', { cls: 'k', style: 'margin:-18px 0 22px', text: 'Front page updated ' + ago(h.updated) }), null);
         var live = ev.events.filter(function (e) { return !over(e); }), pickRows = live.filter(function (e) { return weekend(e, 0); });
-        if (pickRows.length < 3) pickRows = live;
-        var ul = el('ul', { cls: 'ev' }); eventList(ul, pickRows.slice(0, 6), 'Nothing on the calendar right now. New listings arrive through the week.');
+        if (pickRows.length < 3) { var horizon = iso(new Date(now.getTime() + 8 * 864e5)); pickRows = live.filter(function (e) { return e.d <= horizon; }); if (pickRows.length < 3) pickRows = live; }
+        var ul = el('ul', { cls: 'ev' }); eventList(ul, feature(pickRows, 6), 'Nothing on the calendar right now. New listings arrive through the week.');
         var sec = section('events', [el('div', { cls: 'head' }, [el('h2', { text: 'What’s on' }), el('span', { cls: 'k', text: 'Six picks · checked ' + ago(ev.generated_at) })])]);
         status(sec, ev); sec.appendChild(ul); sec.appendChild(link('All ' + live.length + ' events, with filters →', SITE + '/events', 'more')); root.appendChild(sec);
       });
@@ -307,10 +322,10 @@
       return getJSON('data/events.json', 'events').then(function (data) {
         var live = data.events.filter(function (e) { return !over(e); }), f = 'all', area = '';
         var ul = el('ul', { cls: 'ev', 'aria-live': 'polite' }), count = el('span', {});
-        var filters = [['all', 'Everything'], ['today', 'Today'], ['wknd', 'This weekend'], ['next', 'Next weekend'], ['free', 'Free'], ['kids', 'Bring the kids']];
+        var filters = [['all', 'Everything'], ['top', 'Top picks'], ['today', 'Today'], ['wknd', 'This weekend'], ['next', 'Next weekend'], ['free', 'Free'], ['kids', 'Bring the kids']];
         var ctl = el('div', { cls: 'ctl', role: 'group', 'aria-label': 'Filter events' });
         function draw() {
-          var rows = live.filter(function (e) { return (!area || e.a === area) && (f === 'all' || (f === 'today' && e.d === today) || (f === 'wknd' && weekend(e, 0)) || (f === 'next' && weekend(e, 7)) || (f === 'free' && e.p === 0) || (f === 'kids' && e.f)); });
+          var rows = live.filter(function (e) { return (!area || e.a === area) && (f === 'all' || (f === 'top' && (e.k || 50) >= 60 && !e.x) || (f === 'today' && e.d === today) || (f === 'wknd' && weekend(e, 0)) || (f === 'next' && weekend(e, 7)) || (f === 'free' && e.p === 0) || (f === 'kids' && e.f)); });
           eventList(ul, rows, 'Nothing matches right now. Try another day or area.', true);
           count.textContent = rows.length + ' of ' + live.length + ' events';
         }
@@ -322,7 +337,9 @@
         var sel = el('select', { id: 'nn-area', 'aria-label': 'Area' }, [['', 'Everywhere'], ['core', 'Downtown and OTR'], ['hoods', 'City neighborhoods'], ['burbs', 'Hamilton County suburbs'], ['outer', 'Butler, Warren and Clermont'], ['nky', 'Northern Kentucky'], ['ind', 'Southeast Indiana']].filter(function (o) { return !o[0] || live.some(function (e) { return e.a === o[0]; }); }).map(function (o) { return el('option', { value: o[0], text: o[1] }); }));
         sel.addEventListener('change', function () { area = sel.value; draw(); }); ctl.appendChild(sel);
         var sec = section('events', [el('div', { cls: 'head' }, [el('h2', { text: 'What’s on' }), el('span', { cls: 'k' }, [count])])]);
-        status(sec, data); sec.appendChild(ctl); sec.appendChild(ul); sec.appendChild(freshLine(data)); root.appendChild(sec); draw();
+        status(sec, data); sec.appendChild(ctl); sec.appendChild(ul);
+        (data.also || []).forEach(function (x) { if (!x.count) return; sec.appendChild(el('p', { cls: 'k' }, ['Plus ' + x.count + ' more programs at ' + x.name + '. ', x.url ? link('See its full calendar', x.url) : null])); });
+        sec.appendChild(freshLine(data)); root.appendChild(sec); draw();
         if ((data.ongoing || []).length) {
           var og = el('ul', { cls: 'led' });
           data.ongoing.forEach(function (o) { if (o.until && new Date(o.until + 'T23:59') < now) return; var u = o.until ? new Date(o.until + 'T12:00') : null; og.appendChild(el('li', {}, [el('b', {}, [link(o.n, o.u)]), '. ' + o.w + '. ' + (u ? 'Through ' + MON[u.getMonth()] + ' ' + u.getDate() + '. ' : '') + o.c + '.'])); });
