@@ -3,7 +3,7 @@
  "stage": "staging",
  "generated_at": "2026-12-12T11:10:00-05:00",
  "strip": {
-  "weather": "56° and mostly sunny Saturday. Rain Sunday into Monday.",
+  "weather": "Sunny and 56° this afternoon. Rain arrives Sunday and stays into Monday.",
   "weather_source": "https://wlwt.com/article/rain-sunday-storm-system-cincinnati-ohio-weather-forecast/74674350",
   "chili": true,
   "lights_until": "2027-01-03"

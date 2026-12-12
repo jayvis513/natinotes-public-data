@@ -274,6 +274,13 @@
     otd: function (root) { return getJSON('data/discoveries.json').then(function (data) { var s = section('otd', []); status(s, data); onThisDay(s, data); root.appendChild(s); }); }
   };
 
+  /* The host page sizes this frame to its content. Web fonts arrive late and change the height, so ask it to measure again. */
+  function nudge() {
+    function fire() { try { window.dispatchEvent(new Event('resize')); } catch (e) { /* ignore */ } }
+    fire(); setTimeout(fire, 600); setTimeout(fire, 2000);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fire);
+  }
+
   /* ---------- boot ---------- */
   function boot() {
     if (!document.getElementById('nn-css')) {
@@ -285,7 +292,7 @@
       var view = VIEWS[root.getAttribute('data-view')];
       var loading = el('p', { cls: 'empty', role: 'status', text: 'Loading…' }); root.appendChild(loading);
       if (!view) { loading.textContent = 'This section is not available.'; return; }
-      view(root).then(function () { if (loading.parentNode) loading.parentNode.removeChild(loading); }).catch(function () {
+      view(root).then(function () { if (loading.parentNode) loading.parentNode.removeChild(loading); nudge(); }).catch(function () {
         loading.textContent = ''; loading.appendChild(document.createTextNode('We could not load this section. Please try again in a few minutes, or '));
         loading.appendChild(link('read the latest issue', SITE + '/archive')); loading.appendChild(document.createTextNode('.'));
       });
