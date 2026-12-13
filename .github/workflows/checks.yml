@@ -1,0 +1,47 @@
+# Checks on every pull request to this repository. Read-only; uses no secrets and no other repository.
+# "Able to merge" on GitHub only means there is no conflict. These are the checks that say whether the change is sound.
+name: checks
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  data:
+    name: Data (schema, duplicates, expired, attribution, freshness)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python checks/validate.py .
+      - run: python checks/pr_checks.py .
+  code:
+    name: Page code (syntax and pin)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - name: Page code parses
+        run: node --check app/nn.js
+      - name: Pin names a commit in this repository that contains the page code
+        run: |
+          ref=$(python3 -c "import json;print(json.load(open('app/version.json'))['ref'])")
+          echo "$ref" | grep -Eq '^[0-9a-f]{40}$' || { echo "::error::app/version.json ref is not a full commit id"; exit 1; }
+          git cat-file -e "$ref:app/nn.js" || { echo "::error::pinned commit $ref has no app/nn.js in this repository"; exit 1; }
+          echo "pinned: $ref"
+  frontend:
+    name: Frontend (browser tests at two widths)
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python checks/browser.py .

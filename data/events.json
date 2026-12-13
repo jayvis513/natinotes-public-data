@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "stage": "candidate",
- "generated_at": "2026-12-13T10:15:24-05:00",
- "stale_after": "2026-12-16T10:15:24-05:00",
- "count": 84,
- "free_count": 8,
+ "generated_at": "2026-12-13T10:58:26-05:00",
+ "stale_after": "2026-12-16T10:58:26-05:00",
+ "count": 91,
+ "free_count": 10,
  "note": "Hand-researched records ('curated', 'reviewed') were entered and checked by a person. 'feed' records come from an organizer's own public calendar: title, time, place and link only, refreshed automatically. 'k' is an editorial score used to choose a varied short list; 'more' lists further dates of a weekly program. A price is marked free only when the source says so.",
  "events": [
   {
@@ -77,7 +77,7 @@
    "v": "2026-12-12",
    "org": "Washington Park",
    "g": "kids",
-   "k": 90
+   "k": 76
   },
   {
    "d": "2026-12-13",
@@ -582,6 +582,25 @@
   },
   {
    "d": "2026-12-17",
+   "t": "3–7:30 p.m.",
+   "n": "Black Santa at the Art Museum",
+   "w": "Cincinnati Art Museum, Eden Park",
+   "a": "hoods",
+   "co": "Hamilton",
+   "c": "Free admission and photos",
+   "p": 0,
+   "u": "https://www.cincinnatiartmuseum.org/events/events-list/",
+   "s": "curated",
+   "f": 1,
+   "v": "2026-12-13",
+   "org": "The Voice of Black Cincinnati",
+   "st": "15:00",
+   "en": "19:30",
+   "g": "kids",
+   "k": 81
+  },
+  {
+   "d": "2026-12-17",
    "t": "4–5 p.m.",
    "n": "Teen Advisory Board",
    "w": "Boone County Public Library, Hebron Branch",
@@ -685,14 +704,15 @@
    "a": "core",
    "c": "Price not listed",
    "p": null,
-   "u": "https://www.cincinnatiarts.org/events",
+   "u": "https://www.cincinnatiarts.org/events/detail/ballet-nutcracker-26",
    "s": "reviewed",
    "f": 1,
    "st": "23:00",
    "co": "Hamilton",
-   "v": "2026-12-12",
+   "v": "2026-12-13",
    "g": "stage",
-   "k": 73
+   "k": 73,
+   "org": "Cincinnati Ballet"
   },
   {
    "d": "2026-12-18",
@@ -819,14 +839,16 @@
    "a": "core",
    "c": "Price not listed",
    "p": null,
-   "u": "https://www.cincinnatiarts.org/events",
+   "u": "https://www.cincinnatiarts.org/events/detail/rocky-mountain-high-experience-john-denver-christmas-26",
    "s": "curated",
    "f": 0,
    "st": "19:30",
    "co": "Hamilton",
-   "v": "2026-12-12",
+   "v": "2026-12-13",
    "g": "other",
-   "k": 77
+   "k": 77,
+   "more": "Also Dec. 19, 2 and 7:30 p.m.",
+   "org": "Cincinnati Arts Association"
   },
   {
    "d": "2026-12-18",
@@ -1034,6 +1056,43 @@
    "k": 77
   },
   {
+   "d": "2026-12-19",
+   "t": "Time not posted",
+   "n": "Cincinnati Clash: Clemson vs. Cincinnati (men's basketball)",
+   "w": "Heritage Bank Center, downtown",
+   "a": "core",
+   "co": "Hamilton",
+   "c": "Price not listed",
+   "p": null,
+   "u": "https://heritagebankcenter.com/event/2026/12/31/new-years-eve-featuring-indoor-fireworks",
+   "s": "curated",
+   "f": 0,
+   "v": "2026-12-13",
+   "org": "Heritage Bank Center",
+   "ad": "100 Broadway, Cincinnati, OH 45202",
+   "g": "other",
+   "k": 77
+  },
+  {
+   "d": "2026-12-20",
+   "t": "2–4 p.m.",
+   "n": "Photos with Santa",
+   "w": "Washington Park, Over-the-Rhine",
+   "a": "core",
+   "co": "Hamilton",
+   "c": "Free; bring your own camera",
+   "p": 0,
+   "u": "https://ohparent.com/50-free-things-to-do-in-cincinnati-this-holiday-season/",
+   "s": "curated",
+   "f": 1,
+   "v": "2026-12-13",
+   "org": "Washington Park",
+   "st": "14:00",
+   "en": "16:00",
+   "g": "kids",
+   "k": 71
+  },
+  {
    "d": "2026-12-20",
    "t": "Check venue for time",
    "n": "An Acoustic Christmas with Over the Rhine",
@@ -1167,6 +1226,24 @@
    "k": 53
   },
   {
+   "d": "2026-12-28",
+   "t": "Two performances; times not posted",
+   "n": "Harlem Globetrotters",
+   "w": "Heritage Bank Center, downtown",
+   "a": "core",
+   "co": "Hamilton",
+   "c": "Price not listed",
+   "p": null,
+   "u": "https://heritagebankcenter.com/event/2026/12/31/new-years-eve-featuring-indoor-fireworks",
+   "s": "curated",
+   "f": 1,
+   "v": "2026-12-13",
+   "org": "Heritage Bank Center",
+   "ad": "100 Broadway, Cincinnati, OH 45202",
+   "g": "other",
+   "k": 68
+  },
+  {
    "d": "2026-12-29",
    "t": "1–3 p.m.",
    "n": "Winter Holiday Hike",
@@ -1205,6 +1282,43 @@
    "k": 68
   },
   {
+   "d": "2026-12-31",
+   "t": "1:05 p.m.; doors at noon",
+   "n": "Cyclones New Year's Eve game with indoor fireworks",
+   "w": "Heritage Bank Center, downtown",
+   "a": "core",
+   "co": "Hamilton",
+   "c": "From $23.71; $2 more on the day",
+   "p": null,
+   "u": "https://cycloneshockey.com/game/2026/12/31/new-years-eve-featuring-indoor-fireworks",
+   "s": "curated",
+   "f": 1,
+   "v": "2026-12-13",
+   "org": "Cincinnati Cyclones",
+   "st": "13:05",
+   "ad": "100 Broadway, Cincinnati, OH 45202",
+   "g": "sports",
+   "k": 78
+  },
+  {
+   "d": "2026-12-31",
+   "t": "8 p.m.",
+   "n": "New Year's Eve with the Cincinnati Pops: Music of Motown",
+   "w": "Music Hall, Over-the-Rhine",
+   "a": "core",
+   "co": "Hamilton",
+   "c": "Price not listed",
+   "p": null,
+   "u": "https://www.cincinnatiarts.org/events/detail/nye-dancing-in-the-street-music-of-motown",
+   "s": "curated",
+   "f": 0,
+   "v": "2026-12-13",
+   "org": "Cincinnati Pops Orchestra",
+   "st": "20:00",
+   "g": "music",
+   "k": 68
+  },
+  {
    "d": "2027-01-02",
    "t": "10–11 a.m.",
    "n": "Tinker Tales",
@@ -1223,6 +1337,24 @@
    "en": "11:00",
    "g": "other",
    "k": 57
+  },
+  {
+   "d": "2027-01-02",
+   "t": "11 a.m. and 3 p.m.",
+   "n": "Bluey's Big Play",
+   "w": "Aronoff Center, downtown",
+   "a": "core",
+   "co": "Hamilton",
+   "c": "Price not listed",
+   "p": null,
+   "u": "https://www.cincinnatiarts.org/events/detail/blueys-big-play-27",
+   "s": "curated",
+   "f": 1,
+   "v": "2026-12-13",
+   "org": "Cincinnati Arts Association",
+   "st": "11:00",
+   "g": "stage",
+   "k": 72
   },
   {
    "d": "2027-01-02",
@@ -1670,6 +1802,13 @@
    "until": "2027-01-04",
    "c": "Price not listed",
    "u": "https://downtowncincinnati.com/home/holidays/"
+  },
+  {
+   "n": "Holiday Junction and the holiday trains",
+   "w": "Cincinnati Museum Center, Union Terminal, 1301 Western Ave.",
+   "until": "2027-01-04",
+   "c": "Included with museum admission; free for members. The museum closes at 2 p.m. Dec. 24 and is closed Christmas Day",
+   "u": "https://www.cincymuseum.org/holiday-junction/"
   }
  ],
  "free_always": [
