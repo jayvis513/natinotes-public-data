@@ -1,10 +1,10 @@
 {
  "schema": 2,
  "stage": "candidate",
- "generated_at": "2026-12-13T10:00:31-05:00",
- "stale_after": "2026-12-16T10:00:31-05:00",
+ "generated_at": "2026-12-13T10:15:24-05:00",
+ "stale_after": "2026-12-16T10:15:24-05:00",
  "count": 84,
- "free_count": 9,
+ "free_count": 8,
  "note": "Hand-researched records ('curated', 'reviewed') were entered and checked by a person. 'feed' records come from an organizer's own public calendar: title, time, place and link only, refreshed automatically. 'k' is an editorial score used to choose a varied short list; 'more' lists further dates of a weekly program. A price is marked free only when the source says so.",
  "events": [
   {
@@ -582,24 +582,6 @@
   },
   {
    "d": "2026-12-17",
-   "t": "3 p.m.",
-   "n": "Black Santa at the Art Museum",
-   "w": "Cincinnati Art Museum, Eden Park",
-   "a": "hoods",
-   "c": "Free photos",
-   "p": 0,
-   "u": "https://www.cincinnatiartmuseum.org/events/events-list/",
-   "s": "curated",
-   "f": 1,
-   "st": "15:00",
-   "co": "Hamilton",
-   "v": "2026-12-12",
-   "org": "The Voice of Black Cincinnati",
-   "g": "kids",
-   "k": 81
-  },
-  {
-   "d": "2026-12-17",
    "t": "4–5 p.m.",
    "n": "Teen Advisory Board",
    "w": "Boone County Public Library, Hebron Branch",
@@ -795,17 +777,17 @@
   {
    "d": "2026-12-18",
    "t": "6–8 p.m.",
-   "n": "Fireside Flicks",
+   "n": "Fireside Flicks: Scrooged",
    "w": "Washington Park, Over-the-Rhine",
    "a": "core",
-   "c": "Free outdoor movie; the park's calendar has the title",
+   "c": "Free outdoor movie",
    "p": 0,
-   "u": "https://washingtonpark.org/events",
+   "u": "https://washingtonpark.org/series/fireside-flicks/",
    "s": "curated",
    "f": 0,
    "st": "18:00",
    "co": "Hamilton",
-   "v": "2026-12-12",
+   "v": "2026-12-13",
    "org": "Washington Park",
    "g": "arts",
    "k": 85
@@ -994,6 +976,26 @@
    "en": "19:00",
    "g": "music",
    "k": 87
+  },
+  {
+   "d": "2026-12-19",
+   "t": "6–8 p.m.",
+   "n": "Downtown Dazzle",
+   "w": "Elm Street Plaza, downtown",
+   "a": "core",
+   "co": "Hamilton",
+   "c": "Trackless train rides are free; no admission price is listed",
+   "p": null,
+   "u": "https://downtowncincinnati.com/home/holidays/",
+   "s": "curated",
+   "f": 1,
+   "v": "2026-12-13",
+   "org": "Downtown Cincinnati",
+   "st": "18:00",
+   "en": "20:00",
+   "ad": "150 W. Fifth St., Cincinnati, OH 45202",
+   "g": "other",
+   "k": 77
   },
   {
    "d": "2026-12-19",
@@ -1624,7 +1626,7 @@
    "n": "Festival of Lights",
    "w": "Cincinnati Zoo, Avondale",
    "until": "2027-01-03",
-   "c": "Zoo admission",
+   "c": "Included with zoo admission. Closed Dec. 24 and 25",
    "u": "https://cincinnatizoo.org/events/festival-of-lights/"
   },
   {
@@ -1652,8 +1654,8 @@
    "n": "Pyramid Hill Lights",
    "w": "Pyramid Hill Sculpture Park, 1763 Hamilton-Cleves Road, Hamilton",
    "until": "2027-01-03",
-   "c": "$25 a carload ($15 for members); Tuesday–Thursday 6–9 p.m., Friday–Sunday 6–10 p.m",
-   "u": "https://www.travelbutlercounty.com/events/pyramid-hill-lights"
+   "c": "Drive-through. Tuesday–Thursday and Sunday 6–9 p.m., Friday and Saturday 6–10 p.m.; closed Mondays. Tickets on the park's site",
+   "u": "https://www.pyramidhill.org/events/lights"
   },
   {
    "n": "Light in the Forest",
@@ -1661,6 +1663,13 @@
    "until": "",
    "c": "Dates and prices on the center's site",
    "u": "https://dam.assets.ohio.gov/image/upload/ohio.org/uploads/pdfs/Holiday-Lights-Trail-Map-2026.pdf"
+  },
+  {
+   "n": "The Shillito's Elves",
+   "w": "Carew Tower, 25 W. Fifth St., downtown",
+   "until": "2027-01-04",
+   "c": "Price not listed",
+   "u": "https://downtowncincinnati.com/home/holidays/"
   }
  ],
  "free_always": [
