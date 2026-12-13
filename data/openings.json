@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "stage": "candidate",
- "generated_at": "2026-12-12T13:30:00-05:00",
+ "generated_at": "2026-12-13T11:30:00-05:00",
  "openings": [
   {
    "name": "CityBird Tenders",
@@ -32,15 +32,16 @@
   {
    "name": "Conveyor Belt Books",
    "category": "retail",
-   "place": "Clifton",
+   "place": "345 Ludlow Ave., Clifton",
    "area": "Cincinnati",
-   "status": "opening_soon",
+   "status": "opened",
    "expected_opening": "",
    "source": {
     "name": "CityBeat",
     "url": "https://www.citybeat.com/arts/conveyor-belt-books-prepares-for-clifton-grand-opening/"
    },
-   "verified": "2026-12-12"
+   "verified": "2026-12-13",
+   "opened_on": "2026-12-11"
   },
   {
    "name": "Coco Moon",
@@ -84,15 +85,15 @@
   {
    "name": "Jaggers",
    "category": "restaurant",
-   "place": "Florence",
+   "place": "4985 Houston Road, Florence",
    "area": "Northern Kentucky",
-   "status": "opened",
-   "expected_opening": "",
+   "status": "opening_soon",
+   "expected_opening": "Monday, Dec. 14",
    "source": {
     "name": "CityBeat",
     "url": "https://www.citybeat.com/food-drink/jaggers-opens-florence/"
    },
-   "verified": "2026-12-12",
+   "verified": "2026-12-13",
    "what": "Burgers and chicken."
   },
   {
@@ -123,17 +124,18 @@
    "opened_on": "2026-12-11"
   },
   {
-   "name": "Board game bar",
+   "name": "Free Parking",
    "category": "bar",
-   "place": "College Hill",
+   "place": "6200 Hamilton Ave., College Hill",
    "area": "Cincinnati",
-   "status": "closing",
+   "status": "closed",
    "expected_opening": "",
    "source": {
     "name": "CityBeat",
     "url": "https://www.citybeat.com/food-drink/board-game-bar-college-hill-closes-after-two-years/"
    },
-   "verified": "2026-12-12"
+   "verified": "2026-12-13",
+   "what": "Board game bar. Its last day was Dec. 12."
   },
   {
    "name": "Taglio",
