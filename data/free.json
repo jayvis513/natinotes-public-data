@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "stage": "candidate",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "count": 15,
  "note": "Places that are free any day, or free on the days stated. 'check' says how each was confirmed on the date in 'v': 'official' means the place's own website; 'public space' means an outdoor public place with no gate. Hours are given only where the place's own site states them. Great Parks of Hamilton County is not listed because driving in requires a vehicle permit.",
  "places": [
@@ -29,10 +29,10 @@
    "img": "taft-museum",
    "hours": "10 a.m. to 5 p.m. Wednesday through Monday. Closed Tuesday.",
    "park": "",
-   "note": "",
+   "note": "Closed Christmas Eve and Christmas Day.",
    "src": "Taft Museum of Art",
    "src_url": "https://www.taftmuseum.org/visit",
-   "v": "2026-12-12",
+   "v": "2026-12-13",
    "check": "official"
   },
   {
@@ -89,7 +89,7 @@
    "img": "",
    "hours": "Monday through Friday 9 a.m. to 4 p.m., plus the third Saturday of each month.",
    "park": "",
-   "note": "",
+   "note": "Closed Dec. 23 to 25. Open Saturday, Dec. 19.",
    "src": "Lloyd Library and Museum",
    "src_url": "https://lloydlibrary.org/visit/",
    "v": "2026-12-12",

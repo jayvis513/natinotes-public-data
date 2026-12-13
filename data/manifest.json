@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "stage": "candidate",
- "generated_at": "2026-12-12T16:19:57-05:00",
- "snapshot": "data/snapshots/2026-12-12T1621",
+ "generated_at": "2026-12-13T10:00:31-05:00",
+ "snapshot": "data/snapshots/2026-12-13T1000",
  "files": [
   "data/home.json",
   "data/events.json",
@@ -13,15 +13,15 @@
  ],
  "sha256_16": {
   "data/home.json": "91dc9be595a4f3ae",
-  "data/events.json": "c4f2639d2e969c36",
-  "data/free.json": "536e8fd0e6174510",
-  "data/openings.json": "46ffe51385026d89",
+  "data/events.json": "a059901915b23b0f",
+  "data/free.json": "bb80d333a27255aa",
+  "data/openings.json": "20bd1a7ef195d0b3",
   "data/discoveries.json": "ec7af90d27d003ae",
   "data/images.json": "fdb6a2dcefa96dd3"
  },
  "counts": {
-  "events": 81,
-  "free_events": 10,
+  "events": 84,
+  "free_events": 9,
   "free_places": 15,
   "openings": 13,
   "discoveries": 13,
