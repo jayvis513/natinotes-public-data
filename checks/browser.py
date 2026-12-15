@@ -21,6 +21,14 @@ def router(mode):
                 if mode == "schema3": 
                     d = json.load(open(os.path.join(PUB, rel))); d["schema"] = 3
                     return await route.fulfill(body=json.dumps(d), content_type="application/json")
+                if mode.startswith("weather") and rel.endswith("home.json"):
+                    import datetime
+                    d = json.load(open(os.path.join(PUB, rel))); now = datetime.datetime.now(datetime.timezone.utc); st = d["strip"]
+                    st["weather"] = "TESTLINE high near 38."
+                    if mode == "weather-fresh": st["weather_updated"] = now.isoformat(); st["weather_expires"] = (now + datetime.timedelta(hours=6)).isoformat()
+                    if mode == "weather-stale": st["weather_updated"] = (now - datetime.timedelta(hours=30)).isoformat(); st["weather_expires"] = (now - datetime.timedelta(hours=6)).isoformat()
+                    if mode == "weather-undated": st.pop("weather_updated", None); st.pop("weather_expires", None); d["updated"] = (now - datetime.timedelta(days=3)).isoformat()
+                    return await route.fulfill(body=json.dumps(d), content_type="application/json")
                 if mode == "noimages" and rel.endswith("images.json"): return await route.fulfill(status=404, body="")
                 if mode == "nofree" and rel.endswith("free.json"): return await route.fulfill(status=404, body="")
             path = os.path.join(PUB, rel)
@@ -96,6 +104,14 @@ async def main():
             ctx, pg, errs = await view(b, v, 390, mode)
             r = await pg.evaluate("() => { const a=document.querySelector('.nn-app'); return {text:a.innerText.slice(0,110).replace(/\\n/g,' / '), figs:a.querySelectorAll('figure').length, ev:a.querySelectorAll('.ev li:not(.day)').length} }")
             out.append(("fail:" + mode + ":" + v, 390, r, errs)); await ctx.close()
+        # weather line: shown with its time while current, replaced by a notice once stale or undated
+        for mode, want, never in [("weather-fresh", "TESTLINE", "not updated"), ("weather-stale", "Forecast not updated yet today", "TESTLINE"), ("weather-undated", "Forecast not updated yet today", "TESTLINE")]:
+            ctx, pg, errs = await view(b, "home-top", 390, mode)
+            t = await pg.evaluate("() => document.querySelector('.nn-app .top').innerText.replace(/\\n/g,' / ')")
+            t = t.lower(); want = want.lower(); never = never.lower()
+            if want not in t or never in t: errs.append("weather line wrong for " + mode)
+            if mode == "weather-fresh" and "forecast as of" not in t: errs.append("weather line has no time")
+            out.append(("weather:" + mode, 390, t[:200], errs)); await ctx.close()
         saved = {"nn:data/events.json": open(os.path.join(PUB, "data/events.json")).read()}
         ctx, pg, errs = await view(b, "events", 390, "down", saved)
         r = await pg.evaluate("() => { const a=document.querySelector('.nn-app'); return {warn:(a.querySelector('.warn')||{}).innerText, ev:a.querySelectorAll('.ev li:not(.day)').length} }")

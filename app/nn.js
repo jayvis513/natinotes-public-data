@@ -113,6 +113,18 @@
     return h < 1 ? 'within the hour' : h < 48 ? h + ' hours ago' : Math.round(h / 24) + ' days ago';
   }
 
+  /* The weather line is shown only while it is still true. It needs an expiry time (weather_expires) or, for
+     older data without one, a front page updated within the last 18 hours. Past that it says so instead of
+     repeating an old forecast. */
+  function weatherLine(strip, updated) {
+    if (!strip || !strip.weather) return '';
+    var exp = strip.weather_expires ? new Date(strip.weather_expires) : (updated ? new Date(new Date(updated).getTime() + 18 * 36e5) : null);
+    if (!exp || isNaN(exp) || exp <= now) return 'Forecast not updated yet today.';
+    var at = strip.weather_updated ? new Date(strip.weather_updated) : null, stamp = '';
+    if (at && !isNaN(at)) stamp = ' Weather Service forecast as of ' + at.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }).replace('AM', 'a.m.').replace('PM', 'p.m.') + (at.toDateString() === now.toDateString() ? '' : ', ' + MON[at.getMonth()] + ' ' + at.getDate() + '.');
+    return strip.weather + stamp + (strip.chili ? ' Chili weather: yes.' : '');
+  }
+
   /* ---------- data, with a last-known-good copy kept in the browser ---------- */
   function getJSON(path, need) {
     var key = 'nn:' + path;
@@ -294,7 +306,7 @@
         var h = r[0], ev = r[1], strip = h.strip || {};
         var left = Math.ceil((new Date((strip.lights_until || '2000-01-01') + 'T23:59') - now) / 864e5);
         root.appendChild(el('div', { cls: 'top k' }, [el('span', { text: now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }) }),
-          el('span', { text: (strip.weather || '') + (strip.chili ? ' Chili weather: yes.' : '') }), el('span', { text: left > 0 ? left + ' nights of zoo lights left' : '' })]));
+          el('span', { text: weatherLine(strip, h.updated) }), el('span', { text: left > 0 ? left + ' nights of zoo lights left' : '' })]));
         root.appendChild(el('div', { cls: 'flag' }, [el('p', { cls: 'name' }, ['Nati', el('span', { text: 'Notes' })]),
           el('p', { cls: 'tag' }, ['There’s more to the Nati.', el('small', { text: 'News, things to do and local curiosities from across Greater Cincinnati. Updated through the week, with one good email on Thursdays.' })])]));
         root.appendChild(el('nav', { cls: 'nav', 'aria-label': 'Sections' }, [link('Events', SITE + '/events'), link('Cincy for $0', SITE + '/cincy-for-0'), link('Coming Soon', SITE + '/coming-soon'), link('Rabbit Hole', SITE + '/rabbit-hole'), link('Newsletter', SITE + '/archive'), link('About', SITE + '/about')]));

@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "stage": "candidate",
- "generated_at": "2026-12-13T11:30:00-05:00",
+ "generated_at": "2026-12-15T08:30:00-05:00",
  "openings": [
   {
    "name": "CityBird Tenders",
@@ -87,14 +87,15 @@
    "category": "restaurant",
    "place": "4985 Houston Road, Florence",
    "area": "Northern Kentucky",
-   "status": "opening_soon",
-   "expected_opening": "Monday, Dec. 14",
+   "status": "opened",
+   "expected_opening": "",
    "source": {
-    "name": "CityBeat",
-    "url": "https://www.citybeat.com/food-drink/jaggers-opens-florence/"
+    "name": "LINK nky",
+    "url": "https://linknky.com/business/2026/12/14/jaggers-open-florence/"
    },
-   "verified": "2026-12-13",
-   "what": "Burgers and chicken."
+   "verified": "2026-12-15",
+   "what": "Burgers and chicken.",
+   "opened_on": "2026-12-14"
   },
   {
    "name": "Coffee shop from the creators of The Hive",
