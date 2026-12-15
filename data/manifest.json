@@ -2,7 +2,7 @@
  "schema": 2,
  "stage": "candidate",
  "generated_at": "2026-12-15T08:15:16-05:00",
- "snapshot": "data/snapshots/2026-12-15T0817",
+ "snapshot": "data/snapshots/2026-12-15T1851",
  "files": [
   "data/home.json",
   "data/events.json",
@@ -13,7 +13,7 @@
  ],
  "sha256_16": {
   "data/home.json": "1b1df880251b0847",
-  "data/events.json": "28b51e7587af511a",
+  "data/events.json": "be3e329bd4037368",
   "data/free.json": "bb80d333a27255aa",
   "data/openings.json": "6e23978aa9c58980",
   "data/discoveries.json": "ec7af90d27d003ae",
