@@ -114,12 +114,12 @@
   }
 
   /* The weather line is shown only while it is still true. It needs an expiry time (weather_expires) or, for
-     older data without one, a front page updated within the last 18 hours. Past that it says so instead of
-     repeating an old forecast. */
+     older data without one, a front page updated within the last 18 hours. Past that the line is left out, so an old
+     forecast is never shown as today's. */
   function weatherLine(strip, updated) {
     if (!strip || !strip.weather) return '';
     var exp = strip.weather_expires ? new Date(strip.weather_expires) : (updated ? new Date(new Date(updated).getTime() + 18 * 36e5) : null);
-    if (!exp || isNaN(exp) || exp <= now) return 'Forecast not updated yet today.';
+    if (!exp || isNaN(exp) || exp <= now) return '';
     var at = strip.weather_updated ? new Date(strip.weather_updated) : null, stamp = '';
     if (at && !isNaN(at)) stamp = ' Weather Service forecast as of ' + at.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }).replace('AM', 'a.m.').replace('PM', 'p.m.') + (at.toDateString() === now.toDateString() ? '' : ', ' + MON[at.getMonth()] + ' ' + at.getDate() + '.');
     return strip.weather + stamp + (strip.chili ? ' Chili weather: yes.' : '');

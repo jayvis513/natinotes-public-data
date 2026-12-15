@@ -104,12 +104,13 @@ async def main():
             ctx, pg, errs = await view(b, v, 390, mode)
             r = await pg.evaluate("() => { const a=document.querySelector('.nn-app'); return {text:a.innerText.slice(0,110).replace(/\\n/g,' / '), figs:a.querySelectorAll('figure').length, ev:a.querySelectorAll('.ev li:not(.day)').length} }")
             out.append(("fail:" + mode + ":" + v, 390, r, errs)); await ctx.close()
-        # weather line: shown with its time while current, replaced by a notice once stale or undated
-        for mode, want, never in [("weather-fresh", "TESTLINE", "not updated"), ("weather-stale", "Forecast not updated yet today", "TESTLINE"), ("weather-undated", "Forecast not updated yet today", "TESTLINE")]:
+        # weather line: shown with its time while current, left out once stale or undated (chili line goes with it)
+        for mode, want, never in [("weather-fresh", "TESTLINE", "zzz"), ("weather-stale", "zoo lights", "TESTLINE"), ("weather-undated", "zoo lights", "TESTLINE")]:
             ctx, pg, errs = await view(b, "home-top", 390, mode)
             t = await pg.evaluate("() => document.querySelector('.nn-app .top').innerText.replace(/\\n/g,' / ')")
             t = t.lower(); want = want.lower(); never = never.lower()
             if want not in t or never in t: errs.append("weather line wrong for " + mode)
+            if mode != "weather-fresh" and ("chili" in t or "forecast" in t): errs.append("stale weather text still shown for " + mode)
             if mode == "weather-fresh" and "forecast as of" not in t: errs.append("weather line has no time")
             out.append(("weather:" + mode, 390, t[:200], errs)); await ctx.close()
         saved = {"nn:data/events.json": open(os.path.join(PUB, "data/events.json")).read()}
