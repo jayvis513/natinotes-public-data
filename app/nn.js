@@ -69,7 +69,7 @@
     '.nn .cards b{font-family:var(--display);font-stretch:85%;font-weight:800;font-size:20px;line-height:1.1;display:block;margin:2px 0 4px}.nn .cards p{margin:0 0 6px}.nn .cards .k{display:block;margin-top:4px}' +
     '.nn .feat{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:start;padding:4px 0 12px;border-bottom:1px dotted var(--rule)}.nn .feat figure{margin:0}.nn .feat figure img{aspect-ratio:1/1}.nn .feat figcaption{display:none}.nn .feat b{font-family:var(--display);font-stretch:85%;font-weight:800;font-size:19px;line-height:1.1;display:block;margin:2px 0 4px}' +
     '.nn .cal{font-family:var(--mono);font-size:12px;display:inline-block;margin-top:4px;padding:6px 0;background:none;border:0;color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px;cursor:pointer}.nn .off b,.nn .off .when{text-decoration:line-through}.nn .x{font-family:var(--mono);font-size:11px;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:1px 6px;margin-right:6px}' +
-    '.nn .chk,.nn .ev .what .chk,.nn .plan li>.chk{font-family:var(--mono);font-size:12px;color:var(--mute);display:block}.nn .counties{margin:10px 0 0}' +
+    '.nn .why{margin:2px 0 8px;text-transform:none;letter-spacing:0}.nn .chk,.nn .ev .what .chk,.nn .plan li>.chk{font-family:var(--mono);font-size:12px;color:var(--mute);display:block}.nn .counties{margin:10px 0 0}' +
     '.nn .plan{list-style:none;margin:10px 0 0;padding:0}.nn .plan li{border:1px solid var(--rule);border-left:5px solid var(--ink);background:var(--panel);padding:14px 16px;margin:0 0 12px}.nn .plan li.gap{border-left-color:var(--rule);color:var(--mute)}' +
     '.nn .plan li>span{display:block;font-size:15.5px}.nn .plan li>b{display:block;font-family:var(--display);font-stretch:85%;font-weight:700;font-size:21px;line-height:1.15;margin:3px 0}.nn .plan .cost{font-family:var(--mono);font-size:13px;margin:3px 0}' +
     '.nn .plan .swap{font-family:var(--mono);font-size:13px;padding:9px 13px;min-height:44px;margin-top:8px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;cursor:pointer}' +
@@ -111,6 +111,18 @@
   function ago(isoTime) {
     var h = Math.round((now - new Date(isoTime)) / 36e5);
     return h < 1 ? 'within the hour' : h < 48 ? h + ' hours ago' : Math.round(h / 24) + ' days ago';
+  }
+
+  /* The weather line is shown only while it is still true. It needs an expiry time (weather_expires) or, for
+     older data without one, a front page updated within the last 18 hours. Past that the line is left out, so an old
+     forecast is never shown as today's. */
+  function weatherLine(strip, updated) {
+    if (!strip || !strip.weather) return '';
+    var exp = strip.weather_expires ? new Date(strip.weather_expires) : (updated ? new Date(new Date(updated).getTime() + 18 * 36e5) : null);
+    if (!exp || isNaN(exp) || exp <= now) return '';
+    var at = strip.weather_updated ? new Date(strip.weather_updated) : null, stamp = '';
+    if (at && !isNaN(at)) stamp = ' Weather Service forecast as of ' + at.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }).replace('AM', 'a.m.').replace('PM', 'p.m.') + (at.toDateString() === now.toDateString() ? '' : ', ' + MON[at.getMonth()] + ' ' + at.getDate() + '.');
+    return strip.weather + stamp + (strip.chili ? ' Chili weather: yes.' : '');
   }
 
   /* ---------- data, with a last-known-good copy kept in the browser ---------- */
@@ -294,7 +306,7 @@
         var h = r[0], ev = r[1], strip = h.strip || {};
         var left = Math.ceil((new Date((strip.lights_until || '2000-01-01') + 'T23:59') - now) / 864e5);
         root.appendChild(el('div', { cls: 'top k' }, [el('span', { text: now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }) }),
-          el('span', { text: (strip.weather || '') + (strip.chili ? ' Chili weather: yes.' : '') }), el('span', { text: left > 0 ? left + ' nights of zoo lights left' : '' })]));
+          el('span', { text: weatherLine(strip, h.updated) }), el('span', { text: left > 0 ? left + ' nights of zoo lights left' : '' })]));
         root.appendChild(el('div', { cls: 'flag' }, [el('p', { cls: 'name' }, ['Nati', el('span', { text: 'Notes' })]),
           el('p', { cls: 'tag' }, ['There’s more to the Nati.', el('small', { text: 'News, things to do and local curiosities from across Greater Cincinnati. Updated through the week, with one good email on Thursdays.' })])]));
         root.appendChild(el('nav', { cls: 'nav', 'aria-label': 'Sections' }, [link('Events', SITE + '/events'), link('Cincy for $0', SITE + '/cincy-for-0'), link('Coming Soon', SITE + '/coming-soon'), link('Rabbit Hole', SITE + '/rabbit-hole'), link('Newsletter', SITE + '/archive'), link('About', SITE + '/about')]));
@@ -325,14 +337,16 @@
     },
     events: function (root) {
       return getJSON('data/events.json', 'events').then(function (data) {
-        var live = data.events.filter(function (e) { return !over(e); }), f = 'all', area = '';
-        var ul = el('ul', { cls: 'ev', 'aria-live': 'polite' }), count = el('span', {});
-        var filters = [['all', 'Everything'], ['top', 'Top picks'], ['today', 'Today'], ['wknd', 'This weekend'], ['next', 'Next weekend'], ['free', 'Free'], ['kids', 'Bring the kids']];
+        var live = data.events.filter(function (e) { return !over(e); }), area = '';
+        var f = live.some(function (e) { return (e.k || 50) >= 60 && !e.x; }) ? 'top' : 'all';
+        var ul = el('ul', { cls: 'ev', 'aria-live': 'polite' }), count = el('span', {}), why = el('p', { cls: 'k why' });
+        var filters = [['top', 'Top picks'], ['all', 'Everything'], ['today', 'Today'], ['wknd', 'This weekend'], ['next', 'Next weekend'], ['free', 'Free'], ['kids', 'Bring the kids']];
         var ctl = el('div', { cls: 'ctl', role: 'group', 'aria-label': 'Filter events' });
         function draw() {
           var rows = live.filter(function (e) { return (!area || e.a === area) && (f === 'all' || (f === 'top' && (e.k || 50) >= 60 && !e.x) || (f === 'today' && e.d === today) || (f === 'wknd' && weekend(e, 0)) || (f === 'next' && weekend(e, 7)) || (f === 'free' && e.p === 0) || (f === 'kids' && e.f)); });
           eventList(ul, rows, 'Nothing matches right now. Try another day or area.', true);
           count.textContent = rows.length + ' of ' + live.length + ' events';
+          why.textContent = f === 'top' ? 'Top picks: listings we entered and checked by hand, plus one-off events such as markets, concerts and festivals. Weekly programs and routine classes are under Everything. No listing is paid for.' : f === 'all' ? 'Everything: every listing we have checked, in date order.' : '';
         }
         filters.forEach(function (x) {
           var b = el('button', { type: 'button', 'aria-pressed': x[0] === f ? 'true' : 'false', text: x[1] });
@@ -342,7 +356,7 @@
         var sel = el('select', { id: 'nn-area', 'aria-label': 'Area' }, [['', 'Everywhere'], ['core', 'Downtown and OTR'], ['hoods', 'City neighborhoods'], ['burbs', 'Hamilton County suburbs'], ['outer', 'Butler, Warren and Clermont'], ['nky', 'Northern Kentucky'], ['ind', 'Southeast Indiana']].filter(function (o) { return !o[0] || live.some(function (e) { return e.a === o[0]; }); }).map(function (o) { return el('option', { value: o[0], text: o[1] + ' (' + (o[0] ? live.filter(function (e) { return e.a === o[0]; }).length : live.length) + ')' }); }));
         sel.addEventListener('change', function () { area = sel.value; draw(); }); ctl.appendChild(sel);
         var sec = section('events', [el('div', { cls: 'head' }, [el('h2', { text: 'What’s on' }), el('span', { cls: 'k' }, [count])])]);
-        status(sec, data); sec.appendChild(ctl); sec.appendChild(ul);
+        status(sec, data); sec.appendChild(ctl); sec.appendChild(why); sec.appendChild(ul);
         (data.also || []).forEach(function (x) { if (!x.count) return; sec.appendChild(el('p', { cls: 'k' }, ['Plus ' + x.count + ' more programs at ' + x.name + '. ', x.url ? link('See its full calendar', x.url) : null])); });
         var byCo = {}; live.forEach(function (e) { if (e.co) byCo[e.co] = (byCo[e.co] || 0) + 1; });
         var coLine = Object.keys(byCo).sort(function (a, b) { return byCo[b] - byCo[a] || (a < b ? -1 : 1); }).map(function (c) { return c + ' ' + byCo[c]; }).join(' · ');
@@ -399,39 +413,42 @@
         status(sec, data);
         if (!sats.length) { sec.appendChild(el('p', { cls: 'empty', text: 'No Saturday listings are checked yet. New ones arrive through the week.' })); sec.appendChild(link('See all events →', SITE + '/events', 'more')); root.appendChild(sec); return; }
         var days = el('div', { cls: 'ctl', role: 'group', 'aria-label': 'Which Saturday' }), ctl = el('div', { cls: 'ctl' }), plan = el('ol', { cls: 'plan', 'aria-live': 'polite' }), msg = el('p', { cls: 'k' });
-        function pool(i, anchor) {
-          var sl = SLOTS[i];
-          var evs = ok.filter(function (e) { return e.d === st.day && e.st >= sl[1] && e.st < sl[2] && (!st.area || e.a === st.area) && (!st.free || e.p === 0); })
+        function ends(e) { if (e.en) return e.en; var t = e.st.split(':'), m = +t[0] * 60 + +t[1] + 90; return pad(Math.min(23, Math.floor(m / 60))) + ':' + pad(m % 60); } /* no end time given: allow 90 minutes */
+        function key(n) { return n.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
+        function pool(i, anchor, after, used) {
+          var sl = SLOTS[i]; used = used || {};
+          var evs = ok.filter(function (e) { return e.d === st.day && e.st >= sl[1] && e.st < sl[2] && (!after || e.st >= after) && !used[key(e.n)] && (!st.area || e.a === st.area) && (!st.free || e.p === 0); })
             .sort(function (a, b) { return (anchor ? (zone(b) === anchor) - (zone(a) === anchor) : 0) || (b.k || 0) - (a.k || 0); }).map(function (e) { return { e: e }; });
           /* Free places fill daytime gaps in the city only; ones tied to other weekdays are left out. */
-          var pl = i < 2 && (!st.area || st.area === 'core' || st.area === 'hoods') && (!anchor || anchor === 'cin') ? places.filter(function (p) { return !/Final Friday|Sundays and Mondays|Monday through Friday/.test(p.c + ' ' + (p.hours || '')) && !/Covington|Newport|Citywide/.test(p.area); }).map(function (p) { return { p: p }; }) : [];
+          var pl = i < 2 && (!st.area || st.area === 'core' || st.area === 'hoods') && (!anchor || anchor === 'cin') ? places.filter(function (p) { return /Saturday|daily|seven days/i.test(p.hours || '') && !/Final Friday|Sundays and Mondays|Monday through Friday/.test(p.c + ' ' + p.hours) && !/Covington|Newport|Citywide/.test(p.area) && !Object.keys(used).some(function (u) { return u.indexOf(key(p.n)) === 0; }); }).map(function (p) { return { p: p }; }) : [];
           if (i === 1) pl.reverse();
           return evs.concat(pl);
         }
-        function draw() {
-          plan.innerHTML = ''; var anchor = '', shown = 0, pools = [0, 1, 2].map(function (i) { return pool(i, ''); });
+        function draw(focusSlot) {
+          plan.innerHTML = ''; var anchor = '', shown = 0, after = '', used = {}, md = st.day.slice(5), holiday = md >= '12-24' || md <= '01-02', pools = [0, 1, 2].map(function (i) { return pool(i, ''); });
           /* The best-scored stop of the day sets the part of town; the other slots prefer the same one. */
           var best = null; pools.forEach(function (pl, i) { var o = pl.length ? pl[st.skip[i] % pl.length] : null; if (o && o.e && (!best || (o.e.k || 0) > (best.k || 0))) best = o.e; });
           if (best && !st.area) anchor = zone(best);
           [0, 1, 2].forEach(function (i) {
-            var opts = pool(i, anchor), name = SLOTS[i][0], li = el('li', {});
+            var opts = pool(i, anchor, after, used), name = SLOTS[i][0], li = el('li', {}); li.setAttribute('data-slot', i);
             if (!opts.length) { li.className = 'gap'; li.appendChild(el('span', { cls: 'k', text: name })); li.appendChild(el('span', { text: 'Nothing checked for this part of the day yet. We would rather leave a gap than guess.' })); plan.appendChild(li); return; }
             var o = opts[st.skip[i] % opts.length]; shown++;
             if (o.e) {
-              var e = o.e, far = anchor && zone(e) !== anchor;
+              var e = o.e, far = anchor && zone(e) !== anchor; after = ends(e); used[key(e.n)] = 1; used[key(e.w)] = 1;
               li.appendChild(el('span', { cls: 'k', text: name + ' · ' + e.t })); li.appendChild(el('b', {}, [link(e.n, e.u)]));
               li.appendChild(el('span', { text: e.w + (e.co ? ' (' + e.co + ' County)' : '') }));
               var cost = el('span', { cls: 'cost' }); if (e.p === 0) { cost.appendChild(el('span', { cls: 'free', text: 'FREE' })); cost.appendChild(document.createTextNode(' ' + e.c.replace(/^Free( admission| to enter)?;?\s*/i, ''))); } else cost.textContent = e.c; li.appendChild(cost);
               li.appendChild(el('span', { cls: 'chk', text: 'Checked ' + shortDate(e.v) + (far ? ' · In a different part of town from your other stops' : '') }));
             } else {
-              var p = o.p; li.appendChild(el('span', { cls: 'k', text: name + ' · free place, go when you like' })); li.appendChild(el('b', {}, [link(p.n, p.u)]));
-              li.appendChild(el('span', { text: p.area })); li.appendChild(el('span', { text: p.c + ' ' + (p.hours || 'Hours are not in our files; check before you go.') + (p.note ? ' ' + p.note : '') }));
+              var p = o.p; used[key(p.n)] = 1; li.appendChild(el('span', { cls: 'k', text: name + ' · free place, go when you like' })); li.appendChild(el('b', {}, [link(p.n, p.u)]));
+              li.appendChild(el('span', { text: p.area })); li.appendChild(el('span', { text: p.c + ' ' + p.hours + (p.note ? ' ' + p.note : '') + (holiday ? ' Holiday week: hours may differ, so check before you go.' : '') }));
               li.appendChild(el('span', { cls: 'chk', text: 'Checked ' + shortDate(p.v) }));
             }
-            if (opts.length > 1) { var b = el('button', { type: 'button', cls: 'swap', text: 'Swap this stop' }); b.setAttribute('aria-label', 'Swap the ' + name.toLowerCase() + ' stop'); b.addEventListener('click', function () { st.skip[i]++; draw(); }); li.appendChild(b); }
+            if (opts.length > 1) { var b = el('button', { type: 'button', cls: 'swap', text: 'Swap this stop' }); b.setAttribute('aria-label', 'Swap the ' + name.toLowerCase() + ' stop'); b.addEventListener('click', function () { st.skip[i]++; draw(i); }); li.appendChild(b); }
             plan.appendChild(li);
           });
           msg.textContent = shown < 2 ? 'Not enough checked listings fit that choice for a full day. Try Anywhere, or another Saturday.' : '';
+          if (focusSlot != null) { var fl = plan.querySelector('li[data-slot="' + focusSlot + '"]'), ft = fl && (fl.querySelector('.swap') || fl.querySelector('a')); if (ft) ft.focus(); }
           nudge();
         }
         sats.forEach(function (s) {
