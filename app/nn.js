@@ -348,7 +348,7 @@
           var rows = live.filter(function (e) { return (!area || e.a === area) && (f === 'all' || (f === 'top' && (e.k || 50) >= 60 && !e.x) || (f === 'today' && e.d === today) || (f === 'wknd' && weekend(e, 0)) || (f === 'next' && weekend(e, 7)) || (f === 'free' && e.p === 0) || (f === 'kids' && e.f)); });
           eventList(ul, rows, 'Nothing matches right now. Try another day or area.', true);
           count.textContent = rows.length + ' of ' + live.length + ' events';
-          why.textContent = f === 'top' ? 'Top picks: the events we would point a friend to. Festivals, concerts, performances, games, markets and seasonal one-offs come first. Library programs and routine classes are under Everything unless one stands out. No listing is paid for.' : f === 'all' ? 'Everything: every listing we have checked, in date order.' : '';
+          why.textContent = f === 'top' ? 'Our favorite things happening around the Nati. Explore Everything for the full calendar. No paid listings.' : f === 'all' ? 'Everything: every listing we have checked, in date order.' : '';
         }
         filters.forEach(function (x) {
           var b = el('button', { type: 'button', 'aria-pressed': x[0] === f ? 'true' : 'false', text: x[1] });

@@ -69,20 +69,21 @@
    "d": "2026-12-16",
    "t": "3–7 p.m.",
    "n": "Fort Thomas Farmers Market Holiday Market",
-   "w": "Fort Thomas (the city's site has the location)",
+   "w": "Fort Thomas Mess Hall, Fort Thomas",
    "a": "nky",
    "co": "Campbell",
    "c": "Price not listed",
    "p": null,
-   "u": "https://fortthomasky.org/",
+   "u": "https://fortthomasky.org/departments/economic-development/events/",
    "s": "curated",
    "f": 0,
-   "v": "2026-12-13",
+   "v": "2026-12-15",
    "org": "City of Fort Thomas",
    "st": "15:00",
    "en": "19:00",
    "g": "festival",
-   "k": 93
+   "k": 93,
+   "ad": "801 Cochran Ave., Fort Thomas, KY"
   },
   {
    "d": "2026-12-16",
@@ -1815,5 +1816,5 @@
    "url": "https://boone.libnet.info/events"
   }
  ],
- "maintained_at": "2026-12-15T19:47:53-05:00"
+ "maintained_at": "2026-12-15T19:59:24-05:00"
 }
