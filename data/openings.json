@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "stage": "candidate",
- "generated_at": "2026-12-15T08:30:00-05:00",
+ "generated_at": "2026-12-16T18:00:00-05:00",
  "openings": [
   {
    "name": "CityBird Tenders",
@@ -59,15 +59,15 @@
   {
    "name": "Pepp & Dolores (second location)",
    "category": "restaurant",
-   "place": "Deerfield Township, near Mason",
+   "place": "5200 District Park Drive, District at Deerfield, Deerfield Township",
    "area": "Warren County",
    "status": "opening_soon",
-   "expected_opening": "",
+   "expected_opening": "first day of service was set for Nov. 16; opening not yet confirmed here",
    "source": {
-    "name": "FOX19",
-    "url": "https://www.fox19.com/2026/10/05/two-restaurants-bar-open-deerfield-township-this-month-with-1-more-way/"
+    "name": "Local 12 / Business Courier",
+    "url": "https://local12.com/news/local/second-pepp-dolores-italian-restaurant-location-opening-cincinnati-deerfield"
    },
-   "verified": "2026-12-12"
+   "verified": "2026-12-16"
   },
   {
    "name": "Butcher & Barrel (second location)",
@@ -181,6 +181,33 @@
     "url": "https://local12.com/news/local/cheviots-central-station-set-to-open-marking-milestone-in-business-district-rebuild"
    },
    "verified": "2026-12-12"
+  },
+  {
+   "name": "Wawa",
+   "category": "retail",
+   "place": "8221 Alexandria Pike, Alexandria",
+   "area": "Northern Kentucky",
+   "status": "opening_soon",
+   "what": "Convenience store; the first in Campbell County.",
+   "expected_opening": "grand opening was set for Wednesday, Dec. 16",
+   "source": {
+    "name": "WLWT",
+    "url": "https://www.wlwt.com/article/wawa-alexandria-pike-kentucky-store-opening/74655651"
+   },
+   "verified": "2026-12-16"
+  },
+  {
+   "name": "Currito",
+   "category": "restaurant",
+   "place": "4712 Old Kyles Station Road, Liberty Township",
+   "area": "Butler County",
+   "status": "opening_soon",
+   "expected_opening": "set to open Wednesday, Dec. 16",
+   "source": {
+    "name": "CityBeat",
+    "url": "https://www.citybeat.com/food-drink/currito-opens-new-suburban-location/"
+   },
+   "verified": "2026-12-16"
   }
  ],
  "count": 13,
