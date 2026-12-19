@@ -31,9 +31,13 @@ check("attribution: every free place, tracker entry and history record has a sou
       + [r.get("id", "?") for r in dz.get("discoveries", []) if len([s for s in r.get("sources", []) if ok_url(s.get("url"))]) < 2])
 check("attribution: front page lead and rail items link to sources", (["lead"] if not all(ok_url(s[1]) for s in hm.get("lead", {}).get("sources", [[0, ""]])) else []) + [x[1][:30] for x in hm.get("rail", []) if not ok_url(x[4])])
 check("prices: 'free' only where the price text says so", [e["n"][:30] for e in E_ if (e.get("p") == 0) != bool(re.match(r"^free\b", e.get("c", ""), re.I)) and e.get("p") == 0 and not re.search(r"\bfree\b", e.get("c", ""), re.I)])
+# Source-aware (2026-12-19): a feed that is approved for publishing must be inside its stale time; a feed paused on
+# purpose is not a failure, provided the file says so in 'feeds' so the page can tell readers. Nothing is refreshed here.
 try: stale = datetime.datetime.fromisoformat(ev.get("stale_after"))
 except Exception: stale = None
-check("freshness: events file is inside its stale_after time", [] if stale and stale > NOW else [f"stale_after {ev.get('stale_after')}"])
+paused = {f.get("org") for f in ev.get("feeds", []) if f.get("state") == "paused"}
+late = sorted({e.get("org") or "?" for e in E_ if e.get("s") == "feed" and e.get("org") not in paused}) if not (stale and stale > NOW) else []
+check("freshness: collected listings are inside their stale time, or their source is marked paused", [f"{o}: stale_after {ev.get('stale_after')}" for o in late])
 old = [e["n"][:30] for e in E_ if e.get("s") != "feed" and e.get("v") and (NOW.date() - datetime.date.fromisoformat(e["v"])).days > 10]
 check("freshness: hand-entered events re-checked within 10 days", old)
 check("freshness: tracker entries checked within 30 days", [o["name"] for o in op.get("openings", []) if (NOW.date() - datetime.date.fromisoformat(o["verified"])).days > 30])

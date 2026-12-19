@@ -1,0 +1,216 @@
+{
+ "schema": 2,
+ "stage": "candidate",
+ "generated_at": "2026-12-19T11:02:33-05:00",
+ "openings": [
+  {
+   "name": "CityBird Tenders",
+   "category": "restaurant",
+   "place": "CVG Airport, Concourse A (former Blaze Pizza space)",
+   "area": "Northern Kentucky",
+   "status": "announced",
+   "expected_opening": "second half of 2027",
+   "source": {
+    "name": "WLWT",
+    "url": "https://www.wlwt.com/article/cvg-airport-restaurants-open-city-bird-bad-egg-breakfast-bar/74655729"
+   },
+   "verified": "2026-12-12"
+  },
+  {
+   "name": "Bad Egg Breakfast Bar",
+   "category": "restaurant",
+   "place": "CVG Airport, near Gate A15 (Christian Moerlein Taproom space)",
+   "area": "Northern Kentucky",
+   "status": "announced",
+   "expected_opening": "second half of 2027",
+   "source": {
+    "name": "WLWT",
+    "url": "https://www.wlwt.com/article/cvg-airport-restaurants-open-city-bird-bad-egg-breakfast-bar/74655729"
+   },
+   "verified": "2026-12-12"
+  },
+  {
+   "name": "Conveyor Belt Books",
+   "category": "retail",
+   "place": "345 Ludlow Ave., Clifton",
+   "area": "Cincinnati",
+   "status": "opened",
+   "expected_opening": "",
+   "source": {
+    "name": "CityBeat",
+    "url": "https://www.citybeat.com/arts/conveyor-belt-books-prepares-for-clifton-grand-opening/"
+   },
+   "verified": "2026-12-13",
+   "opened_on": "2026-12-11"
+  },
+  {
+   "name": "Coco Moon",
+   "category": "restaurant",
+   "place": "316 Reading Road, Pendleton",
+   "area": "Cincinnati",
+   "status": "announced",
+   "expected_opening": "",
+   "source": {
+    "name": "EverythingCincy",
+    "url": "https://www.everythingcincy.com/local-guides/new-businesses-cincinnati-northern-kentucky-november"
+   },
+   "verified": "2026-12-12"
+  },
+  {
+   "name": "Pepp & Dolores (second location)",
+   "category": "restaurant",
+   "place": "5200 District Park Drive, District at Deerfield, Deerfield Township",
+   "area": "Warren County",
+   "status": "opening_soon",
+   "expected_opening": "first day of service was announced for Nov. 16; we have not confirmed the opening",
+   "source": {
+    "name": "Local 12",
+    "url": "https://local12.com/news/local/second-pepp-dolores-italian-restaurant-location-opening-cincinnati-deerfield"
+   },
+   "verified": "2026-12-19"
+  },
+  {
+   "name": "Butcher & Barrel (second location)",
+   "category": "restaurant",
+   "place": "O'Bryonville",
+   "area": "Cincinnati",
+   "status": "announced",
+   "expected_opening": "",
+   "source": {
+    "name": "EverythingCincy",
+    "url": "https://www.everythingcincy.com/local-guides/new-businesses-cincinnati-northern-kentucky-november"
+   },
+   "verified": "2026-12-12"
+  },
+  {
+   "name": "Jaggers",
+   "category": "restaurant",
+   "place": "4985 Houston Road, Florence",
+   "area": "Northern Kentucky",
+   "status": "opened",
+   "expected_opening": "",
+   "source": {
+    "name": "LINK nky",
+    "url": "https://linknky.com/business/2026/12/14/jaggers-open-florence/"
+   },
+   "verified": "2026-12-15",
+   "what": "Burgers and chicken.",
+   "opened_on": "2026-12-14"
+  },
+  {
+   "name": "Coffee shop from the creators of The Hive",
+   "category": "cafe",
+   "place": "Erlanger",
+   "area": "Northern Kentucky",
+   "status": "opened",
+   "expected_opening": "",
+   "source": {
+    "name": "CityBeat",
+    "url": "https://www.citybeat.com/food-drink/new-coffee-shop-from-the-creators-of-the-hive-opens-in-erlanger/"
+   },
+   "verified": "2026-12-12"
+  },
+  {
+   "name": "The Gardens",
+   "category": "retail",
+   "place": "2800 Woodburn Ave., East Walnut Hills",
+   "area": "Cincinnati",
+   "status": "opened",
+   "expected_opening": "",
+   "source": {
+    "name": "Local 12 / Business Courier",
+    "url": "https://local12.com/news/local/mystery-tenant-peels-back-plans-shuttered-cincinnati-brewery-space-east-walnut-hills-gardens"
+   },
+   "verified": "2026-12-12",
+   "opened_on": "2026-12-11"
+  },
+  {
+   "name": "Free Parking",
+   "category": "bar",
+   "place": "6200 Hamilton Ave., College Hill",
+   "area": "Cincinnati",
+   "status": "closed",
+   "expected_opening": "",
+   "source": {
+    "name": "CityBeat",
+    "url": "https://www.citybeat.com/food-drink/board-game-bar-college-hill-closes-after-two-years/"
+   },
+   "verified": "2026-12-13",
+   "what": "Board game bar. Its last day was Dec. 12."
+  },
+  {
+   "name": "Taglio",
+   "category": "restaurant",
+   "place": "Lunken Landing, inside The Pickle Lodge",
+   "area": "Cincinnati",
+   "status": "opened",
+   "opened_on": "2026-11-02",
+   "expected_opening": "",
+   "what": "Pizza.",
+   "source": {
+    "name": "EverythingCincy",
+    "url": "https://www.everythingcincy.com/local-guides/new-businesses-cincinnati-northern-kentucky-november"
+   },
+   "verified": "2026-12-12"
+  },
+  {
+   "name": "The Bend NKY",
+   "category": "entertainment",
+   "place": "Burlington",
+   "area": "Northern Kentucky",
+   "status": "opened",
+   "opened_on": "2026-10-17",
+   "expected_opening": "",
+   "what": "Entertainment venue.",
+   "source": {
+    "name": "EverythingCincy",
+    "url": "https://www.everythingcincy.com/local-guides/new-businesses-cincinnati-northern-kentucky-november"
+   },
+   "verified": "2026-12-12"
+  },
+  {
+   "name": "Central Station",
+   "category": "entertainment",
+   "place": "3635 Harrison Ave., Cheviot",
+   "area": "Hamilton County",
+   "status": "opened",
+   "expected_opening": "",
+   "what": "Opened in October.",
+   "source": {
+    "name": "Local 12",
+    "url": "https://local12.com/news/local/cheviots-central-station-set-to-open-marking-milestone-in-business-district-rebuild"
+   },
+   "verified": "2026-12-12"
+  },
+  {
+   "name": "Kroger Marketplace",
+   "category": "retail",
+   "place": "70 Martha Layne Collins Blvd., Cold Spring",
+   "area": "Northern Kentucky",
+   "status": "opened",
+   "opened_on": "2026-12-18",
+   "expected_opening": "",
+   "what": "A 130,000-square-foot store replacing the 40-year-old Kroger on the same site.",
+   "source": {
+    "name": "LINK nky",
+    "url": "https://linknky.com/business/2026/12/18/new-cold-spring-kroger-opens/"
+   },
+   "verified": "2026-12-19"
+  },
+  {
+   "name": "Currito",
+   "category": "restaurant",
+   "place": "4712 Old Kyles Station Road, Liberty Township",
+   "area": "Butler County",
+   "status": "opening_soon",
+   "expected_opening": "was set to open Dec. 16; we have not confirmed the opening",
+   "source": {
+    "name": "CityBeat",
+    "url": "https://www.citybeat.com/food-drink/currito-opens-new-suburban-location/"
+   },
+   "verified": "2026-12-19"
+  }
+ ],
+ "count": 13,
+ "note": "Hand-reviewed tracker. 'verified' is the day the linked source was last read. A business marked open stays here for 60 days after its opening date."
+}
