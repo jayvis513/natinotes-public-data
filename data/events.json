@@ -3,69 +3,10 @@
  "stage": "candidate",
  "generated_at": "2026-12-15T08:15:16-05:00",
  "stale_after": "2026-12-18T08:15:16-05:00",
- "count": 71,
+ "count": 76,
  "free_count": 6,
  "note": "Hand-researched records ('curated', 'reviewed') were entered and checked by a person. 'feed' records come from an organizer's own public calendar: title, time, place and link only, refreshed automatically. 'k' is an editorial score used to choose a varied short list; 'more' lists further dates of a weekly program. A price is marked free only when the source says so.",
  "events": [
-  {
-   "d": "2026-12-19",
-   "t": "9:30–10:30 a.m.",
-   "n": "Zumba-Fit",
-   "w": "Boone County Public Library, Hebron Branch",
-   "a": "nky",
-   "co": "Boone",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://boone.libnet.info/event/17066356",
-   "s": "feed",
-   "f": 0,
-   "org": "Boone County Public Library",
-   "v": "2026-12-15",
-   "src": "boone-library",
-   "st": "09:30",
-   "en": "10:30",
-   "g": "other",
-   "k": 47
-  },
-  {
-   "d": "2026-12-19",
-   "t": "10:30–11:30 a.m.",
-   "n": "Line Dancing",
-   "w": "Boone County Public Library, Walton Branch",
-   "a": "nky",
-   "co": "Boone",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://boone.libnet.info/event/16838198",
-   "s": "feed",
-   "f": 0,
-   "org": "Boone County Public Library",
-   "v": "2026-12-15",
-   "src": "boone-library",
-   "st": "10:30",
-   "en": "11:30",
-   "g": "other",
-   "k": 33
-  },
-  {
-   "d": "2026-12-19",
-   "t": "Noon–1 p.m.",
-   "n": "Good Grief! It's a Holiday Concert!",
-   "w": "Kenton County Public Library, Erlanger Branch",
-   "a": "nky",
-   "co": "Kenton",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://nkytribune.com/2026/12/tis-the-season-events-activities-for-the-whole-family-around-northern-kentucky/",
-   "s": "curated",
-   "f": 0,
-   "v": "2026-12-15",
-   "org": "Kenton County Public Library",
-   "st": "12:00",
-   "en": "13:00",
-   "g": "music",
-   "k": 77
-  },
   {
    "d": "2026-12-19",
    "t": "2–3 p.m.",
@@ -521,6 +462,24 @@
    "k": 64
   },
   {
+   "d": "2026-12-24",
+   "t": "Boarding time on the operator’s page",
+   "n": "Christmas Eve Dinner Cruise on the Ohio River",
+   "w": "BB Riverboats, Newport",
+   "a": "nky",
+   "co": "Campbell",
+   "c": "From $72",
+   "p": null,
+   "u": "https://www.bbriverboats.com/holiday-cruises",
+   "s": "curated",
+   "f": 0,
+   "v": "2026-12-19",
+   "org": "BB Riverboats",
+   "g": "food",
+   "ad": "101 Riverboat Row, Newport, KY 41071",
+   "k": 68
+  },
+  {
    "d": "2026-12-25",
    "t": "10 a.m.–1 p.m.; doors at 9:30",
    "n": "Northern Kentucky Christmas Day Dinner",
@@ -578,6 +537,26 @@
    "k": 82
   },
   {
+   "d": "2026-12-26",
+   "t": "7:30 p.m.; doors at 6",
+   "st": "19:30",
+   "n": "E5C4P3: The Journey Tribute",
+   "w": "Ludlow Garage, Clifton",
+   "a": "core",
+   "co": "Hamilton",
+   "c": "$25–$40, plus fees",
+   "p": null,
+   "u": "https://www.ludlowgaragecincinnati.com/",
+   "s": "curated",
+   "f": 1,
+   "v": "2026-12-19",
+   "org": "Ludlow Garage",
+   "g": "music",
+   "ad": "342 Ludlow Ave., Cincinnati, OH 45220",
+   "more": "All ages.",
+   "k": 82
+  },
+  {
    "d": "2026-12-27",
    "t": "1 p.m. and 6:30 p.m. (final day)",
    "n": "The Nutcracker (Cincinnati Ballet)",
@@ -614,6 +593,24 @@
    "en": "15:30",
    "g": "learn",
    "k": 32
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Boarding time on the operator’s page",
+   "n": "Holiday Brunch Cruise on the Ohio River",
+   "w": "BB Riverboats, Newport",
+   "a": "nky",
+   "co": "Campbell",
+   "c": "From $56",
+   "p": null,
+   "u": "https://www.bbriverboats.com/holiday-cruises",
+   "s": "curated",
+   "f": 0,
+   "v": "2026-12-19",
+   "org": "BB Riverboats",
+   "g": "food",
+   "ad": "101 Riverboat Row, Newport, KY 41071",
+   "k": 67
   },
   {
    "d": "2026-12-28",
@@ -671,6 +668,26 @@
    "org": "Clermont County Park District",
    "g": "outdoors",
    "k": 74
+  },
+  {
+   "d": "2026-12-29",
+   "t": "7:05 p.m.",
+   "st": "19:05",
+   "n": "Cyclones vs. Kalamazoo Wings: Marvel Night",
+   "w": "Heritage Bank Center, downtown",
+   "a": "core",
+   "co": "Hamilton",
+   "c": "Tickets through the team; price not listed",
+   "p": null,
+   "u": "https://www.cycloneshockey.com/schedule",
+   "s": "curated",
+   "f": 1,
+   "v": "2026-12-19",
+   "org": "Cincinnati Cyclones",
+   "g": "sports",
+   "ad": "100 Broadway St., Cincinnati, OH 45202",
+   "more": "The team wears Marvel-inspired jerseys.",
+   "k": 73
   },
   {
    "d": "2026-12-31",
@@ -769,6 +786,25 @@
    "k": 73
   },
   {
+   "d": "2026-12-31",
+   "t": "Boarding time on the operator’s page",
+   "n": "New Year’s Eve Kids Cruise: a countdown at noon",
+   "w": "BB Riverboats, Newport",
+   "a": "nky",
+   "co": "Campbell",
+   "c": "From $51",
+   "p": null,
+   "u": "https://www.bbriverboats.com/holiday-cruises",
+   "s": "curated",
+   "f": 1,
+   "v": "2026-12-19",
+   "org": "BB Riverboats",
+   "g": "food",
+   "ad": "101 Riverboat Row, Newport, KY 41071",
+   "more": "Lunch, dancing and a noon countdown, per the operator.",
+   "k": 63
+  },
+  {
    "d": "2027-01-02",
    "t": "10–11 a.m.",
    "n": "Tinker Tales",
@@ -806,6 +842,26 @@
    "g": "stage",
    "k": 77,
    "more": "Also Jan. 2 at 3 p.m. and Jan. 3 at 11 a.m."
+  },
+  {
+   "d": "2027-01-02",
+   "t": "7:05 p.m.",
+   "st": "19:05",
+   "n": "Cyclones vs. Tahoe Knight Monsters: Throwback Night",
+   "w": "Heritage Bank Center, downtown",
+   "a": "core",
+   "co": "Hamilton",
+   "c": "Tickets through the team; price not listed",
+   "p": null,
+   "u": "https://www.cycloneshockey.com/schedule",
+   "s": "curated",
+   "f": 1,
+   "v": "2026-12-19",
+   "org": "Cincinnati Cyclones",
+   "g": "sports",
+   "ad": "100 Broadway St., Cincinnati, OH 45202",
+   "more": "$2 hot dogs, sodas and beers, per the team's schedule.",
+   "k": 77
   },
   {
    "d": "2027-01-02",
@@ -1190,6 +1246,26 @@
   },
   {
    "d": "2027-01-08",
+   "t": "7:05 p.m.",
+   "st": "19:05",
+   "n": "Cyclones vs. Indy Fuel: Country Night",
+   "w": "Heritage Bank Center, downtown",
+   "a": "core",
+   "co": "Hamilton",
+   "c": "Tickets through the team; price not listed",
+   "p": null,
+   "u": "https://www.cycloneshockey.com/schedule",
+   "s": "curated",
+   "f": 1,
+   "v": "2026-12-19",
+   "org": "Cincinnati Cyclones",
+   "g": "sports",
+   "ad": "100 Broadway St., Cincinnati, OH 45202",
+   "more": "Cowboy hat giveaway while supplies last.",
+   "k": 77
+  },
+  {
+   "d": "2027-01-08",
    "t": "7:30 p.m.",
    "n": "Cincinnati Symphony: Cristi Conducts Brahms Symphony No. 3",
    "w": "Music Hall, Over-the-Rhine",
@@ -1206,6 +1282,26 @@
    "more": "Also Jan. 9, 7:30 p.m.",
    "g": "music",
    "k": 87
+  },
+  {
+   "d": "2027-01-08",
+   "t": "7:30 p.m.; doors at 6",
+   "st": "19:30",
+   "n": "The Ultimate Doors",
+   "w": "Ludlow Garage, Clifton",
+   "a": "core",
+   "co": "Hamilton",
+   "c": "$35–$50, plus fees",
+   "p": null,
+   "u": "https://www.ludlowgaragecincinnati.com/",
+   "s": "curated",
+   "f": 1,
+   "v": "2026-12-19",
+   "org": "Ludlow Garage",
+   "g": "music",
+   "ad": "342 Ludlow Ave., Cincinnati, OH 45220",
+   "more": "All ages.",
+   "k": 77
   },
   {
    "d": "2027-01-08",
@@ -1263,7 +1359,7 @@
    "st": "10:30",
    "en": "11:30",
    "g": "other",
-   "k": 23
+   "k": 37
   },
   {
    "d": "2027-01-09",
@@ -1407,9 +1503,9 @@
   {
    "n": "WinterFest",
    "w": "Kings Island, Mason",
-   "until": "",
-   "c": "Dates and prices on the park's site",
-   "u": "https://dam.assets.ohio.gov/image/upload/ohio.org/uploads/pdfs/Holiday-Lights-Trail-Map-2026.pdf"
+   "until": "2026-12-31",
+   "c": "Select dates through Dec. 31, ending with a New Year’s Eve countdown. Ages 65 and up are admitted free; other prices on the park’s page",
+   "u": "https://www.sixflags.com/kingsisland/events/winterfest"
   },
   {
    "n": "Pyramid Hill Lights",
@@ -1459,6 +1555,13 @@
    "until": "",
    "c": "$12 a person including skate rental; ages 5 and under free with a paid adult. Hours on the organizer's page",
    "u": "https://downtowncincinnati.com/home/holidays/"
+  },
+  {
+   "n": "A Spider’s Gift: the Krohn Conservatory holiday show",
+   "w": "Krohn Conservatory, Eden Park",
+   "until": "2027-01-03",
+   "c": "Open 10 a.m.–8 p.m. every day, per Cincinnati Parks. Price not listed",
+   "u": "https://www.cincinnati-oh.gov/cincyparks/visit-a-park/parks-events-calendar/a-spiders-gift/"
   }
  ],
  "free_always": [
@@ -1506,13 +1609,13 @@
    "url": "https://boone.libnet.info/events"
   }
  ],
- "maintained_at": "2026-12-19T11:16:33-05:00",
+ "maintained_at": "2026-12-19T16:02:35-05:00",
  "feeds": [
   {
    "org": "Boone County Public Library",
    "state": "paused",
    "last_collected": "2026-12-15T08:15:16-05:00",
-   "listings": 29,
+   "listings": 27,
    "last_listing": "2027-01-11",
    "calendar": "https://boone.libnet.info/events"
   }
