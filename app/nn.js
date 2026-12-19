@@ -76,7 +76,9 @@
     '@media(max-width:820px){.nn .cards{grid-template-columns:1fr 1fr}.nn .hole.pic{grid-template-columns:1fr}.nn .lead{grid-template-columns:1fr;gap:18px}.nn .rail{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:14px}.nn .two{grid-template-columns:1fr;gap:0}}' +
     '@media(max-width:560px){.nn .cards{grid-template-columns:1fr}.nn .feat{grid-template-columns:96px 1fr}}' +
     '@media(max-width:680px){.nn .ev li{grid-template-columns:1fr;gap:2px}.nn .ev .cost{text-align:left}.nn .hole{grid-template-columns:1fr;padding:22px 20px}.nn .otd{grid-template-columns:1fr;gap:6px}.nn .nav{flex-wrap:nowrap;overflow-x:auto;gap:18px}.nn .nav a{white-space:nowrap}}' +
-    '@media(min-width:900px){.nn .nav{display:none}}' +
+    '.nn .note{font-size:13.5px;line-height:1.4;color:var(--mute);margin:2px 0 10px}' +
+    '.nn .tag a.sub{display:inline-block;margin-top:9px;font-family:var(--mono);font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--hot);padding-bottom:1px}' +
+    '@media(max-width:680px){.nn .flag .name{display:none}.nn .flag{padding:10px 0 12px;border-bottom:3px solid var(--ink);margin-bottom:12px}.nn .tag{max-width:none;font-size:21px}.nn .tag small{font-size:14.5px;margin-top:4px}.nn .top{padding:6px 0}}' +
     '@media(prefers-reduced-motion:reduce){.nn *{transition:none!important;animation:none!important}}';
 
   /* ---------- helpers ---------- */
@@ -166,12 +168,31 @@
     L.push('SUMMARY:' + esc(e.n), 'LOCATION:' + esc(e.w + (e.ad ? ', ' + e.ad : '')), 'DESCRIPTION:' + esc('Price: ' + e.c + '. Details can change. Check with the organizer: ' + e.u + ' (listed by NatiNotes)'), 'URL:' + e.u, 'END:VEVENT', 'END:VCALENDAR');
     return 'data:text/calendar;charset=utf-8,' + encodeURIComponent(L.join('\r\n'));
   }
-  function status(root, data) {
+  /* Freshness is judged per source, from each listing's own checked date. A feed paused on purpose (data.feeds,
+     state "paused") gets a plain note only where its listings are shown; it never marks hand-checked listings as old.
+     The yellow warning is kept for real trouble: a feed that should be refreshing and is not, hand-checked listings
+     nobody has re-read for more than 10 days, or data served from this browser's saved copy. */
+  function vRange(rows) {
+    var v = rows.map(function (e) { return e.v; }).filter(Boolean).sort(); if (!v.length) return '';
+    var a = shortDate(v[0]), b = shortDate(v[v.length - 1]); return a === b ? a : a + ' to ' + b;
+  }
+  function status(root, data, rows) {
     var bits = [];
-    if (data._fromCache) bits.push(el('div', { cls: 'warn', role: 'status', text: 'We could not reach our data just now. Showing the last copy this browser saved.' }));
-    if (data.stale_after && new Date(data.stale_after) < now) bits.push(el('div', { cls: 'warn', role: 'status', text: Array.isArray(data.events)
-      ? 'Listings collected from organizers’ calendars were last refreshed ' + ago(data.generated_at) + ' and may be out of date. Every listing shows the date we last checked it.'
-      : 'This list was last checked ' + ago(data.generated_at) + ' and may be out of date.' }));
+    function warn(t) { bits.push(el('div', { cls: 'warn', role: 'status', text: t })); }
+    if (data._fromCache) warn('We could not reach our data just now. Showing the last copy this browser saved.');
+    if (Array.isArray(data.events)) {
+      rows = (rows || data.events).filter(function (e) { return !over(e); });
+      var paused = {}, seen = {}; (data.feeds || []).forEach(function (f) { if (f.state === 'paused') paused[f.org] = f; });
+      var feed = rows.filter(function (e) { return e.s === 'feed'; }), hand = rows.filter(function (e) { return e.s !== 'feed'; });
+      if (feed.some(function (e) { return !paused[e.org]; }) && data.stale_after && new Date(data.stale_after) < now)
+        warn('Listings collected from organizers’ calendars were last refreshed ' + ago(data.generated_at) + ' and may be out of date. Every listing shows the date we last checked it.');
+      feed.forEach(function (e) {
+        var f = paused[e.org]; if (!f || seen[e.org]) return; seen[e.org] = 1;
+        bits.push(el('div', { cls: 'note', role: 'note', text: e.org + ' listings were last collected ' + shortDate(String(f.last_collected).slice(0, 10)) + '. Automatic collection is paused, so they stay as they were until they finish. Each one shows the date we checked it.' }));
+      });
+      var hv = hand.map(function (e) { return e.v; }).filter(Boolean).sort(), newest = hv[hv.length - 1];
+      if (newest && (now - new Date(newest + 'T12:00')) / 864e5 > 10) warn('These listings were last checked ' + shortDate(newest) + ' and may be out of date. Check the source before you go.');
+    } else if (data.stale_after && new Date(data.stale_after) < now) warn('This list was last checked ' + ago(data.generated_at) + ' and may be out of date.');
     bits.forEach(function (b) { root.appendChild(b); });
   }
 
@@ -206,7 +227,8 @@
     if (!rows.length) ul.appendChild(el('li', { cls: 'empty', text: emptyText }));
   }
   function freshLine(data, extra) {
-    return el('div', { cls: 'fresh k' }, [el('span', { text: 'Checked ' + ago(data.generated_at) + (extra ? ' · ' + extra : '') }), el('span', { text: 'Unknown times and prices are marked, never guessed. Check the source before you go.' })]);
+    var live = Array.isArray(data.events) ? data.events.filter(function (e) { return !over(e); }) : [], r = vRange(live);
+    return el('div', { cls: 'fresh k' }, [el('span', { text: (r ? 'Listings checked ' + r : 'Checked ' + ago(data.generated_at)) + (extra ? ' · ' + extra : '') }), el('span', { text: 'Unknown times and prices are marked, never guessed. Check the source before you go.' })]);
   }
   function freeItems(data, max) {
     var ul = el('ul', { cls: 'led' });
@@ -310,8 +332,7 @@
         root.appendChild(el('div', { cls: 'top k' }, [el('span', { text: now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }) }),
           el('span', { text: weatherLine(strip, h.updated) }), el('span', { text: left > 0 ? left + ' nights of zoo lights left' : '' })]));
         root.appendChild(el('div', { cls: 'flag' }, [el('p', { cls: 'name' }, ['Nati', el('span', { text: 'Notes' })]),
-          el('p', { cls: 'tag' }, ['There’s more to the Nati.', el('small', { text: 'News, things to do and local curiosities from across Greater Cincinnati. Updated through the week, with one good email on Thursdays.' })])]));
-        root.appendChild(el('nav', { cls: 'nav', 'aria-label': 'Sections' }, [link('Events', SITE + '/events'), link('Cincy for $0', SITE + '/cincy-for-0'), link('Coming Soon', SITE + '/coming-soon'), link('Rabbit Hole', SITE + '/rabbit-hole'), link('Newsletter', SITE + '/archive'), link('About', SITE + '/about')]));
+          el('p', { cls: 'tag' }, ['There’s more to the Nati.', el('small', { text: 'News, things to do and local curiosities from across Greater Cincinnati. Updated through the week, with one good email on Thursdays.' }), link('Get the Thursday email, free →', SITE + '/subscribe', 'sub')])]));
         var L = h.lead, body = el('div', {}, [el('span', { cls: 'k' }, [el('span', { cls: 'hl', text: L.kicker }), ' · ' + L.where + ' · ' + L.date]), el('h3', { text: L.title })]);
         var lf = figure(L.img); if (lf) body.appendChild(lf);
         body.appendChild(el('p', { text: L.body[0] }));
@@ -323,9 +344,9 @@
         if (h.updated) root.insertBefore(el('p', { cls: 'k', style: 'margin:-18px 0 22px', text: 'Front page updated ' + ago(h.updated) }), null);
         var live = ev.events.filter(function (e) { return !over(e); }), pickRows = live.filter(function (e) { return weekend(e, 0); });
         if (pickRows.length < 3) { var horizon = iso(new Date(now.getTime() + 8 * 864e5)); pickRows = live.filter(function (e) { return e.d <= horizon; }); if (pickRows.length < 3) pickRows = live; }
-        var ul = el('ul', { cls: 'ev' }); eventList(ul, feature(pickRows, 6), 'Nothing on the calendar right now. New listings arrive through the week.');
-        var sec = section('events', [el('div', { cls: 'head' }, [el('h2', { text: 'What’s on' }), el('span', { cls: 'k', text: 'Six picks · checked ' + ago(ev.generated_at) })])]);
-        status(sec, ev); sec.appendChild(ul); sec.appendChild(link('All ' + live.length + ' events, with filters →', SITE + '/events', 'more')); root.appendChild(sec);
+        var picks = feature(pickRows, 6), ul = el('ul', { cls: 'ev' }); eventList(ul, picks, 'Nothing on the calendar right now. New listings arrive through the week.');
+        var sec = section('events', [el('div', { cls: 'head' }, [el('h2', { text: 'What’s on' }), el('span', { cls: 'k', text: picks.length ? 'Our picks · checked ' + vRange(picks) : '' })])]);
+        status(sec, ev, picks); sec.appendChild(ul); sec.appendChild(link('All ' + live.length + ' events, with filters →', SITE + '/events', 'more')); root.appendChild(sec);
       });
     },
     'home-more': function (root) {
@@ -358,7 +379,7 @@
         var sel = el('select', { id: 'nn-area', 'aria-label': 'Area' }, [['', 'Everywhere'], ['core', 'Downtown and OTR'], ['hoods', 'City neighborhoods'], ['burbs', 'Hamilton County suburbs'], ['outer', 'Butler, Warren and Clermont'], ['nky', 'Northern Kentucky'], ['ind', 'Southeast Indiana']].filter(function (o) { return !o[0] || live.some(function (e) { return e.a === o[0]; }); }).map(function (o) { return el('option', { value: o[0], text: o[1] + ' (' + (o[0] ? live.filter(function (e) { return e.a === o[0]; }).length : live.length) + ')' }); }));
         sel.addEventListener('change', function () { area = sel.value; draw(); }); ctl.appendChild(sel);
         var sec = section('events', [el('div', { cls: 'head' }, [el('h2', { text: 'What’s on' }), el('span', { cls: 'k' }, [count])])]);
-        status(sec, data); sec.appendChild(ctl); sec.appendChild(why); sec.appendChild(ul);
+        status(sec, data, live); sec.appendChild(ctl); sec.appendChild(why); sec.appendChild(ul);
         (data.also || []).forEach(function (x) { if (!x.count) return; sec.appendChild(el('p', { cls: 'k' }, ['Plus ' + x.count + ' more programs at ' + x.name + '. ', x.url ? link('See its full calendar', x.url) : null])); });
         var byCo = {}; live.forEach(function (e) { if (e.co) byCo[e.co] = (byCo[e.co] || 0) + 1; });
         var coLine = Object.keys(byCo).sort(function (a, b) { return byCo[b] - byCo[a] || (a < b ? -1 : 1); }).map(function (c) { return c + ' ' + byCo[c]; }).join(' · ');
@@ -375,7 +396,7 @@
       return Promise.all([getJSON('data/events.json', 'events'), getJSON('data/free.json', 'places'), images()]).then(function (r) {
         var data = r[0], places = r[1].places;
         var sec = section('free', [el('div', { cls: 'head' }, [el('h2', { text: 'Free on the calendar' }), el('span', { cls: 'k', text: 'No ticket, no catch' })])]);
-        status(sec, data); sec.appendChild(freeItems(data, 50)); sec.appendChild(freshLine(data, '"Free" means no purchase, membership or admission required')); root.appendChild(sec);
+        status(sec, data, data.events.filter(function (e) { return e.p === 0; })); sec.appendChild(freeItems(data, 50)); sec.appendChild(freshLine(data, '"Free" means no purchase, membership or admission required')); root.appendChild(sec);
         var kinds = []; places.forEach(function (p) { if (kinds.indexOf(p.cat) < 0) kinds.push(p.cat); }); kinds.sort();
         var holder = el('div', { 'aria-live': 'polite' }), count = el('span', { cls: 'k' }), ctl = el('div', { cls: 'ctl', role: 'group', 'aria-label': 'Filter free places' });
         function draw(kind) { holder.innerHTML = ''; holder.appendChild(freeCards(places, kind)); count.textContent = places.filter(function (p) { return !kind || p.cat === kind; }).length + ' places'; nudge(); }
