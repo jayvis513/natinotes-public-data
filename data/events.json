@@ -3,527 +3,10 @@
  "stage": "candidate",
  "generated_at": "2026-12-15T08:15:16-05:00",
  "stale_after": "2026-12-18T08:15:16-05:00",
- "count": 88,
- "free_count": 10,
+ "count": 61,
+ "free_count": 7,
  "note": "Hand-researched records ('curated', 'reviewed') were entered and checked by a person. 'feed' records come from an organizer's own public calendar: title, time, place and link only, refreshed automatically. 'k' is an editorial score used to choose a varied short list; 'more' lists further dates of a weekly program. A price is marked free only when the source says so.",
  "events": [
-  {
-   "d": "2026-12-15",
-   "t": "5–6:15 p.m.",
-   "n": "Twisty Tangles drawing (adults)",
-   "w": "MidPointe Library Liberty",
-   "a": "outer",
-   "co": "Butler",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://midpointelibrary.libnet.info/event/17468964",
-   "s": "reviewed",
-   "f": 0,
-   "st": "17:00",
-   "v": "2026-12-12",
-   "en": "18:15",
-   "org": "MidPointe Library System",
-   "g": "other",
-   "k": 48
-  },
-  {
-   "d": "2026-12-15",
-   "t": "6–7 p.m.",
-   "n": "Artsmart",
-   "w": "Boone County Public Library, Walton Branch",
-   "a": "nky",
-   "co": "Boone",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://boone.libnet.info/event/17483685",
-   "s": "feed",
-   "f": 0,
-   "org": "Boone County Public Library",
-   "v": "2026-12-15",
-   "src": "boone-library",
-   "st": "18:00",
-   "en": "19:00",
-   "g": "arts",
-   "k": 34
-  },
-  {
-   "d": "2026-12-15",
-   "t": "6:30–7:30 p.m.",
-   "n": "Tiny Gardening 101",
-   "w": "Boone County Public Library, Hebron Branch",
-   "a": "nky",
-   "co": "Boone",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://boone.libnet.info/event/17268041",
-   "s": "reviewed",
-   "f": 0,
-   "st": "18:30",
-   "v": "2026-12-12",
-   "en": "19:30",
-   "org": "Boone County Public Library",
-   "g": "outdoors",
-   "k": 56
-  },
-  {
-   "d": "2026-12-16",
-   "t": "3–7 p.m.",
-   "n": "Fort Thomas Farmers Market Holiday Market",
-   "w": "Fort Thomas Mess Hall, Fort Thomas",
-   "a": "nky",
-   "co": "Campbell",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://fortthomasky.org/departments/economic-development/events/",
-   "s": "curated",
-   "f": 0,
-   "v": "2026-12-15",
-   "org": "City of Fort Thomas",
-   "st": "15:00",
-   "en": "19:00",
-   "g": "festival",
-   "k": 93,
-   "ad": "801 Cochran Ave., Fort Thomas, KY"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "4:30–5:30 p.m.",
-   "n": "White Pine Pointe",
-   "w": "Boone County Public Library, Offsite Location",
-   "a": "nky",
-   "co": "Boone",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://boone.libnet.info/event/15985698",
-   "s": "feed",
-   "f": 1,
-   "org": "Boone County Public Library",
-   "v": "2026-12-15",
-   "src": "boone-library",
-   "st": "16:30",
-   "en": "17:30",
-   "g": "other",
-   "k": 23
-  },
-  {
-   "d": "2026-12-16",
-   "t": "6–7 p.m.",
-   "n": "Feeling Glue-vy",
-   "w": "Boone County Public Library, Scheben Branch",
-   "a": "nky",
-   "co": "Boone",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://boone.libnet.info/event/17484389",
-   "s": "feed",
-   "f": 0,
-   "org": "Boone County Public Library",
-   "v": "2026-12-15",
-   "src": "boone-library",
-   "st": "18:00",
-   "en": "19:00",
-   "g": "other",
-   "k": 43
-  },
-  {
-   "d": "2026-12-16",
-   "t": "6:30–8:30 p.m.",
-   "n": "Jefferson Posada",
-   "w": "Living Water's Ministry, Hamilton",
-   "a": "outer",
-   "co": "Butler",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://www.travelbutlercounty.com/events/jefferson-posada",
-   "s": "curated",
-   "f": 1,
-   "st": "18:30",
-   "v": "2026-12-15",
-   "en": "20:30",
-   "ad": "510 S. Eighth St., Hamilton, OH 45011",
-   "org": "Travel Butler County listing",
-   "g": "other",
-   "k": 68
-  },
-  {
-   "d": "2026-12-16",
-   "t": "6:30–7:30 p.m.",
-   "n": "Line dancing",
-   "w": "Boone County Public Library, Scheben Branch, Union",
-   "a": "nky",
-   "co": "Boone",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://boone.libnet.info/event/16949750",
-   "s": "reviewed",
-   "f": 0,
-   "st": "18:30",
-   "v": "2026-12-12",
-   "en": "19:30",
-   "org": "Boone County Public Library",
-   "g": "other",
-   "k": 34
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Time not posted",
-   "n": "Comedy off the Vine",
-   "w": "Valley Vineyards, Morrow",
-   "a": "outer",
-   "co": "Warren",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://ohioslargestplayground.com/events",
-   "s": "curated",
-   "f": 0,
-   "v": "2026-12-15",
-   "org": "Warren County Convention & Visitors Bureau listing",
-   "g": "stage",
-   "k": 83
-  },
-  {
-   "d": "2026-12-16",
-   "t": "All day",
-   "n": "Take and Make: Folded Book Tree",
-   "w": "Boone County Public Library, Scheben Branch",
-   "a": "nky",
-   "co": "Boone",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://boone.libnet.info/event/17235522",
-   "s": "feed",
-   "f": 0,
-   "org": "Boone County Public Library",
-   "v": "2026-12-15",
-   "src": "boone-library",
-   "g": "learn",
-   "k": 13
-  },
-  {
-   "d": "2026-12-17",
-   "t": "10 a.m.–noon",
-   "n": "Chick Picks",
-   "w": "Boone County Public Library, Scheben Branch",
-   "a": "nky",
-   "co": "Boone",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://boone.libnet.info/event/14570586",
-   "s": "feed",
-   "f": 0,
-   "org": "Boone County Public Library",
-   "v": "2026-12-15",
-   "src": "boone-library",
-   "st": "10:00",
-   "en": "12:00",
-   "g": "other",
-   "k": 43
-  },
-  {
-   "d": "2026-12-17",
-   "t": "3–7:30 p.m.",
-   "n": "Black Santa at the Art Museum",
-   "w": "Cincinnati Art Museum, Eden Park",
-   "a": "hoods",
-   "co": "Hamilton",
-   "c": "Free admission and photos",
-   "p": 0,
-   "u": "https://www.cincinnatiartmuseum.org/events/events-list/",
-   "s": "curated",
-   "f": 1,
-   "v": "2026-12-15",
-   "org": "The Voice of Black Cincinnati",
-   "st": "15:00",
-   "en": "19:30",
-   "g": "kids",
-   "k": 76
-  },
-  {
-   "d": "2026-12-17",
-   "t": "4–5 p.m.",
-   "n": "Teen Advisory Board",
-   "w": "Boone County Public Library, Hebron Branch",
-   "a": "nky",
-   "co": "Boone",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://boone.libnet.info/event/17472687",
-   "s": "feed",
-   "f": 0,
-   "org": "Boone County Public Library",
-   "v": "2026-12-15",
-   "src": "boone-library",
-   "st": "16:00",
-   "en": "17:00",
-   "g": "kids",
-   "k": 43
-  },
-  {
-   "d": "2026-12-17",
-   "t": "4:30–5:30 p.m.",
-   "n": "Grinch Coding (school age)",
-   "w": "MidPointe Library Trenton",
-   "a": "outer",
-   "co": "Butler",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://midpointelibrary.libnet.info/event/17557934",
-   "s": "reviewed",
-   "f": 1,
-   "st": "16:30",
-   "v": "2026-12-15",
-   "en": "17:30",
-   "org": "MidPointe Library System",
-   "g": "other",
-   "k": 48
-  },
-  {
-   "d": "2026-12-17",
-   "t": "6–7 p.m.",
-   "n": "Construction Junction",
-   "w": "Boone County Public Library, Scheben Branch",
-   "a": "nky",
-   "co": "Boone",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://boone.libnet.info/event/17439121",
-   "s": "feed",
-   "f": 0,
-   "org": "Boone County Public Library",
-   "v": "2026-12-15",
-   "src": "boone-library",
-   "st": "18:00",
-   "en": "19:00",
-   "g": "other",
-   "k": 43
-  },
-  {
-   "d": "2026-12-17",
-   "t": "6–7 p.m.",
-   "n": "The Children's Theatre on Tour: The Day Before Christmas",
-   "w": "Boone County Public Library, Hebron Branch",
-   "a": "nky",
-   "co": "Boone",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://boone.libnet.info/event/17484408",
-   "s": "reviewed",
-   "f": 1,
-   "st": "18:00",
-   "v": "2026-12-15",
-   "en": "19:00",
-   "org": "Boone County Public Library",
-   "g": "stage",
-   "k": 73
-  },
-  {
-   "d": "2026-12-17",
-   "t": "6:30–7:30 p.m.",
-   "n": "The Oddity Hour (adults)",
-   "w": "Boone County Public Library, Florence Branch",
-   "a": "nky",
-   "co": "Boone",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://boone.libnet.info/event/14550018",
-   "s": "reviewed",
-   "f": 0,
-   "st": "18:30",
-   "v": "2026-12-15",
-   "en": "19:30",
-   "org": "Boone County Public Library",
-   "g": "other",
-   "k": 48
-  },
-  {
-   "d": "2026-12-17",
-   "t": "Opens; runs to Dec. 27",
-   "n": "The Nutcracker, Cincinnati Ballet",
-   "w": "Music Hall, Over-the-Rhine",
-   "a": "core",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://www.cincinnatiarts.org/events/detail/ballet-nutcracker-26",
-   "s": "reviewed",
-   "f": 1,
-   "st": "23:00",
-   "co": "Hamilton",
-   "v": "2026-12-15",
-   "g": "stage",
-   "k": 83,
-   "org": "Cincinnati Ballet"
-  },
-  {
-   "d": "2026-12-18",
-   "t": "10–11:30 a.m.",
-   "n": "Library Play Date",
-   "w": "Boone County Public Library, Walton Branch",
-   "a": "nky",
-   "co": "Boone",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://boone.libnet.info/event/17389309",
-   "s": "feed",
-   "f": 1,
-   "org": "Boone County Public Library",
-   "v": "2026-12-15",
-   "src": "boone-library",
-   "st": "10:00",
-   "en": "11:30",
-   "g": "stage",
-   "k": 37
-  },
-  {
-   "d": "2026-12-18",
-   "t": "4–5 p.m.",
-   "n": "Brick Builders",
-   "w": "Boone County Public Library, Florence Branch",
-   "a": "nky",
-   "co": "Boone",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://boone.libnet.info/event/17483668",
-   "s": "feed",
-   "f": 0,
-   "org": "Boone County Public Library",
-   "v": "2026-12-15",
-   "src": "boone-library",
-   "st": "16:00",
-   "en": "17:00",
-   "g": "other",
-   "k": 42
-  },
-  {
-   "d": "2026-12-18",
-   "t": "5–7:30 p.m.",
-   "n": "Holiday Maker Market",
-   "w": "Kenton County Public Library, Erlanger Branch",
-   "a": "nky",
-   "co": "Kenton",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://nkytribune.com/2026/12/tis-the-season-events-activities-for-the-whole-family-around-northern-kentucky/",
-   "s": "curated",
-   "f": 0,
-   "v": "2026-12-15",
-   "org": "Kenton County Public Library",
-   "st": "17:00",
-   "en": "19:30",
-   "more": "Also Dec. 19, 11 a.m.–2:30 p.m.",
-   "g": "festival",
-   "k": 72
-  },
-  {
-   "d": "2026-12-18",
-   "t": "5–8 p.m.",
-   "n": "Winter Solstice Celebration",
-   "w": "Sycamore Park, Batavia",
-   "a": "outer",
-   "co": "Clermont",
-   "c": "Free",
-   "p": 0,
-   "u": "https://www.clermontparks.org/events/event/winter-solstice-celebration/2026-12-18/",
-   "s": "curated",
-   "f": 1,
-   "st": "17:00",
-   "v": "2026-12-15",
-   "en": "20:00",
-   "ad": "2156 U.S. 50, Batavia, OH 45103",
-   "org": "Clermont County Park District",
-   "g": "festival",
-   "k": 90
-  },
-  {
-   "d": "2026-12-18",
-   "t": "6–8 p.m.",
-   "n": "Fireside Flicks: Scrooged",
-   "w": "Washington Park, Over-the-Rhine",
-   "a": "core",
-   "c": "Free outdoor movie",
-   "p": 0,
-   "u": "https://washingtonpark.org/series/fireside-flicks/",
-   "s": "curated",
-   "f": 0,
-   "st": "18:00",
-   "co": "Hamilton",
-   "v": "2026-12-15",
-   "org": "Washington Park",
-   "g": "arts",
-   "k": 80
-  },
-  {
-   "d": "2026-12-18",
-   "t": "6–7 p.m.",
-   "n": "The Children's Theatre of Cincinnati: The Day Before Christmas",
-   "w": "Kenton County Public Library, Erlanger Branch",
-   "a": "nky",
-   "co": "Kenton",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://nkytribune.com/2026/12/tis-the-season-events-activities-for-the-whole-family-around-northern-kentucky/",
-   "s": "curated",
-   "f": 1,
-   "v": "2026-12-15",
-   "org": "Kenton County Public Library",
-   "st": "18:00",
-   "en": "19:00",
-   "g": "stage",
-   "k": 62
-  },
-  {
-   "d": "2026-12-18",
-   "t": "2 and 7:30 p.m.",
-   "n": "John Denver Christmas tribute",
-   "w": "Aronoff Center, downtown",
-   "a": "core",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://www.cincinnatiarts.org/events/detail/rocky-mountain-high-experience-john-denver-christmas-26",
-   "s": "curated",
-   "f": 0,
-   "st": "19:30",
-   "co": "Hamilton",
-   "v": "2026-12-15",
-   "g": "other",
-   "k": 67,
-   "more": "Also Dec. 19, 2 and 7:30 p.m.",
-   "org": "Cincinnati Arts Association"
-  },
-  {
-   "d": "2026-12-18",
-   "t": "Time not posted",
-   "n": "Storytime with Santa",
-   "w": "Liberty Center, Liberty Township",
-   "a": "outer",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://www.liberty-center.com/events/",
-   "s": "curated",
-   "f": 0,
-   "st": "23:00",
-   "co": "Butler",
-   "v": "2026-12-15",
-   "org": "Liberty Center",
-   "g": "kids",
-   "k": 47
-  },
-  {
-   "d": "2026-12-18",
-   "t": "Check venue for time",
-   "n": "An Acoustic Christmas with Over the Rhine",
-   "w": "Memorial Hall, Over-the-Rhine",
-   "a": "core",
-   "c": "Price not listed",
-   "p": null,
-   "u": "https://www.memorialhallotr.com/cincinnati-shows/",
-   "s": "curated",
-   "f": 0,
-   "co": "Hamilton",
-   "v": "2026-12-15",
-   "org": "Memorial Hall",
-   "g": "music",
-   "k": 68
-  },
   {
    "d": "2026-12-19",
    "t": "9:30–10:30 a.m.",
@@ -542,7 +25,7 @@
    "st": "09:30",
    "en": "10:30",
    "g": "other",
-   "k": 42
+   "k": 67
   },
   {
    "d": "2026-12-19",
@@ -562,7 +45,7 @@
    "st": "10:30",
    "en": "11:30",
    "g": "other",
-   "k": 28
+   "k": 53
   },
   {
    "d": "2026-12-19",
@@ -581,7 +64,7 @@
    "st": "12:00",
    "en": "13:00",
    "g": "music",
-   "k": 72
+   "k": 92
   },
   {
    "d": "2026-12-19",
@@ -600,7 +83,7 @@
    "en": "15:00",
    "org": "Boone County Public Library",
    "g": "music",
-   "k": 62
+   "k": 82
   },
   {
    "d": "2026-12-19",
@@ -617,7 +100,7 @@
    "co": "Hamilton",
    "v": "2026-12-15",
    "g": "other",
-   "k": 77
+   "k": 92
   },
   {
    "d": "2026-12-19",
@@ -636,7 +119,7 @@
    "st": "18:00",
    "en": "19:00",
    "g": "music",
-   "k": 72
+   "k": 92
   },
   {
    "d": "2026-12-19",
@@ -656,7 +139,7 @@
    "en": "20:00",
    "ad": "150 W. Fifth St., Cincinnati, OH 45202",
    "g": "other",
-   "k": 67
+   "k": 82
   },
   {
    "d": "2026-12-19",
@@ -675,7 +158,7 @@
    "st": "20:00",
    "ad": "91 Walnut St., Lawrenceburg, IN 47025",
    "g": "other",
-   "k": 67
+   "k": 82
   },
   {
    "d": "2026-12-19",
@@ -692,7 +175,7 @@
    "co": "Hamilton",
    "v": "2026-12-15",
    "g": "other",
-   "k": 67
+   "k": 82
   },
   {
    "d": "2026-12-19",
@@ -710,7 +193,7 @@
    "org": "Heritage Bank Center",
    "ad": "100 Broadway, Cincinnati, OH 45202",
    "g": "other",
-   "k": 67
+   "k": 82
   },
   {
    "d": "2026-12-20",
@@ -729,7 +212,7 @@
    "st": "14:00",
    "en": "15:00",
    "g": "stage",
-   "k": 62
+   "k": 82
   },
   {
    "d": "2026-12-20",
@@ -748,7 +231,7 @@
    "st": "14:00",
    "en": "16:00",
    "g": "kids",
-   "k": 75
+   "k": 90
   },
   {
    "d": "2026-12-20",
@@ -765,7 +248,7 @@
    "v": "2026-12-15",
    "org": "Memorial Hall",
    "g": "music",
-   "k": 68
+   "k": 82
   },
   {
    "d": "2026-12-20",
@@ -782,7 +265,7 @@
    "v": "2026-12-15",
    "org": "Warren County Convention & Visitors Bureau listing",
    "g": "kids",
-   "k": 67
+   "k": 82
   },
   {
    "d": "2026-12-21",
@@ -802,7 +285,7 @@
    "en": "12:30",
    "more": "Also 6–7:30 p.m. the same day",
    "g": "kids",
-   "k": 43
+   "k": 78
   },
   {
    "d": "2026-12-21",
@@ -824,7 +307,7 @@
    "more": "Also Dec. 28, Jan. 4, Jan. 11",
    "rec": 4,
    "g": "other",
-   "k": 1
+   "k": 22
   },
   {
    "d": "2026-12-21",
@@ -844,7 +327,7 @@
    "ad": "300 N. Third St., Hamilton, OH",
    "org": "Travel Butler County listing",
    "g": "kids",
-   "k": 43
+   "k": 78
   },
   {
    "d": "2026-12-21",
@@ -863,7 +346,7 @@
    "en": "19:30",
    "org": "Boone County Public Library",
    "g": "other",
-   "k": 43
+   "k": 78
   },
   {
    "d": "2026-12-21",
@@ -885,7 +368,7 @@
    "more": "Also Dec. 28, Jan. 4, Jan. 11",
    "rec": 4,
    "g": "other",
-   "k": 1
+   "k": 22
   },
   {
    "d": "2026-12-22",
@@ -905,7 +388,7 @@
    "st": "10:00",
    "en": "11:30",
    "g": "stage",
-   "k": 53
+   "k": 58
   },
   {
    "d": "2026-12-22",
@@ -924,7 +407,7 @@
    "st": "10:00",
    "en": "11:00",
    "g": "arts",
-   "k": 48
+   "k": 73
   },
   {
    "d": "2026-12-22",
@@ -943,7 +426,7 @@
    "st": "14:00",
    "en": "15:00",
    "g": "kids",
-   "k": 43
+   "k": 73
   },
   {
    "d": "2026-12-25",
@@ -963,7 +446,7 @@
    "en": "13:00",
    "ad": "1 W. RiverCenter Blvd., Covington, KY 41011",
    "g": "food",
-   "k": 75
+   "k": 85
   },
   {
    "d": "2026-12-27",
@@ -983,7 +466,7 @@
    "st": "14:00",
    "en": "15:30",
    "g": "learn",
-   "k": 32
+   "k": 57
   },
   {
    "d": "2026-12-28",
@@ -1003,7 +486,7 @@
    "st": "18:30",
    "en": "19:30",
    "g": "learn",
-   "k": 28
+   "k": 53
   },
   {
    "d": "2026-12-28",
@@ -1021,7 +504,7 @@
    "org": "Heritage Bank Center",
    "ad": "100 Broadway, Cincinnati, OH 45202",
    "g": "sports",
-   "k": 73
+   "k": 68
   },
   {
    "d": "2026-12-29",
@@ -1040,7 +523,7 @@
    "en": "15:00",
    "org": "Clermont County Park District",
    "g": "outdoors",
-   "k": 74
+   "k": 76
   },
   {
    "d": "2026-12-31",
@@ -1059,7 +542,7 @@
    "en": "12:00",
    "org": "Boone County Public Library",
    "g": "other",
-   "k": 38
+   "k": 68
   },
   {
    "d": "2026-12-31",
@@ -1078,7 +561,7 @@
    "st": "13:05",
    "ad": "100 Broadway, Cincinnati, OH 45202",
    "g": "sports",
-   "k": 83
+   "k": 78
   },
   {
    "d": "2026-12-31",
@@ -1098,7 +581,7 @@
    "en": "22:00",
    "ad": "3400 Vine St., Cincinnati, OH 45220",
    "g": "other",
-   "k": 83,
+   "k": 68,
    "pick": true
   },
   {
@@ -1117,7 +600,7 @@
    "org": "Cincinnati Pops Orchestra",
    "st": "20:00",
    "g": "music",
-   "k": 73
+   "k": 68
   },
   {
    "d": "2027-01-02",
@@ -1137,7 +620,7 @@
    "st": "10:00",
    "en": "11:00",
    "g": "other",
-   "k": 37
+   "k": 57
   },
   {
    "d": "2027-01-02",
@@ -1155,7 +638,7 @@
    "org": "Cincinnati Arts Association",
    "st": "11:00",
    "g": "stage",
-   "k": 77
+   "k": 72
   },
   {
    "d": "2027-01-02",
@@ -1174,7 +657,7 @@
    "st": "19:30",
    "more": "Also Jan. 3, 2 p.m.",
    "g": "music",
-   "k": 87
+   "k": 82
   },
   {
    "d": "2027-01-02",
@@ -1194,7 +677,7 @@
    "more": "Also Jan. 3, Jan. 4, Jan. 5 and later",
    "rec": 10,
    "g": "other",
-   "k": 1
+   "k": 11
   },
   {
    "d": "2027-01-04",
@@ -1216,7 +699,7 @@
    "more": "Also Jan. 6, Jan. 11",
    "rec": 3,
    "g": "other",
-   "k": 7
+   "k": 27
   },
   {
    "d": "2027-01-04",
@@ -1238,7 +721,7 @@
    "more": "Also Jan. 8, Jan. 11",
    "rec": 3,
    "g": "kids",
-   "k": 7
+   "k": 27
   },
   {
    "d": "2027-01-04",
@@ -1258,7 +741,7 @@
    "st": "18:00",
    "en": "19:30",
    "g": "arts",
-   "k": 38
+   "k": 53
   },
   {
    "d": "2027-01-05",
@@ -1278,7 +761,7 @@
    "st": "10:00",
    "en": "11:00",
    "g": "other",
-   "k": 33
+   "k": 53
   },
   {
    "d": "2027-01-05",
@@ -1298,7 +781,7 @@
    "st": "18:00",
    "en": "19:00",
    "g": "other",
-   "k": 33
+   "k": 53
   },
   {
    "d": "2027-01-05",
@@ -1318,7 +801,7 @@
    "st": "18:30",
    "en": "19:30",
    "g": "learn",
-   "k": 28
+   "k": 53
   },
   {
    "d": "2027-01-05",
@@ -1337,7 +820,7 @@
    "st": "19:30",
    "more": "Through Jan. 10; matinees Jan. 9 and 10",
    "g": "stage",
-   "k": 73
+   "k": 68
   },
   {
    "d": "2027-01-06",
@@ -1357,7 +840,7 @@
    "st": "15:00",
    "en": "17:00",
    "g": "other",
-   "k": 33
+   "k": 53
   },
   {
    "d": "2027-01-06",
@@ -1377,7 +860,7 @@
    "st": "16:30",
    "en": "17:30",
    "g": "arts",
-   "k": 38
+   "k": 53
   },
   {
    "d": "2027-01-06",
@@ -1397,7 +880,7 @@
    "st": "18:00",
    "en": "19:00",
    "g": "other",
-   "k": 33
+   "k": 53
   },
   {
    "d": "2027-01-07",
@@ -1417,7 +900,7 @@
    "st": "09:30",
    "en": "10:30",
    "g": "kids",
-   "k": 19
+   "k": 39
   },
   {
    "d": "2027-01-07",
@@ -1437,7 +920,7 @@
    "st": "09:30",
    "en": "10:30",
    "g": "other",
-   "k": 19
+   "k": 39
   },
   {
    "d": "2027-01-07",
@@ -1457,7 +940,7 @@
    "st": "15:00",
    "en": "16:00",
    "g": "learn",
-   "k": 28
+   "k": 53
   },
   {
    "d": "2027-01-08",
@@ -1477,7 +960,7 @@
    "st": "10:00",
    "en": "11:00",
    "g": "kids",
-   "k": 37
+   "k": 57
   },
   {
    "d": "2027-01-08",
@@ -1497,7 +980,7 @@
    "st": "15:00",
    "en": "17:30",
    "g": "other",
-   "k": 37
+   "k": 57
   },
   {
    "d": "2027-01-08",
@@ -1517,7 +1000,7 @@
    "st": "16:00",
    "en": "17:30",
    "g": "stage",
-   "k": 52
+   "k": 57
   },
   {
    "d": "2027-01-08",
@@ -1536,7 +1019,7 @@
    "en": "19:30",
    "org": "Clermont County Park District",
    "g": "other",
-   "k": 70
+   "k": 80
   },
   {
    "d": "2027-01-08",
@@ -1555,7 +1038,7 @@
    "st": "19:30",
    "more": "Also Jan. 9, 7:30 p.m.",
    "g": "music",
-   "k": 87
+   "k": 82
   },
   {
    "d": "2027-01-09",
@@ -1574,7 +1057,7 @@
    "en": "12:00",
    "org": "Clermont County Park District",
    "g": "outdoors",
-   "k": 78
+   "k": 80
   },
   {
    "d": "2027-01-09",
@@ -1594,7 +1077,7 @@
    "st": "10:30",
    "en": "11:30",
    "g": "other",
-   "k": 23
+   "k": 43
   },
   {
    "d": "2027-01-09",
@@ -1614,7 +1097,7 @@
    "st": "14:00",
    "en": "15:00",
    "g": "other",
-   "k": 37
+   "k": 57
   },
   {
    "d": "2027-01-11",
@@ -1634,7 +1117,7 @@
    "st": "18:00",
    "en": "19:00",
    "g": "arts",
-   "k": 24
+   "k": 53
   },
   {
    "d": "2027-01-11",
@@ -1654,7 +1137,7 @@
    "st": "18:30",
    "en": "19:30",
    "g": "other",
-   "k": 33
+   "k": 53
   },
   {
    "d": "2027-01-11",
@@ -1672,7 +1155,7 @@
    "v": "2026-12-15",
    "src": "boone-library",
    "g": "arts",
-   "k": 13
+   "k": 33
   },
   {
    "d": "2027-01-15",
@@ -1691,7 +1174,7 @@
    "en": "11:30",
    "org": "Clermont County Park District",
    "g": "other",
-   "k": 70
+   "k": 80
   },
   {
    "d": "2027-01-15",
@@ -1710,7 +1193,7 @@
    "en": "19:30",
    "org": "Clermont County Park District",
    "g": "outdoors",
-   "k": 78
+   "k": 80
   }
  ],
  "ongoing": [
@@ -1816,5 +1299,5 @@
    "url": "https://boone.libnet.info/events"
   }
  ],
- "maintained_at": "2026-12-15T19:59:24-05:00"
+ "maintained_at": "2026-12-19T10:58:10-05:00"
 }

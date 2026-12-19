@@ -3,12 +3,12 @@
  "stage": "candidate",
  "generated_at": "2026-12-15T08:30:00-05:00",
  "strip": {
-  "weather": "Slight chance of rain and snow, high near 38. Tonight mostly cloudy, low around 23.",
+  "weather": "Today: partly sunny, high near 39. Tonight: partly cloudy, low around 32.",
   "weather_source": "https://forecast.weather.gov/MapClick.php?lat=39.1031&lon=-84.512",
   "chili": true,
   "lights_until": "2027-01-03",
-  "weather_updated": "2026-12-15T05:20:05-05:00",
-  "weather_expires": "2026-12-16T06:00:00-05:00"
+  "weather_updated": "2026-12-19T09:00:25+00:00",
+  "weather_expires": "2026-12-20T06:00:00-05:00"
  },
  "lead": {
   "kicker": "The big note",
@@ -90,5 +90,5 @@
    "https://www.wlwt.com/article/cvg-airport-restaurants-open-city-bird-bad-egg-breakfast-bar/74655729"
   ]
  ],
- "updated": "2026-12-15T08:30:00-05:00"
+ "updated": "2026-12-19T10:58:34-05:00"
 }

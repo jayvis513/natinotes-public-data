@@ -1,0 +1,94 @@
+{
+ "schema": 2,
+ "stage": "candidate",
+ "generated_at": "2026-12-15T08:30:00-05:00",
+ "strip": {
+  "weather": "Today: partly sunny, high near 39. Tonight: partly cloudy, low around 32.",
+  "weather_source": "https://forecast.weather.gov/MapClick.php?lat=39.1031&lon=-84.512",
+  "chili": true,
+  "lights_until": "2027-01-03",
+  "weather_updated": "2026-12-19T09:00:25+00:00",
+  "weather_expires": "2026-12-20T06:00:00-05:00"
+ },
+ "lead": {
+  "kicker": "The big note",
+  "where": "City Hall",
+  "date": "Dec. 9",
+  "title": "Your water bill goes up Jan. 1, and again every January through 2031",
+  "body": [
+   "Cincinnati City Council voted 5–2 on Wednesday to raise Greater Cincinnati Water Works rates 9.5% a year for five years. It is the largest increase in more than a decade, and it reaches well past the city line: the utility serves about 1.1 million people in parts of Hamilton, Butler, Warren and Clermont counties and Boone County.",
+   "The utility says it needs the money for two federal mandates: replacing lead pipes, at roughly 3,000 lines and $23 million a year, and filtering out so-called forever chemicals. One of the two no votes argued the heaviest water users should stop paying a lower rate per gallon than households do."
+  ],
+  "numbers": [
+   [
+    "9.5%",
+    "a year, 2027 through 2031"
+   ],
+   [
+    "$3.78",
+    "average added to a monthly bill each year, by the utility's estimate"
+   ],
+   [
+    "30,000",
+    "lead service lines still in the system"
+   ]
+  ],
+  "sources": [
+   [
+    "WCPO",
+    "https://www.wcpo.com/news/local-news/hamilton-county/cincinnati/cincinnati-city-council-approves-9-5-annual-water-rate-hike-the-biggest-increase-in-over-a-decade"
+   ],
+   [
+    "FOX19",
+    "https://www.fox19.com/2026/12/09/cincinnati-council-approves-57-water-rate-increase-over-5-years/"
+   ],
+   [
+    "Local 12",
+    "https://local12.com/news/local/cincinnati-approves-water-bill-rate-increase-heres-how-much-it-will-raise-over-5-years-cost-price-money-expenses-voting-voters-utility-utilities-bills-hamilton-county-ohio"
+   ],
+   [
+    "Water Works",
+    "https://www.cincinnati-oh.gov/water/news/gcww-proposes-rate-increases-for-2027-2031/"
+   ]
+  ],
+  "img": "city-hall"
+ },
+ "rail": [
+  [
+   "Florence",
+   "Jaggers is open on Houston Road",
+   "The burger-and-chicken restaurant held its grand opening Monday at 4985 Houston Road.",
+   "LINK nky",
+   "https://linknky.com/business/2026/12/14/jaggers-open-florence/"
+  ],
+  [
+   "Covington",
+   "The free Christmas Day dinner is back for a 39th year",
+   "Doors open at 9:30 a.m. Dec. 25 at the Northern Kentucky Convention Center; dinner runs 10 a.m. to 1 p.m. and is open to everyone.",
+   "NKY Christmas Day Dinner",
+   "https://nkychristmasdinner.com/"
+  ],
+  [
+   "Alexandria",
+   "Campbell County's first Wawa holds its grand opening Wednesday",
+   "It starts at 8 a.m. Dec. 16 at 8221 Alexandria Pike. The first 100 customers get a T-shirt, and hot coffee is free through Dec. 20.",
+   "LINK nky",
+   "https://linknky.com/news/2026/12/09/alexandria-wawa-to-open-next-week/"
+  ],
+  [
+   "Harrison",
+   "The Dry Fork Road bridge is expected to reopen Friday",
+   "The city says the bridge over I-74 is on target for Dec. 18. That is a target, not a promise; check the city's notice before you count on it.",
+   "City of Harrison",
+   "https://www.harrisonohio.gov/m/newsflash/Home/Detail/578"
+  ],
+  [
+   "Hebron",
+   "CityBird and Bad Egg are headed to the airport",
+   "CVG says both open in Concourse A in the second half of 2027, replacing the Moerlein taproom and Blaze Pizza.",
+   "WLWT",
+   "https://www.wlwt.com/article/cvg-airport-restaurants-open-city-bird-bad-egg-breakfast-bar/74655729"
+  ]
+ ],
+ "updated": "2026-12-19T10:58:34-05:00"
+}
