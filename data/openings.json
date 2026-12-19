@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "stage": "candidate",
- "generated_at": "2026-12-15T08:30:00-05:00",
+ "generated_at": "2026-12-19T12:30:00-05:00",
  "openings": [
   {
    "name": "CityBird Tenders",
@@ -59,15 +59,15 @@
   {
    "name": "Pepp & Dolores (second location)",
    "category": "restaurant",
-   "place": "Deerfield Township, near Mason",
+   "place": "5200 District Park Drive, District at Deerfield, Deerfield Township",
    "area": "Warren County",
    "status": "opening_soon",
-   "expected_opening": "",
+   "expected_opening": "first day of service was announced for Nov. 16; we have not confirmed the opening",
    "source": {
-    "name": "FOX19",
-    "url": "https://www.fox19.com/2026/10/05/two-restaurants-bar-open-deerfield-township-this-month-with-1-more-way/"
+    "name": "Local 12",
+    "url": "https://local12.com/news/local/second-pepp-dolores-italian-restaurant-location-opening-cincinnati-deerfield"
    },
-   "verified": "2026-12-12"
+   "verified": "2026-12-19"
   },
   {
    "name": "Butcher & Barrel (second location)",
@@ -181,6 +181,34 @@
     "url": "https://local12.com/news/local/cheviots-central-station-set-to-open-marking-milestone-in-business-district-rebuild"
    },
    "verified": "2026-12-12"
+  },
+  {
+   "name": "Kroger Marketplace",
+   "category": "retail",
+   "place": "70 Martha Layne Collins Blvd., Cold Spring",
+   "area": "Northern Kentucky",
+   "status": "opened",
+   "opened_on": "2026-12-18",
+   "expected_opening": "",
+   "what": "A 130,000-square-foot store replacing the 40-year-old Kroger on the same site.",
+   "source": {
+    "name": "LINK nky",
+    "url": "https://linknky.com/business/2026/12/18/new-cold-spring-kroger-opens/"
+   },
+   "verified": "2026-12-19"
+  },
+  {
+   "name": "Currito",
+   "category": "restaurant",
+   "place": "4712 Old Kyles Station Road, Liberty Township",
+   "area": "Butler County",
+   "status": "opening_soon",
+   "expected_opening": "was set to open Dec. 16; we have not confirmed the opening",
+   "source": {
+    "name": "CityBeat",
+    "url": "https://www.citybeat.com/food-drink/currito-opens-new-suburban-location/"
+   },
+   "verified": "2026-12-19"
   }
  ],
  "count": 13,

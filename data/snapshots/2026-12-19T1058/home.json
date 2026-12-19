@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "stage": "candidate",
- "generated_at": "2026-12-15T08:30:00-05:00",
+ "generated_at": "2026-12-19T12:30:00-05:00",
  "strip": {
   "weather": "Today: partly sunny, high near 39. Tonight: partly cloudy, low around 32.",
   "weather_source": "https://forecast.weather.gov/MapClick.php?lat=39.1031&lon=-84.512",
@@ -11,84 +11,117 @@
   "weather_expires": "2026-12-20T06:00:00-05:00"
  },
  "lead": {
-  "kicker": "The big note",
-  "where": "City Hall",
-  "date": "Dec. 9",
-  "title": "Your water bill goes up Jan. 1, and again every January through 2031",
+  "kicker": "Holiday week",
+  "where": "Greater Cincinnati",
+  "date": "Dec. 19",
+  "title": "Christmas week in the Nati: what’s open, what’s free and when the lights come down",
   "body": [
-   "Cincinnati City Council voted 5–2 on Wednesday to raise Greater Cincinnati Water Works rates 9.5% a year for five years. It is the largest increase in more than a decade, and it reaches well past the city line: the utility serves about 1.1 million people in parts of Hamilton, Butler, Warren and Clermont counties and Boone County.",
-   "The utility says it needs the money for two federal mandates: replacing lead pipes, at roughly 3,000 lines and $23 million a year, and filtering out so-called forever chemicals. One of the two no votes argued the heaviest water users should stop paying a lower rate per gallon than households do."
+   "The stretch between now and New Year’s Day is the busiest week on the local calendar and the easiest one to get wrong. Hours shrink, a few gates close for two days, and several of the season’s biggest draws end sooner than you might think. Here is what each place’s own page says.",
+   "Closed Christmas Eve and Christmas Day: the Cincinnati Zoo and the Taft Museum of Art. The Museum Center closes at 2 p.m. on Christmas Eve and stays closed Christmas Day. Findlay Market opens on a Monday for once, Dec. 21, from 9 a.m. to 3 p.m.; it keeps those short hours on Christmas Eve and New Year’s Eve and is closed Christmas Day and New Year’s Day. The Christkindlmarkt runs 3 to 9 p.m. Dec. 21 to 23 and 3 to 7 p.m. on Christmas Eve, and is closed Christmas Day.",
+   "On Christmas Day itself, the Northern Kentucky Christmas Day Dinner is free and open to everyone at the Northern Kentucky Convention Center in Covington: doors at 9:30 a.m., dinner from 10 a.m. to 1 p.m. One more for the fridge door: Rumpke says pickups that would fall on Dec. 25 or Jan. 1 move to the next day."
   ],
   "numbers": [
    [
-    "9.5%",
-    "a year, 2027 through 2031"
+    "Dec. 27",
+    "last day of the Christkindlmarkt at The Banks, and of The Nutcracker at Music Hall"
    ],
    [
-    "$3.78",
-    "average added to a monthly bill each year, by the utility's estimate"
+    "Jan. 3",
+    "last night of the zoo’s Festival of Lights and of Pyramid Hill Lights in Hamilton"
    ],
    [
-    "30,000",
-    "lead service lines still in the system"
+    "Jan. 4",
+    "last day for the holiday trains at Union Terminal and the Shillito’s Elves at Carew Tower"
    ]
   ],
   "sources": [
    [
-    "WCPO",
-    "https://www.wcpo.com/news/local-news/hamilton-county/cincinnati/cincinnati-city-council-approves-9-5-annual-water-rate-hike-the-biggest-increase-in-over-a-decade"
+    "Cincinnati Zoo",
+    "https://cincinnatizoo.org/events/festival-of-lights/"
    ],
    [
-    "FOX19",
-    "https://www.fox19.com/2026/12/09/cincinnati-council-approves-57-water-rate-increase-over-5-years/"
+    "Taft Museum",
+    "https://www.taftmuseum.org/visit"
    ],
    [
-    "Local 12",
-    "https://local12.com/news/local/cincinnati-approves-water-bill-rate-increase-heres-how-much-it-will-raise-over-5-years-cost-price-money-expenses-voting-voters-utility-utilities-bills-hamilton-county-ohio"
+    "Museum Center",
+    "https://www.cincymuseum.org/visit/"
    ],
    [
-    "Water Works",
-    "https://www.cincinnati-oh.gov/water/news/gcww-proposes-rate-increases-for-2027-2031/"
+    "Holiday Junction",
+    "https://www.cincymuseum.org/holiday-junction/"
+   ],
+   [
+    "Findlay Market",
+    "https://www.findlaymarket.org/hours"
+   ],
+   [
+    "Christkindlmarkt",
+    "https://cincinnatichristkindlmarkt.com/"
+   ],
+   [
+    "Cincinnati Parks",
+    "https://www.cincinnati-oh.gov/cincyparks/visit-a-park/parks-events-calendar/cincinnati-christkindlmarkt-click-for-special-hours/"
+   ],
+   [
+    "Cincinnati Ballet",
+    "https://www.cincinnatiarts.org/events/detail/ballet-nutcracker-26"
+   ],
+   [
+    "Pyramid Hill",
+    "https://www.pyramidhill.org/events/lights"
+   ],
+   [
+    "Downtown Cincinnati",
+    "https://downtowncincinnati.com/home/holidays/"
+   ],
+   [
+    "Christmas Day Dinner",
+    "https://nkychristmasdinner.com/"
+   ],
+   [
+    "Rumpke, via LINK nky",
+    "https://linknky.com/press-releases/2026/12/16/press-release-rumpke-shares-holiday-hours-for-christmas-and-new-years/"
    ]
   ],
-  "img": "city-hall"
+  "img": "union-terminal"
  },
  "rail": [
   [
-   "Florence",
-   "Jaggers is open on Houston Road",
-   "The burger-and-chicken restaurant held its grand opening Monday at 4985 Houston Road.",
+   "Cold Spring",
+   "A much bigger Kroger opens beside NKU",
+   "The 130,000-square-foot Marketplace opened Dec. 18 at 70 Martha Layne Collins Blvd., replacing the 40-year-old store on the same site.",
    "LINK nky",
-   "https://linknky.com/business/2026/12/14/jaggers-open-florence/"
+   "https://linknky.com/business/2026/12/18/new-cold-spring-kroger-opens/"
   ],
   [
    "Covington",
-   "The free Christmas Day dinner is back for a 39th year",
-   "Doors open at 9:30 a.m. Dec. 25 at the Northern Kentucky Convention Center; dinner runs 10 a.m. to 1 p.m. and is open to everyone.",
-   "NKY Christmas Day Dinner",
-   "https://nkychristmasdinner.com/"
+   "The 12th Street ramp to southbound I-71/75 is due back",
+   "The state says it reopens on or after Dec. 23. Later, the Pike Street ramp to northbound I-71/75 closes for two years as Brent Spence work moves along; exact dates are still to come.",
+   "NKyTribune",
+   "https://nkytribune.com/2026/12/kytc-announces-traffic-changes-in-covington-as-12th-street-on-ramp-set-to-reopen-in-december/"
   ],
   [
-   "Alexandria",
-   "Campbell County's first Wawa holds its grand opening Wednesday",
-   "It starts at 8 a.m. Dec. 16 at 8221 Alexandria Pike. The first 100 customers get a T-shirt, and hot coffee is free through Dec. 20.",
-   "LINK nky",
-   "https://linknky.com/news/2026/12/09/alexandria-wawa-to-open-next-week/"
+   "Lawrenceburg",
+   "Perfect North Slopes is open for the season",
+   "Skiing and snowboarding began Dec. 19 on limited terrain. Tubing follows later in December, weather permitting; check the snow report before you drive.",
+   "Perfect North Slopes",
+   "https://www.perfectnorth.com/snow-report"
   ],
   [
-   "Harrison",
-   "The Dry Fork Road bridge is expected to reopen Friday",
-   "The city says the bridge over I-74 is on target for Dec. 18. That is a target, not a promise; check the city's notice before you count on it.",
-   "City of Harrison",
-   "https://www.harrisonohio.gov/m/newsflash/Home/Detail/578"
+   "Clermont County",
+   "Water and sewer bills go up Jan. 1",
+   "Commissioners approved increases that average $3.27 a month, or 6.3%, for a typical home on both services.",
+   "Clermont County",
+   "https://clermontcountyohio.gov/posts/commissioners-approve-rate-fee-increases-for-county-s-water-sewer-customers"
   ],
   [
-   "Hebron",
-   "CityBird and Bad Egg are headed to the airport",
-   "CVG says both open in Concourse A in the second half of 2027, replacing the Moerlein taproom and Blaze Pizza.",
-   "WLWT",
-   "https://www.wlwt.com/article/cvg-airport-restaurants-open-city-bird-bad-egg-breakfast-bar/74655729"
+   "City Hall",
+   "Cincinnati water rates rise 9.5% on Jan. 1",
+   "Council’s 5–2 vote on Dec. 9 raises Greater Cincinnati Water Works rates every January through 2031.",
+   "WCPO",
+   "https://www.wcpo.com/news/local-news/hamilton-county/cincinnati/cincinnati-city-council-approves-9-5-annual-water-rate-hike-the-biggest-increase-in-over-a-decade"
   ]
  ],
- "updated": "2026-12-19T10:58:34-05:00"
+ "updated": "2026-12-19T12:30:00-05:00"
 }

@@ -12,18 +12,18 @@
   "data/images.json"
  ],
  "sha256_16": {
-  "data/home.json": "2303a92d97d10e49",
-  "data/events.json": "f84932cfa81417b1",
-  "data/free.json": "bb80d333a27255aa",
-  "data/openings.json": "6e23978aa9c58980",
+  "data/home.json": "888860dc9e2dc0ab",
+  "data/events.json": "819f0d2eaa1a9524",
+  "data/free.json": "60f9791e4cadf8db",
+  "data/openings.json": "2368fce8b9027083",
   "data/discoveries.json": "ec7af90d27d003ae",
   "data/images.json": "fdb6a2dcefa96dd3"
  },
  "counts": {
-  "events": 61,
-  "free_events": 7,
+  "events": 71,
+  "free_events": 6,
   "free_places": 15,
-  "openings": 13,
+  "openings": 15,
   "discoveries": 13,
   "discoveries_two_sources": 13,
   "images": 36
