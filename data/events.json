@@ -3,7 +3,7 @@
  "stage": "candidate",
  "generated_at": "2026-12-15T08:15:16-05:00",
  "stale_after": "2026-12-18T08:15:16-05:00",
- "count": 71,
+ "count": 76,
  "free_count": 6,
  "note": "Hand-researched records ('curated', 'reviewed') were entered and checked by a person. 'feed' records come from an organizer's own public calendar: title, time, place and link only, refreshed automatically. 'k' is an editorial score used to choose a varied short list; 'more' lists further dates of a weekly program. A price is marked free only when the source says so.",
  "events": [
@@ -462,6 +462,24 @@
    "k": 64
   },
   {
+   "d": "2026-12-24",
+   "t": "Boarding time on the operator’s page",
+   "n": "Christmas Eve Dinner Cruise on the Ohio River",
+   "w": "BB Riverboats, Newport",
+   "a": "nky",
+   "co": "Campbell",
+   "c": "From $72",
+   "p": null,
+   "u": "https://www.bbriverboats.com/holiday-cruises",
+   "s": "curated",
+   "f": 0,
+   "v": "2026-12-19",
+   "org": "BB Riverboats",
+   "g": "food",
+   "ad": "101 Riverboat Row, Newport, KY 41071",
+   "k": 68
+  },
+  {
    "d": "2026-12-25",
    "t": "10 a.m.–1 p.m.; doors at 9:30",
    "n": "Northern Kentucky Christmas Day Dinner",
@@ -519,6 +537,26 @@
    "k": 82
   },
   {
+   "d": "2026-12-26",
+   "t": "7:30 p.m.; doors at 6",
+   "st": "19:30",
+   "n": "E5C4P3: The Journey Tribute",
+   "w": "Ludlow Garage, Clifton",
+   "a": "core",
+   "co": "Hamilton",
+   "c": "$25–$40, plus fees",
+   "p": null,
+   "u": "https://www.ludlowgaragecincinnati.com/",
+   "s": "curated",
+   "f": 1,
+   "v": "2026-12-19",
+   "org": "Ludlow Garage",
+   "g": "music",
+   "ad": "342 Ludlow Ave., Cincinnati, OH 45220",
+   "more": "All ages.",
+   "k": 82
+  },
+  {
    "d": "2026-12-27",
    "t": "1 p.m. and 6:30 p.m. (final day)",
    "n": "The Nutcracker (Cincinnati Ballet)",
@@ -555,6 +593,24 @@
    "en": "15:30",
    "g": "learn",
    "k": 32
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Boarding time on the operator’s page",
+   "n": "Holiday Brunch Cruise on the Ohio River",
+   "w": "BB Riverboats, Newport",
+   "a": "nky",
+   "co": "Campbell",
+   "c": "From $56",
+   "p": null,
+   "u": "https://www.bbriverboats.com/holiday-cruises",
+   "s": "curated",
+   "f": 0,
+   "v": "2026-12-19",
+   "org": "BB Riverboats",
+   "g": "food",
+   "ad": "101 Riverboat Row, Newport, KY 41071",
+   "k": 67
   },
   {
    "d": "2026-12-28",
@@ -728,6 +784,25 @@
    "ad": "111 E. Sixth St., Newport, KY 41071",
    "g": "music",
    "k": 73
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Boarding time on the operator’s page",
+   "n": "New Year’s Eve Kids Cruise: a countdown at noon",
+   "w": "BB Riverboats, Newport",
+   "a": "nky",
+   "co": "Campbell",
+   "c": "From $51",
+   "p": null,
+   "u": "https://www.bbriverboats.com/holiday-cruises",
+   "s": "curated",
+   "f": 1,
+   "v": "2026-12-19",
+   "org": "BB Riverboats",
+   "g": "food",
+   "ad": "101 Riverboat Row, Newport, KY 41071",
+   "more": "Lunch, dancing and a noon countdown, per the operator.",
+   "k": 63
   },
   {
    "d": "2027-01-02",
@@ -1210,6 +1285,26 @@
   },
   {
    "d": "2027-01-08",
+   "t": "7:30 p.m.; doors at 6",
+   "st": "19:30",
+   "n": "The Ultimate Doors",
+   "w": "Ludlow Garage, Clifton",
+   "a": "core",
+   "co": "Hamilton",
+   "c": "$35–$50, plus fees",
+   "p": null,
+   "u": "https://www.ludlowgaragecincinnati.com/",
+   "s": "curated",
+   "f": 1,
+   "v": "2026-12-19",
+   "org": "Ludlow Garage",
+   "g": "music",
+   "ad": "342 Ludlow Ave., Cincinnati, OH 45220",
+   "more": "All ages.",
+   "k": 77
+  },
+  {
+   "d": "2027-01-08",
    "t": "8 p.m.; doors at 7",
    "n": "Webb Wilder, Ethan Mills and The Low Downs",
    "w": "Southgate House Revival, Newport",
@@ -1514,7 +1609,7 @@
    "url": "https://boone.libnet.info/events"
   }
  ],
- "maintained_at": "2026-12-19T15:40:18-05:00",
+ "maintained_at": "2026-12-19T16:02:35-05:00",
  "feeds": [
   {
    "org": "Boone County Public Library",

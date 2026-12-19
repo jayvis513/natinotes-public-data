@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "stage": "candidate",
- "generated_at": "2026-12-19T11:02:33-05:00",
+ "generated_at": "2026-12-19T16:02:26-05:00",
  "openings": [
   {
    "name": "CityBird Tenders",
@@ -207,6 +207,50 @@
    "source": {
     "name": "CityBeat",
     "url": "https://www.citybeat.com/food-drink/currito-opens-new-suburban-location/"
+   },
+   "verified": "2026-12-19"
+  },
+  {
+   "name": "Nomad Pizza",
+   "category": "restaurant",
+   "place": "326 E. Eighth St., downtown (former Crown Cantina space)",
+   "area": "Cincinnati",
+   "status": "announced",
+   "expected_opening": "2027; no date yet",
+   "what": "Sicilian-style pizza from a former Boca sous chef.",
+   "source": {
+    "name": "CityBeat",
+    "url": "https://www.citybeat.com/food-drink/boca-alum-to-open-downtown-pizzeria/"
+   },
+   "verified": "2026-12-19"
+  },
+  {
+   "name": "Layfette Books & Gifts",
+   "category": "retail",
+   "place": "Oakbrook Towne Center, Florence",
+   "area": "Northern Kentucky",
+   "status": "opened",
+   "opened_on": "2026-11-21",
+   "expected_opening": "",
+   "what": "An independent bookstore that began as a series of pop-ups.",
+   "source": {
+    "name": "EverythingCincy",
+    "url": "https://www.everythingcincy.com/local-guides/new-businesses-cincinnati-northern-kentucky-december-openings-coming-soon"
+   },
+   "verified": "2026-12-19"
+  },
+  {
+   "name": "The Oak",
+   "category": "restaurant",
+   "place": "602 Oak St., Ludlow",
+   "area": "Northern Kentucky",
+   "status": "opened",
+   "opened_on": "2026-11-23",
+   "expected_opening": "",
+   "what": "A café serving breakfast, open seven days a week.",
+   "source": {
+    "name": "EverythingCincy",
+    "url": "https://www.everythingcincy.com/local-guides/new-businesses-cincinnati-northern-kentucky-december-openings-coming-soon"
    },
    "verified": "2026-12-19"
   }
