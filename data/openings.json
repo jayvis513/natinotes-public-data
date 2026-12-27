@@ -1,8 +1,22 @@
 {
  "schema": 2,
  "stage": "candidate",
- "generated_at": "2026-12-19T11:02:33-05:00",
+ "generated_at": "2026-12-27T09:50:00-05:00",
  "openings": [
+  {
+   "name": "The Taylor House Taproom & Tavern",
+   "category": "restaurant",
+   "place": "5028 Old Taylor Mill Road, Taylor Mill",
+   "area": "Northern Kentucky",
+   "status": "opening_soon",
+   "expected_opening": "Tuesday, Jan. 12, at 10:30 a.m.",
+   "what": "A tavern with a scratch kitchen and 20 taps. Its fall opening was put off by a water line break on Oct. 23, the owners say.",
+   "source": {
+    "name": "LINK nky (press release); NKyTribune",
+    "url": "https://linknky.com/press-releases/2026/12/22/press-release-the-taylor-house-taproom-tavern-to-open-january-12-in-taylor-mill/"
+   },
+   "verified": "2026-12-27"
+  },
   {
    "name": "CityBird Tenders",
    "category": "restaurant",
@@ -59,15 +73,16 @@
   {
    "name": "Pepp & Dolores (second location)",
    "category": "restaurant",
-   "place": "5200 District Park Drive, District at Deerfield, Deerfield Township",
+   "place": "District at Deerfield, Deerfield Township",
    "area": "Warren County",
-   "status": "opening_soon",
-   "expected_opening": "first day of service was announced for Nov. 16; we have not confirmed the opening",
+   "status": "opened",
+   "expected_opening": "",
    "source": {
-    "name": "Local 12",
-    "url": "https://local12.com/news/local/second-pepp-dolores-italian-restaurant-location-opening-cincinnati-deerfield"
+    "name": "WLWT",
+    "url": "https://www.wlwt.com/article/pepp-dolores-deerfield-cincinnati-restaurant-opens/74443880"
    },
-   "verified": "2026-12-19"
+   "verified": "2026-12-27",
+   "what": "Italian. Open 4 to 10 p.m. Sunday through Thursday and 4 to 11 p.m. Friday and Saturday, per WLWT's report of the opening in mid-November."
   },
   {
    "name": "Butcher & Barrel (second location)",
