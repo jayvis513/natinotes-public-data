@@ -1,0 +1,131 @@
+{
+ "schema": 2,
+ "stage": "candidate",
+ "generated_at": "2026-12-27T09:50:00-05:00",
+ "strip": {
+  "weather": "Today: partly sunny, high near 39. Tonight: partly cloudy, low around 32.",
+  "weather_source": "https://forecast.weather.gov/MapClick.php?lat=39.1031&lon=-84.512",
+  "chili": true,
+  "lights_until": "2027-01-03",
+  "weather_updated": "2026-12-19T09:00:25+00:00",
+  "weather_expires": "2026-12-20T06:00:00-05:00"
+ },
+ "lead": {
+  "kicker": "New Year's week",
+  "where": "Greater Cincinnati",
+  "date": "Dec. 27",
+  "title": "New Year’s week in the Nati: two countdowns before bedtime, one at midnight, and the last nights of the lights",
+  "body": [
+   "New Year’s Eve does not have to mean midnight. The Cyclones drop the puck at 1:05 p.m. Thursday at Heritage Bank Center and promise indoor fireworks; tickets start at $23.71 and cost $2 more on the day. The zoo’s Happy Zoo Year runs 4 to 10 p.m. with its countdown at 8, included with admission. Downtown, Elm Street Plaza has an early fireworks show at 7:30 p.m. with a bubble toast for children, then a second show at midnight. In Hamilton, Travel Butler County lists the Hollow Earth Drop, a six-foot glowing globe, from 5 to 7:30 p.m. at Main and D streets, and marks it free. For grown-up plans, the Pops play the music of Motown at Music Hall at 8 p.m.",
+   "Hours shrink again. Findlay Market is open 9 a.m. to 3 p.m. on New Year’s Eve and closed New Year’s Day. The Taft Museum of Art is closed New Year’s Day. The Cincinnati Art Museum closes at 5 p.m. on New Year’s Eve and is open New Year’s Day until 9 p.m.; general admission there is free.",
+   "Start the year outside: Ohio’s state parks hold First Day Hikes on Friday, Jan. 1. The Dayton Daily News and the Loveland-Symmes Chronicle, working from the state’s list, give 11 a.m. at East Fork (1.3 miles, from the campground beach parking lot), 11 a.m. at Hueston Woods and 1 p.m. at Caesar Creek (three miles, Pioneer Village to Horseshoe Falls); the Chronicle describes the hikes as free. We could not open the state’s own page today, so check it before you drive."
+  ],
+  "numbers": [
+   [
+    "Jan. 1",
+    "closed: Findlay Market and the Taft Museum. Open until 9 p.m.: the Art Museum"
+   ],
+   [
+    "Jan. 3",
+    "last night of the zoo’s Festival of Lights and of Pyramid Hill Lights in Hamilton"
+   ],
+   [
+    "Jan. 4",
+    "last day for the holiday trains at Union Terminal and the Shillito’s Elves at Carew Tower"
+   ]
+  ],
+  "sources": [
+   [
+    "Cyclones",
+    "https://cycloneshockey.com/game/2026/12/31/new-years-eve-featuring-indoor-fireworks"
+   ],
+   [
+    "Cincinnati Zoo",
+    "https://cincinnatizoo.org/events/happy-zoo-year/"
+   ],
+   [
+    "Downtown Cincinnati",
+    "https://downtowncincinnati.com/home/holidays/"
+   ],
+   [
+    "Travel Butler County",
+    "https://travelbutlercounty.com/events/doras-countdown-to-midnight"
+   ],
+   [
+    "Cincinnati Arts Association",
+    "https://www.cincinnatiarts.org/events/detail/nye-dancing-in-the-street-music-of-motown"
+   ],
+   [
+    "Findlay Market",
+    "https://www.findlaymarket.org/hours"
+   ],
+   [
+    "Taft Museum",
+    "https://www.taftmuseum.org/visitor-information/"
+   ],
+   [
+    "Cincinnati Art Museum",
+    "https://www.cincinnatiartmuseum.org/visit/museum-hours/"
+   ],
+   [
+    "Dayton Daily News",
+    "https://www.daytondailynews.com/local/odnr-welcomes-ohioans-to-2027-with-its-annual-first-day-hikes-program/article_5c552785-a2fc-5ab2-b882-4662d3127433.html"
+   ],
+   [
+    "Loveland-Symmes Chronicle",
+    "https://lovelandsymmeschronicle.com/articles/ohio-state-parks-offer-first-day-hikes-near-loveland-jan-1-mxtek1hd"
+   ],
+   [
+    "Festival of Lights",
+    "https://cincinnatizoo.org/events/festival-of-lights/"
+   ],
+   [
+    "Pyramid Hill",
+    "https://www.pyramidhill.org/events/lights"
+   ],
+   [
+    "Holiday Junction",
+    "https://www.cincymuseum.org/holiday-junction/"
+   ]
+  ],
+  "img": "fountain"
+ },
+ "rail": [
+  [
+   "Taylor Mill",
+   "A tavern delayed by a burst pipe sets its opening day",
+   "The Taylor House Taproom & Tavern, 5028 Old Taylor Mill Road, plans to open Tuesday, Jan. 12, at 10:30 a.m. A water line break on Oct. 23 came days before its first planned opening.",
+   "LINK nky (press release)",
+   "https://linknky.com/press-releases/2026/12/22/press-release-the-taylor-house-taproom-tavern-to-open-january-12-in-taylor-mill/"
+  ],
+  [
+   "Clermont County",
+   "First Day Hike at East Fork, Jan. 1",
+   "A 1.3-mile guided walk at 11 a.m. from the campground beach parking lot, one of the state parks’ New Year’s Day hikes. Leashed pets are welcome, the Chronicle reports.",
+   "Loveland-Symmes Chronicle",
+   "https://lovelandsymmeschronicle.com/articles/ohio-state-parks-offer-first-day-hikes-near-loveland-jan-1-mxtek1hd"
+  ],
+  [
+   "Clermont County",
+   "Water and sewer bills go up Jan. 1",
+   "Commissioners approved increases that average $3.27 a month, or 6.3%, for a typical home on both services.",
+   "Clermont County",
+   "https://clermontcountyohio.gov/posts/commissioners-approve-rate-fee-increases-for-county-s-water-sewer-customers"
+  ],
+  [
+   "City Hall",
+   "Cincinnati water rates rise 9.5% on Jan. 1",
+   "Council’s 5–2 vote on Dec. 9 raises Greater Cincinnati Water Works rates every January through 2031.",
+   "WCPO",
+   "https://www.wcpo.com/news/local-news/hamilton-county/cincinnati/cincinnati-city-council-approves-9-5-annual-water-rate-hike-the-biggest-increase-in-over-a-decade"
+  ],
+  [
+   "Cold Spring",
+   "A much bigger Kroger opens beside NKU",
+   "The 130,000-square-foot Marketplace opened Dec. 18 at 70 Martha Layne Collins Blvd., replacing the 40-year-old store on the same site.",
+   "LINK nky",
+   "https://linknky.com/business/2026/12/18/new-cold-spring-kroger-opens/"
+  ]
+ ],
+ "updated": "2026-12-27T09:50:00-05:00"
+}
